@@ -140,7 +140,7 @@ deck, returning differences as text. Charts and diagrams first.
       Lectures 1–6 done
 - [x] No page still calls a covered lecture uncovered, and no page ranks lectures
 - [ ] Ask the chat about 12 questions, two per lecture, one of them about something only said aloud: it finds the right
-      page, cites correctly, shows an image that loads, and says so when the topic is in lectures 9–18
+      page, cites correctly, shows an image that loads, and says so when the topic is in lectures 10–18
 
 ### E. Finish
 

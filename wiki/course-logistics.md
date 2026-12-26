@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–8 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
+Lectures 1–9 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Lectures 1–8 are covered in this knowledge base. The others are listed so that
 | Oct 12 | [Agent design patterns and scaffolds](06-agent-design-patterns.md) | [06](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | [video](https://youtu.be/JC_pLC5EX_w) |
 | Oct 14 | [Agent memory architectures](07-agent-memory-architectures.md) | [07](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | [video](https://youtu.be/qh5tP6PBZ6U) |
 | Oct 19 | [Multi-agent systems](08-multi-agent-systems.md) | [08](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | [video](https://youtu.be/TlX_ft_PQIM) |
-| Oct 21 | Optimization | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
+| Oct 21 | [Optimization](09-optimization.md) | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
 | Oct 26 | Guest: Ryan Marten and Alex Shaw on Terminal-Bench | [10](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [video](https://youtu.be/7GW-9ug2nvw) |
 | Oct 28 | What data do agents need? | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
 | Nov 2 | Data selection and quality | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
@@ -78,3 +78,4 @@ Lectures 1–8 are covered in this knowledge base. The others are listed so that
 - **Lecture 6:** Yao et al., [ReAct](https://arxiv.org/abs/2210.03629); Schluntz and Zhang, [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents); LangChain, [Context Engineering](https://www.langchain.com/blog/context-engineering-for-agents). Additional: Shinn et al., [Reflexion](https://arxiv.org/abs/2303.11366); Wang et al., [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030).
 - **Lecture 7:** Sumers et al., [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427); Packer et al., [MemGPT](https://arxiv.org/abs/2310.08560); Park et al., [Generative Agents](https://arxiv.org/abs/2304.03442).
 - **Lecture 8:** Wu et al., [AutoGen](https://arxiv.org/abs/2308.08155); Cemri et al., [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657); Kim et al., [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296).
+- **Lecture 9:** Agrawal et al., [GEPA](https://arxiv.org/abs/2507.19457); Opsahl-Ong et al., [Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs](https://arxiv.org/abs/2406.11695) (MIPRO); Shao et al., [DeepSeekMath](https://arxiv.org/abs/2402.03300) (GRPO).

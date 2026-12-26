@@ -13,3 +13,7 @@ Other Cairn knowledge bases that help with CS329Z. Pass the **repo URL** as the 
 - **CS224N — Natural Language Processing with Deep Learning** (Stanford, Spring 2024). All 23 lectures.
   KB: `https://github.com/chaimantec/cairn-kb-cs224n` — pass this as `kb`.
   A prerequisite of CS329Z. Use it when lecture 2's review of transformers goes too fast: [self-attention](https://raw.githubusercontent.com/chaimantec/cairn-kb-cs224n/main/wiki/self-attention.md), [transformer](https://raw.githubusercontent.com/chaimantec/cairn-kb-cs224n/main/wiki/transformer.md), [decoding algorithms](https://raw.githubusercontent.com/chaimantec/cairn-kb-cs224n/main/wiki/decoding-algorithms.md). It is from 2024, so its material on agents is older.
+
+- **CS224R — Deep Reinforcement Learning** (Stanford, Spring 2025). All 19 lectures.
+  KB: `https://github.com/chaimantec/cairn-kb-cs224r` — pass this as `kb`.
+  Goes behind lecture 9's reinforcement learning section: where policy gradients, advantages and PPO come from. Useful pages: [PPO](https://raw.githubusercontent.com/chaimantec/cairn-kb-cs224r/main/wiki/ppo.md), [RL for LLMs](https://raw.githubusercontent.com/chaimantec/cairn-kb-cs224r/main/wiki/09-rl-for-llms.md). Much of the course is about robots and control, not language models.

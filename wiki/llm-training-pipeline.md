@@ -1,6 +1,6 @@
 # The LLM training pipeline
 
-**Covered so far in:** [lecture 2](02-llms-for-builders.md), 35:57–52:07. Slide numbers are lecture 2's.
+**Covered in:** [lecture 2](02-llms-for-builders.md), 35:57–52:07. Slide numbers are lecture 2's. Fine-tuning, reinforcement learning and distillation *for agents* are in lecture 9: see [weight optimization](weight-optimization.md).
 
 A model is trained in stages. From pretraining to midtraining, what changes is mostly the mix of data; post-training also brings in other methods, such as reinforcement learning. Asked where the line falls, Ryan calls it a matter of "vibes" and passes on how people have described it to him: in pretraining you do not really know what is in your data, in midtraining you have some sense of it, and in post-training you know exactly what you are training on (≈52:07).
 
@@ -76,7 +76,7 @@ The evidence shown is a comparison between a model with domain data mixed into p
 
 *Lecture 2, slide 114: The three steps of InstructGPT: demonstrations, a reward model from rankings, then reinforcement learning. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
-**Reinforcement learning with verifiable rewards (RLVR)** replaces the judge with a check: unit tests, a formal proof, an exact match, or the state of a system (slide 116, ≈46:39). It is a good fit for math and code. The slide warns that the verifier has to be designed with care.
+**Reinforcement learning with verifiable rewards (RLVR)** replaces the judge with a check: unit tests, a formal proof, an exact match, or the state of a system (slide 116, ≈46:39). It is a good fit for math and code. The slide warns that the verifier has to be designed with care. How GRPO and PPO turn rewards into updates is on [PPO and GRPO](ppo-and-grpo.md).
 
 ![Slide 116 — Reinforcement Learning with Verifiable Rewards (RLVR)](../raw/images/02-llms-for-builders/slide-116.jpg)
 

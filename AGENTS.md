@@ -56,6 +56,9 @@ printed slips, which slides were rendered and why) goes in
 - **Slide numbers are the printed ones** where a deck prints them, else the PDF page.
   Run `slide_number_map.py` before reading a deck and state the mapping in the slide
   file's front matter.
+- **Check that each section describes its own page.** Compare the words in every PDF page's text layer
+  with its section and with the two neighbours. A run of build steps can slip by one page and still
+  have the right number of headings, in order, which `--verify` passes.
 - **Check figures independently.** A second reader compares the figure- and table-heavy
   slides with high-resolution crops. Errors concentrate in charts, arrows and node
   labels. Values read off a chart are written as approximate.
@@ -82,6 +85,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 6 | `raw/images/06-agent-design-patterns/` | 43 of 86 pages of `lecture06.pdf` |
 | 7 | `raw/images/07-agent-memory-architectures/` | 53 of 103 pages of `lecture07.pdf` |
 | 8 | `raw/images/08-multi-agent-systems/` | 43 of 92 pages of `lecture08.pdf` |
+| 9 | `raw/images/09-optimization/` | 48 of 125 pages of `lecture09.pdf` |
 
 ## Rebuilding
 

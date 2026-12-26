@@ -1,6 +1,6 @@
 # DSPy: signatures, modules and optimizers
 
-**Covered in:** [lecture 5](05-frameworks-and-orchestration.md), 8:38–42:00, with signatures introduced in [lecture 2](02-llms-for-builders.md). Slide numbers are lecture 5's. The full notebook is at [cs329z/lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks).
+**Covered in:** [lecture 5](05-frameworks-and-orchestration.md), 8:38–42:00, with signatures introduced in [lecture 2](02-llms-for-builders.md). The methods behind its optimizers are lecture 9's subject: see [prompt and context optimization](prompt-optimization.md). Slide numbers are lecture 5's. The full notebook is at [cs329z/lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks).
 
 DSPy is a Python library for programming with language models instead of writing prompts by hand. You declare *what* a call takes and returns (a signature), choose *how* it is carried out (a module), and let the library improve the prompt against a metric (an optimizer) (slide 22, ≈9:25).
 
@@ -76,7 +76,7 @@ gepa = dspy.GEPA(metric=event_metric, max_metric_calls=100, reflection_lm=dspy_l
 extract_optimized = gepa.compile(extract_small, trainset=trainset)
 ```
 
-GEPA runs the program many times, has a second model (here GPT-5.4 nano) reflect on the mistakes, and rewrites the instruction (slide 42, ≈31:10). How it works inside is left to the course's lecture on optimization, which this knowledge base does not cover yet.
+GEPA runs the program many times, has a second model (here GPT-5.4 nano) reflect on the mistakes, and rewrites the instruction (slide 42, ≈31:10). How it works inside, and what came before it, is on [prompt and context optimization](prompt-optimization.md#gepa-evolve-prompts-on-the-pareto-frontier) (lecture 9).
 
 | System | Correct on 20 test emails |
 | --- | --- |

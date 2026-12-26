@@ -2,7 +2,7 @@
 
 CS329Z teaches how to build systems around language models, from simple pipelines to autonomous agents: which components an agent has, how to choose and connect them, and how to evaluate the result. It is taught by **Diyi Yang, Michael Ryan and John Yang**. It assumes a background in natural language processing (CS224N or similar).
 
-> **Coverage: lectures 1–8 of 18.** Lectures 1, 3 and 4 are by Diyi Yang, and lectures 2, 5, 6, 7 and 8 are by Michael Ryan. Later lectures cover optimization, data, evaluation, safety and coding agents, and are **not** in this knowledge base. If a question belongs to one of them, say so and point to its slides and video in the [schedule](wiki/course-logistics.md#schedule).
+> **Coverage: lectures 1–9 of 18.** Lectures 1, 3 and 4 are by Diyi Yang, and lectures 2 and 5–9 are by Michael Ryan. Later lectures cover data, evaluation, safety and coding agents, and are **not** in this knowledge base. If a question belongs to one of them, say so and point to its slides and video in the [schedule](wiki/course-logistics.md#schedule).
 
 ## Lecture pages
 
@@ -14,6 +14,7 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 - [Lecture 6 — Agent design patterns](wiki/06-agent-design-patterns.md) — Five workflow patterns; how agents reason and act, from ReAct to CodeAct and planning; managing context; the Pi harness as a case study; questions from the room.
 - [Lecture 7 — Agent memory architectures](wiki/07-agent-memory-architectures.md) — Why agents need memory; working, episodic, semantic and procedural memory; four architecture patterns compared; benchmarks; open problems, including over-personalization; questions from the room.
 - [Lecture 8 — Multi-agent systems](wiki/08-multi-agent-systems.md) — One agent or several; four orchestration patterns; how agents communicate and coordinate; three studies of how multi-agent systems fail; questions from the room.
+- [Lecture 9 — Optimization](wiki/09-optimization.md) — When to optimize a system from data and evaluations; optimizing the prompt, the weights, or letting agents do it; how to choose between prompts and weights.
 
 ## Topic pages: agents
 
@@ -36,6 +37,13 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 - [Multi-agent coordination](wiki/multi-agent-coordination.md) — Task ledgers (Magentic-One, Symphony), shared memory (G-Memory), Git worktrees, how agents divide work by themselves, and a C compiler built by parallel agents.
 - [Why multi-agent systems fail](wiki/multi-agent-failures.md) — A taxonomy of failures with percentages, CooperBench, conformity, and agents with incompatible goals.
 
+## Topic pages: optimization
+
+- [Prompt and context optimization](wiki/prompt-optimization.md) — Ordering and bootstrapping few-shot examples, STaR, OPRO ("Take a deep breath"), MIPROv2 step by step, TextGrad and GEPA, with results and many questions from the room. Start here for improving prompts automatically.
+- [Weight optimization](wiki/weight-optimization.md) — Training agents with supervised fine-tuning on a teacher's runs, reinforcement learning, and on-policy distillation, compared; OpenThoughts-Agent, FireAct, DeepSeek-R1 and Qwen3 as examples.
+- [PPO and GRPO](wiki/ppo-and-grpo.md) — The models each one needs, how the advantage is computed, the GRPO formula part by part, and why GRPO is cheaper.
+- [Agents as optimizers](wiki/agents-as-optimizers.md) — The Darwin Gödel Machine, Meta-Harness and Karpathy's auto-research loop.
+
 ## Topic pages: tools
 
 - [Tool use: overview](wiki/tool-use.md) — What a tool is, Toolformer and Gorilla in brief, the anatomy of a tool call, and how tools fail. Start here.
@@ -45,7 +53,7 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 
 ## Topic pages: frameworks
 
-- [DSPy](wiki/dspy.md) — Signatures, modules and optimizers, with code; improving a small model's prompt from 55% to 100% with GEPA; agents in DSPy; many questions from the room.
+- [DSPy](wiki/dspy.md) — Signatures, modules and optimizers, with code; improving a small model's prompt from 55% to 100% with GEPA; agents in DSPy; many questions from the room. How the optimizers work is under optimization, above.
 - [LangGraph](wiki/langgraph.md) — State, nodes and conditional edges, with code; agents; when to prefer it to DSPy.
 - [Durable execution and observability](wiki/durable-execution-and-observability.md) — Temporal's activities, workflows, retries and crash recovery; MLflow, LangSmith and Langfuse.
 
@@ -68,16 +76,16 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 
 ## The course
 
-- [Logistics, project and schedule](wiki/course-logistics.md) — Grading, homework, AI policy, project advice, the full schedule with links to all slides and videos, and the readings for lectures 1–8.
+- [Logistics, project and schedule](wiki/course-logistics.md) — Grading, homework, AI policy, project advice, the full schedule with links to all slides and videos, and the readings for lectures 1–9.
 
 ## Source material
 
-- [`raw/transcripts/`](raw/transcripts/) — One transcript per lecture with `[MM:SS]` marks: [1](raw/transcripts/01-intro-to-agentic-systems.md), [2](raw/transcripts/02-llms-for-builders.md), [3](raw/transcripts/03-retrieval-augmented-generation.md), [4](raw/transcripts/04-tool-use.md), [5](raw/transcripts/05-frameworks-and-orchestration.md), [6](raw/transcripts/06-agent-design-patterns.md), [7](raw/transcripts/07-agent-memory-architectures.md), [8](raw/transcripts/08-multi-agent-systems.md). Read these. The unedited captions in `raw/transcripts/original/` are only for checking exact wording.
-- [`raw/slides/`](raw/slides/) — Every slide of the eight decks, with figures described in words: [1](raw/slides/01-intro-to-agentic-systems.md), [2](raw/slides/02-llms-for-builders.md), [3](raw/slides/03-retrieval-augmented-generation.md), [4](raw/slides/04-tool-use.md), [5](raw/slides/05-frameworks-and-orchestration.md), [6](raw/slides/06-agent-design-patterns.md), [7](raw/slides/07-agent-memory-architectures.md), [8](raw/slides/08-multi-agent-systems.md). Each starts with a table of contents by slide range.
+- [`raw/transcripts/`](raw/transcripts/) — One transcript per lecture with `[MM:SS]` marks: [1](raw/transcripts/01-intro-to-agentic-systems.md), [2](raw/transcripts/02-llms-for-builders.md), [3](raw/transcripts/03-retrieval-augmented-generation.md), [4](raw/transcripts/04-tool-use.md), [5](raw/transcripts/05-frameworks-and-orchestration.md), [6](raw/transcripts/06-agent-design-patterns.md), [7](raw/transcripts/07-agent-memory-architectures.md), [8](raw/transcripts/08-multi-agent-systems.md), [9](raw/transcripts/09-optimization.md). Read these. The unedited captions in `raw/transcripts/original/` are only for checking exact wording.
+- [`raw/slides/`](raw/slides/) — Every slide of the nine decks, with figures described in words: [1](raw/slides/01-intro-to-agentic-systems.md), [2](raw/slides/02-llms-for-builders.md), [3](raw/slides/03-retrieval-augmented-generation.md), [4](raw/slides/04-tool-use.md), [5](raw/slides/05-frameworks-and-orchestration.md), [6](raw/slides/06-agent-design-patterns.md), [7](raw/slides/07-agent-memory-architectures.md), [8](raw/slides/08-multi-agent-systems.md), [9](raw/slides/09-optimization.md). Each starts with a table of contents by slide range.
 - [`sources.md`](sources.md) — The documents linked by the course site, with their URLs.
-- [`SEE_ALSO.md`](SEE_ALSO.md) — Related courses' knowledge bases, for more depth on language models or self-improving agents.
+- [`SEE_ALSO.md`](SEE_ALSO.md) — Related courses' knowledge bases, for more depth on language models, reinforcement learning or self-improving agents.
 - [`LICENSE.md`](LICENSE.md) — Who owns what.
 
-**Slide numbers.** For lectures 1, 2, 5, 6, 7 and 8, slide N is page N of the PDF. Lecture 3's PDF has no slide 21, so from slide 22 on the PDF page is one lower than the slide number. Lecture 4's has no slides 14, 66 or 67: the PDF page is one lower for slides 15–65 and three lower for 68–71.
+**Slide numbers.** For lectures 1, 2 and 5–9, slide N is page N of the PDF. Lecture 3's PDF has no slide 21, so from slide 22 on the PDF page is one lower than the slide number. Lecture 4's has no slides 14, 66 or 67: the PDF page is one lower for slides 15–65 and three lower for 68–71.
 
-**Images.** Lectures 1 to 8 have images of their figure slides, inside the wiki and slide pages. Not every slide has one. **Use an image path you have read in a page, copied whole (some end in `.jpg`, some in `.png`), and never construct one from the pattern.** Read the path to get a URL to show. Show one image, not a gallery; take numbers and formulas from the text; and keep the slide citation.
+**Images.** Lectures 1 to 9 have images of their figure slides, inside the wiki and slide pages. Not every slide has one. **Use an image path you have read in a page, copied whole (some end in `.jpg`, some in `.png`), and never construct one from the pattern.** Read the path to get a URL to show. Show one image, not a gallery; take numbers and formulas from the text; and keep the slide citation.

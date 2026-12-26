@@ -21,6 +21,7 @@ every build follows, and each lesson in general form, are in
 | 4, 5, 6 | [Run 2](#run-2--lectures-46-started-2026-12-26) |
 | 7 | [Run 4](#run-4--lecture-7-agent-memory-architectures-started-2026-12-27) |
 | 8 | [Run 5](#run-5--lecture-8-multi-agent-systems-started-2026-12-27) |
+| 9 | [Run 6](#run-6--lecture-9-optimization-started-2026-12-27) |
 
 ## Runs
 
@@ -136,4 +137,35 @@ Video `TlX_ft_PQIM`, deck `lecture08.pdf` (92 pages).
       single-agent designs (its table has three multi-agent ones). Other printed slips are listed at the top of the slide file
 - [x] The case study, slides 83–89, was not presented: its section says that it rests on the slides alone
 - [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script; three renders looked at
+- [x] Commit and push; section moved to BUILD_LOG.md
+
+## Run 6 — lecture 9, optimization (started 2026-12-27)
+
+Settings as in runs 1, 2, 4 and 5: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `e_m99aR7_3Q`, deck `lecture09.pdf` (125 pages).
+
+- [x] raw/slides/09-optimization.md — 125 pages transcribed from page images by three Sonnet readers in parallel. No printed
+      numbers, slide = page. No licence stated. One reader numbered the PPO and GRPO build steps one too low (its 86–89 were
+      pages 87–90) and filled the gap with an invented repeat. The heading count passed; a comparison of each page's text layer
+      with its section now finds this, and the rule is in AGENTS.md
+- [x] Figure audit by three independent Sonnet readers, 80 slides, close-ups of charts, diagrams and dense tables: no difference.
+      Slides 93, 109 and 119 were also compared by the main session, with the same result
+- [x] raw/transcripts/09-optimization.md — 59 changes, most of them speaker labels; checked against `original/`: 104 marks
+      identical; the only numbers added are in editor's notes; paragraph word ratios 0.986–1.082. Restored: Diyi, weight
+      distillation ("wait"), petal, reasoning traces ("traits"), system-aware merge ("system where emerge"), Pareto dominant
+      ("Dominic"), Lakshya, PAPILLON, DeepSeek-R1-Zero, history-aware patch generation, "metrics improved" ("approved"). Three
+      editor's notes: "ISOM8600" (27:14), "3D model" (54:28), and "open source agent paper" (58:18)
+- [x] raw/images/09-optimization/ — 48 slides rendered, 5.7 MB. Left out: titles, dividers, text with a decorative picture (9–11,
+      69, 116, 121, 122), the pillars as text (8), tables (3, 18, 25, 39, 40, 68, 79, 99, 103, 104, 118), terminal sessions and prompts
+      (34, 43, 63, 75, 82, 114), build steps shown complete elsewhere (28–31, 37, 38, 41, 42, 46, 47, 49–52, 54, 56, 58–61, 85,
+      86, 89, 90), and figures shown elsewhere (72 and 73 in lecture 2, 120 on 77)
+- [x] wiki/09-optimization.md
+- [x] Topic pages: four new (prompt optimization, weight optimization, PPO and GRPO, agents as optimizers); six older pages got links,
+      and `dspy` no longer says that GEPA is uncovered
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Claims qualified on the pages because the slide does not fully bear them out: entropy approaching the oracle order (slide 18,
+      often well short, and beaten by the average order on two datasets for the 175B model); GRPO better than PPO (slide 95, a small
+      gap at λ = 1.0); prompts, weights, prompts as the best order (slide 118, 3 of 9 columns). Slide 21 searches on the devset and
+      slide 22 on the trainset. Other printed slips are listed at the top of the slide file
+- [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script
 - [x] Commit and push; section moved to BUILD_LOG.md

@@ -65,6 +65,8 @@ In **Meta-Harness**, an agent writes the code of a harness, the harness is evalu
 
 On TerminalBench-2 with Claude Haiku 4.5 the result passes 37.6% of tasks, against 35.5% for the best human-written harness in the chart and 27.5% for Claude Code (slide 88). Ryan calls the comparison "a little unfair": Meta-Harness was optimized on tasks from this benchmark, and Claude Code is supposed to be good at everything (≈1:00:31). The 27.5% is also not comparable with the 41.1% in the table above, which comes from a different study.
 
+Lecture 9 returns to it with another system that edits its own harness, the Darwin Gödel Machine: see [agents as optimizers](agents-as-optimizers.md).
+
 ## There is no one way
 
 This is the section's conclusion (slide 89). Homework 1 asks students to build a harness and make these choices themselves, although some tools are required (≈1:00:31).

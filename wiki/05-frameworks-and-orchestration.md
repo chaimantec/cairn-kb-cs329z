@@ -41,7 +41,7 @@ The levels blend: DSPy and LangGraph can both build agents as well as workflows 
 
 DSPy has three ideas (slide 22, ≈9:25). A **signature** declares the inputs and outputs of a model call. A **module** decides how that call is made, and modules can be combined with ordinary Python. An **optimizer** rewrites the prompts, or tunes the weights, to raise a metric. Ryan discloses that he worked on DSPy and is biased toward it (≈8:38).
 
-The optimizer demonstration asks whether a small open-weights model can do the same task (≈26:23). Extracting events from 20 test emails, GPT-5.4 nano is right on all of them and Gemma 3 12B on 55%. After DSPy's GEPA optimizer rewrites the small model's instructions, using 30 training emails, it is right on all 20. Only the instructions changed (slides 40–44, ≈30:21–31:57). Code, the optimized prompt and the questions it raised are on [DSPy](dspy.md).
+The optimizer demonstration asks whether a small open-weights model can do the same task (≈26:23). Extracting events from 20 test emails, GPT-5.4 nano is right on all of them and Gemma 3 12B on 55%. After DSPy's GEPA optimizer rewrites the small model's instructions, using 30 training emails, it is right on all 20. Only the instructions changed (slides 40–44, ≈30:21–31:57). Code, the optimized prompt and the questions it raised are on [DSPy](dspy.md); how GEPA works is on [prompt optimization](prompt-optimization.md#gepa-evolve-prompts-on-the-pareto-frontier).
 
 ## LangGraph: draw the control flow
 

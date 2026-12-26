@@ -54,7 +54,7 @@ Search-R1 does not design the loop by hand. It trains the model with reinforceme
 
 *Lecture 3, slide 62: Results on six datasets (left); response length, searches and reward during training (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)*
 
-Training is ordinary PPO or GRPO with one addition: when the model writes a search query during a rollout, the search engine runs and the results are put into the context (≈1:12:55). The reward looks only at whether the final answer is right (≈1:13:40).
+Training is ordinary [PPO or GRPO](ppo-and-grpo.md) with one addition: when the model writes a search query during a rollout, the search engine runs and the results are put into the context (≈1:12:55). The reward looks only at whether the final answer is right (≈1:13:40).
 
 With Qwen2.5-7B, one of the two Search-R1 versions has the best score on each of the six datasets in slide 62. On HotpotQA the base version scores 0.433 against 0.299 for standard RAG. During training the number of searches per question rises from about 1.4 to about 1.9 as the reward improves (read off a chart): the model learns to search more.
 

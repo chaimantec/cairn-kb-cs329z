@@ -72,7 +72,7 @@ ToolLLM (Qin et al., 2023) reaches more than 16,000 APIs (slides 38–39, ≈50:
 
 *Lecture 4, slide 39: Left, building the data and training; right, in orange, inference with a retriever in front of the model. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
-Yang calls this "a new wave of distillation", different from Geoff Hinton's classic knowledge distillation: a small model is trained with SFT on how a capable model solved problems (≈53:53).
+Yang calls this "a new wave of distillation", different from Geoff Hinton's classic knowledge distillation: a small model is trained with SFT on how a capable model solved problems (≈53:53). Lecture 9 compares it with reinforcement learning and with on-policy distillation: see [weight optimization](weight-optimization.md).
 
 ## Gorilla: many similar APIs, and a measure of hallucination
 
