@@ -53,7 +53,7 @@ Topic pages that mix lectures are listed under each one: check only that lecture
 
 ### B. Slides against the PDFs
 
-The 99 rendered slides that no independent reader has checked. Use Sonnet readers with high-resolution crops, one per
+The 99 rendered slides that no independent reader had checked when this run was planned. Use Sonnet readers with high-resolution crops, one per
 deck, returning differences as text. Charts and diagrams first.
 
 - [x] Lecture 1 (15), no error of meaning: 30, 33, 38, 41, 42, 43, 47, 48, 51, 53, 57, 59, 66, 67, 68; also 62 (approximate values)
@@ -76,7 +76,8 @@ deck, returning differences as text. Charts and diagrams first.
 
 - [ ] Script: every ≈time on every wiki page exists in the transcript it cites (done for lectures 1 and 4–6)
 - [ ] The same fact told on two pages agrees, above all ReAct and Reflexion results, Toolformer and Gorilla, context
-      rot, compaction, and workflows against agents
+      rot, compaction, and workflows against agents.
+      Lecture 1 done: Toolformer and Gorilla agree with lecture 4's pages, the email story with lecture 2's
 - [ ] Captions: no truncated or doubled text (`reasoning-in-agents` has "Du et al.,."), and each says what to look at.
       Lecture 1 done
 - [ ] No page still calls a covered lecture uncovered, and no page ranks lectures

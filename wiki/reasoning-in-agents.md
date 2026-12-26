@@ -10,7 +10,7 @@ For an agent, reasoning is a set of "internal actions that update the agent's ow
 
 ## Why reason before acting
 
-Mapping an observation straight to an action is hard, and it makes the agent difficult to audit or improve (≈29:40). In slide 34's example the agent is cooking, sees that the salt is out, and turns right. That action makes sense only with the step in between: the dish should be savory, so soy sauce will do, and it is in the cabinet on the right (≈29:40). Writing the step down has two benefits. **Generalization**: the same reasoning can work in new, similar situations. **Alignment**: a person can read why the agent acted (≈30:25). Yang adds a caution that the written chain may not faithfully reflect what the model actually computes (≈28:53).
+Mapping an observation straight to an action is hard, and it makes the agent difficult to audit or improve. In slide 34's example the agent is cooking, sees that the salt is out, and turns right. That action makes sense only with the step in between: the dish should be savory, so soy sauce will do, and it is in the cabinet on the right (≈29:40). Writing the step down has two benefits. **Generalization**: the same reasoning can work in new, similar situations. **Alignment**: a person can read why the agent acted (≈30:25). Yang adds a caution that the written chain may not faithfully reflect what the model actually computes (≈28:53).
 
 ## ReAct: interleave thought, action and observation
 

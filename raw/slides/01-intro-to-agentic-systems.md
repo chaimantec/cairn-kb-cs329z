@@ -644,7 +644,7 @@ A downward block arrow leads from "Prompt" into the bottom half, "Self-consisten
 > Q: Janet's ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder for \$2 per egg. How much does she make every day?
 > A:
 
-It feeds a "Language model", which branches into three outputs inside a dashed outline labelled "Sample a diverse set of reasoning paths":
+It feeds a "Language model", which branches into three outputs. A dashed outline labelled "Sample a diverse set of reasoning paths" encloses their reasoning text, with the three answers outside it to the right:
 
 1. (green) "She has 16 - 3 - 4 = 9 eggs left. So she makes \$2 \* 9 = \$18 per day." — "The answer is \$18."
 2. (red) "This means she she [sic] sells the remainder for \$2 \* (16 - 4 - 3) = \$26 per day." — "The answer is \$26."
