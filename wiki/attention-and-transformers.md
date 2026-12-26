@@ -2,18 +2,18 @@
 
 **Covered so far in:** [lecture 2](02-llms-for-builders.md), 17:05–29:39. Slide numbers are lecture 2's. The deck draws this one piece per page; the finished diagrams are slides 43, 48, 54 and 60.
 
-A transformer turns a sequence of tokens into, for each position, a probability distribution over the next token. The lecture builds the **decoder-only** version, since the original encoder–decoder design (slide 27) is not what most modern language models use (≈17:05).
+A transformer turns a sequence of tokens into, for each position, a probability distribution over the next token. The lecture builds the **decoder-only** version, since the original encoder–decoder design (slide 27) is not what a lot of modern language models use; they are decoder-only (≈17:05).
 
 ![Slide 27 — Transformers: Attention Is All You Need (2017)](../raw/images/02-llms-for-builders/slide-27.jpg)
 
-*Lecture 2, slide 27: Transformers: Attention Is All You Need (2017). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 27: The original encoder–decoder transformer. The encoder is covered up; the lecture builds only the decoder, on the right. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ## The attention layer, step by step
 
 Take the four tokens "The class was about", so the sequence length is $n = 4$ (slides 33–43, ≈18:42).
 
 1. **Embed.** Each token becomes a vector from a trained table, and a positional embedding is added.
-2. **Normalize.** Layer norm rescales each vector.
+2. **Normalize.** Layer norm rescales each vector using its mean and variance.
 3. **Project three ways.** Multiplying by the weight matrices $W_Q$, $W_K$ and $W_V$ gives queries $Q$, keys $K$ and values $V$, one row per token. The small added vectors in the diagram are biases (≈22:38).
 4. **Score.** $QK^T$ is an $n \times n$ matrix holding one score for every pair of tokens.
 5. **Mask.** Scores for later tokens are blacked out.
@@ -35,7 +35,7 @@ During training the whole sequence is visible, so "The" could look ahead at "cla
 
 ### Why positional embeddings, if the mask already depends on order
 
-A student asks exactly this (≈24:10). Without positions, the same tokens would attend to each other in the same way whatever their order. An audience member adds a refinement: the mask does leak a little order information, but a model would have to learn to count from it, token by token, and in practice networks do not. Giving each token its position is far easier.
+A student asks exactly this (≈24:10). Without positions, the same tokens would attend to each other in the same way whatever their order. An audience member adds a refinement: the mask does leak a little order information, but a model would have to learn to count from it, token by token, and networks generally do not. Simply telling it the position avoids that (≈24:58–25:44).
 
 Positional embeddings matter to a builder in two more places. They are what limits [context length](linear-attention.md#what-sets-the-context-limit), and they are why [inserting text early in the context](context-engineering.md#add-sequentially) invalidates the cache.
 
@@ -66,6 +66,6 @@ Slide 61 compares layer types, with $n$ the sequence length and $d$ the represen
 | Self-attention | $O(n^2 \cdot d)$ | $O(1)$ |
 | Recurrent | $O(n \cdot d^2)$ | $O(n)$ |
 
-A recurrent network must finish token 1 before starting token 2. A transformer processes all positions at once, which suits GPUs and is a large part of why it won (≈28:54). It was also cheaper at the time: the big transformer scored 28.4 BLEU on English–German for $2.3 \times 10^{19}$ training FLOPs, against 26.36 for an ensemble that cost $7.7 \times 10^{19}$ (slide 62).
+A recurrent network must finish token 1 before starting token 2. A transformer processes all positions at once, which suits GPUs and is a large part of why it won (≈28:54). Slide 62, on translation, is headed "Transformers were better and cheaper". The base model has the lowest training cost in the table, $3.3 \times 10^{18}$ FLOPs, and still beats every earlier model on English–German with 27.3 BLEU. The big model has the best score, 28.4, for $2.3 \times 10^{19}$. Ryan adds that "big" then meant, he thinks, about 200 million parameters (≈29:39).
 
 The price is the $n^2$. Every token attends to every earlier one, so doubling the context quadruples the attention work. [Linear attention](linear-attention.md) is one response to this, and the [KV cache](kv-cache-prefill-decode.md) is what avoids redoing it for every generated token.

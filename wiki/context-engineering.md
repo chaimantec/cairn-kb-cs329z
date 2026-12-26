@@ -12,11 +12,11 @@ Prompt engineering asks how to word one request. Context engineering asks what s
 
 It costs more, since attention is quadratic in context length. But the lecture's main reason is that it works *worse* (≈1:11:33). This is **context rot**.
 
-The OOLONG benchmark asks questions that need the whole input, for example whether more economy articles appeared in September or in August (slide 163). As the input grows, every strong model declines (slide 164). Gemini 2.5 Pro falls from about 0.88 at 8K tokens to about 0.13 at 256K, which is below the random baseline of about 0.21. (Values are read off a chart.)
+The OOLONG benchmark asks questions that need the whole input, for example whether more economy articles appeared in September or in August (slide 163). As the input grows, the models that do well on short inputs all decline (slide 164, ≈1:11:33–1:12:20). Gemini 2.5 Pro falls from about 0.88 at 8K tokens to about 0.13 at 256K, which is below the random baseline of about 0.21. (Values are read off a chart.)
 
 ![Slide 163 — Why not just put everything? Context Rot](../raw/images/02-llms-for-builders/slide-163.jpg)
 
-*Lecture 2, slide 163: Why not just put everything? Context Rot. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 163: Two OOLONG questions. Each needs the model to go through the whole input and count. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ![Slide 164 — Why not just put everything? Context Rot](../raw/images/02-llms-for-builders/slide-164.jpg)
 
@@ -32,7 +32,7 @@ There is "no one way to build the context" (slide 165), and homework 1 asks you 
 
 ## Avoid bloat
 
-A few tools may be all you need. The Pi harness has only read, write, edit and bash. HarnessTax compared it with Codex and Claude Code on Terminal-Bench 2, using the same four models in each (slide 166, ≈1:12:20–1:13:05):
+Sometimes a few tools are all you need. The Pi harness has only read, write, edit and bash. HarnessTax compared it with Codex and Claude Code on Terminal-Bench 2, using the same four models in each (slide 166, ≈1:12:20–1:13:05):
 
 | Model | Pi | Codex | Claude Code |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Rather than loading every memory or file, search for the ones that matter and ad
 
 ![Slide 167 — Avoid bloat](../raw/images/02-llms-for-builders/slide-167.jpg)
 
-*Lecture 2, slide 167: Avoid bloat. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 167: Retrieval sits between the prompt and the model, and passes on only what is relevant. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ## Add sequentially
 
@@ -61,15 +61,15 @@ Suppose the user attaches a document halfway through a conversation. Putting it 
 
 ![Slide 169 — Add sequentially](../raw/images/02-llms-for-builders/slide-169.png)
 
-*Lecture 2, slide 169: Add sequentially. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 169: Inserting a token at the front moves all the others, so the cached keys and values are no longer valid. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ## Evaluate empirically
 
-Should the context be Markdown or YAML? Which tools should be listed? Set up a benchmark and test it (≈1:14:37). Slide 170 uses Toolformer with its tools on and off as the model of such an experiment.
+Should the context be Markdown or YAML? Set up a benchmark and test it (≈1:14:37). Slide 170 gives a simple example of such an experiment: Toolformer with its tools on and off.
 
 ![Slide 170 — Evaluate context choices empirically](../raw/images/02-llms-for-builders/slide-170.jpg)
 
-*Lecture 2, slide 170: Evaluate context choices empirically. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 170: Each plot compares Toolformer with its tools (blue) and without them (salmon), at five model sizes. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ## Compaction
 
@@ -79,14 +79,14 @@ The example is a real one. A user told an agent to suggest emails for deletion b
 
 ## A different philosophy: recursive language models
 
-Recursive language models (RLMs) try to avoid compaction altogether (slide 172, ≈1:16:08). The long prompt never enters the model's context. It is stored as a *variable* in a code environment, and the model writes code to look at the first hundred characters, split it into chapters, and call another copy of itself on each part. Only the results come back.
+Recursive language models (RLMs) are a recent idea that may avoid compaction (slide 172, ≈1:15:23–1:16:08). The long prompt is not put into the model's context. It is stored as a *variable* in a code environment, and the model writes code to look at the first hundred characters, split it into chapters, and call another copy of itself on each part. Only the results come back.
 
 ![Slide 172 — Different Philosophy: Recursive LMs (RLMs)](../raw/images/02-llms-for-builders/slide-172.jpg)
 
 *Lecture 2, slide 172: The prompt is loaded as a variable, and the model queries parts of it by calling itself. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
-On OOLONG with 263k tokens of context, GPT-5-mini scores 23.2% on its own and 51.1% as an RLM, more than plain GPT-5 at 34.2% (slide 173).
+On OOLONG with 263k tokens of context, GPT-5-mini scores 23.2% on its own and 51.1% as an RLM, more than plain GPT-5 at 34.2% (slide 173, ≈1:16:55).
 
 ![Slide 173 — Recursive LMs (RLMs)](../raw/images/02-llms-for-builders/slide-173.jpg)
 
-*Lecture 2, slide 173: Recursive LMs (RLMs). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 173: On a 263k-token task, GPT-5-mini as an RLM (teal) beats plain GPT-5 (red). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*

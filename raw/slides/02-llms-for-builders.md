@@ -4,7 +4,7 @@ lecture: 2
 slides: 176
 source_pdf: https://web.stanford.edu/class/cs329z/slides/lecture02.pdf
 note: The deck prints no slide numbers. Slide N here is PDF page N.
-figure_audit: 29 figure- and table-heavy slides (2, 18, 20, 21, 43, 48, 61, 62, 82-84, 88, 90, 103, 104, 110, 118, 123, 124, 137, 142, 146, 148, 154, 158, 164, 166, 170, 173) were checked against high-resolution crops of the PDF by independent readers. 25 agreed; one small correction each on slides 2, 90, 110 and 154 is applied. Values read off charts are approximate.
+figure_audit: 29 figure- and table-heavy slides (2, 18, 20, 21, 43, 48, 61, 62, 82-84, 88, 90, 103, 104, 110, 118, 123, 124, 137, 142, 146, 148, 154, 158, 164, 166, 170, 173) were checked against high-resolution crops of the PDF by independent readers. 25 agreed; one small correction each on slides 2, 90, 110 and 154 is applied. Another 39 (11, 27, 54, 60, 64, 67, 71, 96, 100, 102, 105-107, 109, 111, 113, 114, 116, 117, 121, 122, 133-136, 139, 140, 144, 145, 147, 150, 152, 153, 157, 161, 163, 167, 169, 172) were checked by an independent reader against 1800-pixel renders, eight of them again in close-up; 38 agreed and slide 64 is corrected. Values read off charts are approximate.
 images: 63 slides have a rendered image, embedded under their heading. The other 113 are the title and section dividers, intermediate steps of drawings built up one piece per page (the finished step is rendered), and text, code and tables already transcribed exactly.
 ---
 
@@ -553,7 +553,7 @@ Heading at left reads "Attention Layer", a down arrow, then "Linear Attention". 
 Diagram, bottom to top:
 
 - A box "The" points up to a token embedding (red dots); a second vector (black dots) is added to it ("+"), giving a dark-red vector. An arrow takes this vector into the first row of a matrix wrapped in "Layer Norm( )".
-- The normalized matrix feeds three weight blocks: $W_Q$ (yellow), $W_K$ (red), $W_V$ (blue). They produce matrices labelled Q, $K^T$ and V, each with an added black vector ("+"). Q, the row of $K^T$ and V are drawn with three dots, filled for one token.
+- The normalized matrix feeds three weight blocks: $W_Q$ (yellow), $W_K$ (red), $W_V$ (blue). They produce matrices labelled Q, $K^T$ and V, each with an added black vector ("+"). The first row of Q, the first column of $K^T$ and the first row of V are filled for this one token, three dots each.
 - Q and $K^T$ are multiplied (⊗). The product is a square matrix with a black staircase region in the upper right (the mask). It is written $\text{Softmax}( \ldots \div \sqrt{d_k} ) =$ and yields a square matrix of weights (orange dot in the first cell).
 - That matrix is multiplied (⊗) by V, giving a matrix (brown dots), which goes into $W_O$ (pink) to produce the output matrix (pink dots), with an added black vector ("+").
 - A skip connection (circled "+") runs from the Layer Norm input side up to the output matrix.

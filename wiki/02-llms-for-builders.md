@@ -25,19 +25,19 @@ Here $x_{\lt t}$ means all tokens before position $t$. For "The class was about 
 $1.2 \times 10^{-17}$ (slide 8), which is why implementations add log probabilities instead of multiplying.
 
 Ryan asks whether this makes a language model generative or discriminative (slides 10–13, ≈5:26). His answer is generative,
-because it models the probability of whole sequences and can be sampled from. He calls the boundary fuzzy, since each step
-does choose among tokens.
+because it models the probability of whole sequences, which also means that it can be sampled from (≈6:59). He calls the
+boundary fuzzy, since each step does choose among tokens.
 
 ![Slide 11 — Discriminative vs. Generative](../raw/images/02-llms-for-builders/slide-11.jpg)
 
-*Lecture 2, slide 11: Discriminative vs. Generative. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 11: A discriminative model learns the line between classes (left); a generative one learns how each class is distributed (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ### Sampling
 
 At each step the model gives a probability to every token in its vocabulary, and a **decoding strategy** picks one
-(slides 15–19, ≈7:47). *Greedy* decoding takes the most likely token. *Top-p* (nucleus) sampling keeps the most likely tokens
+(slides 15–19, ≈7:47–9:20). *Greedy* decoding takes the most likely token. *Top-p* (nucleus) sampling keeps the most likely tokens
 until their probabilities add up to $p$, then samples among them. *Top-k* samples among the $k$ most likely. *Beam search* keeps
-several partial sequences alive and decides later, at a higher cost in time and memory (slide 21).
+several partial sequences alive and decides later, at a higher cost in time and memory (slides 21–22, ≈10:06–10:54).
 
 ![Slide 18 — Sampling strategies](../raw/images/02-llms-for-builders/slide-18.jpg)
 
@@ -45,13 +45,13 @@ several partial sequences alive and decides later, at a higher cost in time and 
 
 ![Slide 21 — Beam Search](../raw/images/02-llms-for-builders/slide-21.jpg)
 
-*Lecture 2, slide 21: Beam Search. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 21: Beam search follows several candidate words at each step (green) and decides later which sequence to keep. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 **Temperature** $T$ controls how spread out the distribution is. In the slide's example, "I am tired, I will take a ___", the word
 "nap" has nearly all the probability at $T = 0.1$ and only about a third at $T = 2.0$ (slide 20). The slide says to divide the
-*probabilities* by $T$ and renormalize; Ryan gives the usual form aloud, which is to divide the *logits*, before they are
-turned into probabilities (≈10:06). Low temperature suits predictable work such as math and code; higher
-temperature helps when diversity matters, as in creative writing (slide 22).
+*probabilities* by $T$ and renormalize; Ryan corrects this aloud to dividing the *logits*, before they are
+turned into probabilities (≈10:06). Math and code are more predictable, so they may call for a lower temperature, while creative
+writing may benefit from a higher one (slide 22, ≈10:54).
 
 ![Slide 20 — Temperature](../raw/images/02-llms-for-builders/slide-20.png)
 
@@ -71,7 +71,7 @@ reason for the causal mask, is on [attention and transformers](attention-and-tra
 
 The consequence for builders is in one table (slide 61, ≈28:05). Self-attention needs only $O(1)$ sequential operations, so a whole
 sequence trains in one parallel pass, while a recurrent network needs $O(n)$. The price is $O(n^2)$ cost per layer in the
-sequence length $n$: long context is expensive. When introduced, the transformer was both better and cheaper to train than its rivals (slide 62).
+sequence length $n$: long context is expensive. Slide 62 adds that transformers were "better and cheaper" than the translation models of their time.
 
 **Linear attention** drops the softmax so that keys and values can be multiplied first, which replaces the growing cache with a
 fixed-size state (slides 63–82, ≈29:39). It is much faster and lighter (slide 83), but everything seen so far must be squeezed into that
@@ -105,11 +105,11 @@ came next (slides 93–100, ≈36:42). Then come three phases (slides 101–118)
 
 ![Slide 96 — Probabilities of the next-token candidates](../raw/images/02-llms-for-builders/slide-96.png)
 
-*Lecture 2, slide 96: Probabilities of the next-token candidates. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 96: The model's top candidates after "The class was about". The training text continues with "how", which got 0.0124. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ![Slide 100 — Cross Entropy Loss](../raw/images/02-llms-for-builders/slide-100.jpg)
 
-*Lecture 2, slide 100: Cross Entropy Loss. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 100: Cross-entropy: the blue term is 1 only for the token that is really in the data, so only its log probability counts. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ![Slide 103 — Data](../raw/images/02-llms-for-builders/slide-103.jpg)
 
@@ -153,10 +153,10 @@ The last part returns to the agent diagram of lecture 1, with the LLM core circl
 
 ![Slide 150 — Agents: Key Components](../raw/images/02-llms-for-builders/slide-150.jpg)
 
-*Lecture 2, slide 150: Agents: Key Components. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 150: The agent diagram from lecture 1, with the LLM core circled as this lecture's subject. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 **Structured output.** Components of a compound system need a shared contract (slide 152). Constrained decoding forces the output
-into a format and can be faster as well as safer (slides 153–154); DSPy signatures declare typed inputs and outputs (slides 155–156); and when the
+into a format and is also faster (slides 153–154); DSPy signatures declare typed inputs and outputs (slides 155–156); and when the
 answer is a choice, a classifier head or a "System One" model scores the options directly (slides 157–158). See
 [structured output](structured-output.md).
 
@@ -165,8 +165,8 @@ answer is a choice, a classifier head or a "System One" model scores the options
 *Lecture 2, slide 153: A compressed state machine emits forced text in one step and calls the model only for real choices. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 **Context engineering.** The question is no longer how to word one prompt but what to curate into a limited window at every step
-(slide 161, ≈1:10:00). Filling the window is costly and also hurts accuracy: on the OOLONG benchmark, every strong model gets worse as
-context grows (slides 163–164). Homework 1 asks students to design this themselves. The advice covers avoiding bloat, retrieving what is relevant,
+(slide 161, ≈1:10:00). Filling the window is costly and also hurts accuracy: on the OOLONG benchmark, the models that do well on short
+inputs all get worse as the context grows (slides 163–164). Homework 1 asks students to design this themselves. The advice covers avoiding bloat, retrieving what is relevant,
 appending rather than inserting so the KV cache stays valid, testing choices empirically, and being careful with compaction (slides 165–171).
 Recursive language models, which treat the prompt as a variable to be explored with code, are presented as a different philosophy (slides 172–173). See
 [context engineering](context-engineering.md).
@@ -185,13 +185,14 @@ Recursive language models, which treat the prompt as a variable to be explored w
 
 ## Questions from the room
 
-- *What are temperature's bounds?* It is only a scaling factor, not something directly interpretable (≈11:40). It can be changed
-  during use, and Ryan sees no reason that would invalidate the KV cache (≈13:14).
-- *How do you choose among beams?* With an external verifier or value function if there is one, or by the model's own sequence
-  probability (≈13:14–14:02).
+- *What are temperature's bounds?* There is no fixed range. It is a scaling factor, and a particular value is not very interpretable (≈11:40).
+- *Can the temperature change during use?* Ryan has not seen it done much but thinks it would be fine. Off the top of his head, he cannot think of
+  a reason it would invalidate the KV cache (≈13:14).
+- *How do you choose among beams?* With an external verifier or value function if there is one, or by the model's own probability
+  for the sequence a few tokens further on (≈13:14–14:02).
 - *Why add positional embeddings if the causal mask already depends on order?* Without them attention cannot tell which token came first. An
-  audience member adds that the mask does carry a little ordering information, but models generally do not learn to use it (≈24:10–25:44).
-- *What data trains long-horizon tasks?* Mostly agentic RL environments, either built by hand or synthetic, with code the easiest and most common
-  (≈48:59–50:33).
-- *Has the web's data plateaued?* Ryan thinks the web will eventually saturate and that more will rest on RL; he notes that open models use no more than about
+  audience member adds that the mask does carry a little ordering information, but so little that models generally do not learn to use it (≈24:10–25:44).
+- *What data trains long-horizon tasks?* A lot of it is agentic RL environments, built by hired people or synthetically, with code by far the easiest and
+  most common. Separately, pretraining can be extended to longer documents, so that the model learns to handle long contexts (≈48:59–50:33).
+- *Has the web's data plateaued?* Ryan thinks we will reach a point where the web has given what it can, and that RL may then have to push models further. He notes that open models use no more than about
   36 trillion pretraining tokens, and that fully synthetic pretraining is possible but not recommended, because the web's diversity is its strength (≈50:33–51:20).

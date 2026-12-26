@@ -10,7 +10,7 @@ Test-time (or inference-time) scaling means spending more computation *when answ
 
 ![Slide 139 — Chain of Thought](../raw/images/02-llms-for-builders/slide-139.jpg)
 
-*Lecture 2, slide 139: Chain of Thought. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 139: The same question without reasoning (left, wrong) and with it (right, correct). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 **Reasoning models** are trained to do this at length, not just prompted (slides 140–141, ≈1:00:47). They catch their own errors in the middle of the text: "Wait, that can't be right." They cost more because they generate more tokens.
 
@@ -22,11 +22,11 @@ Releases now show this as a curve of score against cost per task, one point per 
 
 ## How effort levels are trained
 
-With an open model such as GPT-OSS, the level is a line in the system prompt, `Reasoning: low`, `medium` or `high` (slide 143). Slide 144 gives two ways to teach a model to obey it (≈1:02:20–1:03:52).
+In GPT-OSS, for instance, the level is a line in the system prompt, `Reasoning: low`, `medium` or `high` (slide 143, ≈1:02:20). Slide 144 gives two ways to teach a model to obey it (≈1:02:20–1:03:52).
 
 ![Slide 144 — Some ways it is done:](../raw/images/02-llms-for-builders/slide-144.png)
 
-*Lecture 2, slide 144: Some ways it is done:. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 144: Two reward designs: Inkling charges for each token (left); Kimi K3 penalizes being wrong and over budget (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 **Inkling (Thinking Machines)** charges for tokens. For an effort level $e$ the reward is
 
@@ -34,7 +34,7 @@ $$R(e) = R_{\mathrm{task}} - \lambda(e) N_{\mathrm{tokens}}$$
 
 where $R_{\mathrm{task}}$ is the reward for solving the task, $N_{\mathrm{tokens}}$ the number of tokens used and $\lambda(e)$ the price per token. A high price teaches brevity (low effort) and a low price allows long reasoning (high effort).
 
-**Kimi K3 (Moonshot)** gives 1 for a correct answer, 0 for a wrong one, and −1 for one that is wrong *and* over budget. Going over budget is fine only if it pays off. Nine teacher models, three domains at three effort levels, are trained this way and distilled into one student.
+**Kimi K3 (Moonshot)** gives 1 for a correct answer, 0 for a wrong one, and −1 for one that is wrong *and* over budget. So going over budget costs nothing if the answer is right. Nine teacher models, three domains at three effort levels, are trained this way and distilled into one student.
 
 ## Many answers
 
@@ -42,7 +42,7 @@ where $R_{\mathrm{task}}$ is the reward for solving the task, $N_{\mathrm{tokens
 
 ![Slide 145 — Scaling with Repeated Sampling](../raw/images/02-llms-for-builders/slide-145.jpg)
 
-*Lecture 2, slide 145: Scaling with Repeated Sampling. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 145: Sample many candidates, then let a verifier pick. Each half has its own problem: coverage and precision. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ![Slide 146 — Scaling with Repeated Sampling](../raw/images/02-llms-for-builders/slide-146.jpg)
 
@@ -52,7 +52,7 @@ where $R_{\mathrm{task}}$ is the reward for solving the task, $N_{\mathrm{tokens
 
 ![Slide 147 — What if you don't have a verifier? Self-Consistency](../raw/images/02-llms-for-builders/slide-147.jpg)
 
-*Lecture 2, slide 147: What if you don't have a verifier? Self-Consistency. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+*Lecture 2, slide 147: One greedy answer is wrong (top); three samples vote for the right one (bottom). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
 ![Slide 148 — What if you don't have a verifier? Self-Consistency](../raw/images/02-llms-for-builders/slide-148.jpg)
 

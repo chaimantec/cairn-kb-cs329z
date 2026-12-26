@@ -39,7 +39,7 @@ A single call has four stages (slide 58, ≈58:31):
 | Validate | check the schema, possibly with constrained decoding | `path: string` |
 | Execute | run in a sandbox and return the result to the context | `def add(a, b): …` |
 
-The first stage explains why tool descriptions cost context, and why [too many tools can hurt](context-engineering.md#avoid-bloat). The third is where [structured output](structured-output.md) comes in: lecture 2 makes the point that if the surrounding program cannot parse the call, the tool is never run (≈1:10:00). Lecture 2 also notes that formats vary widely in practice, and that having the model write code or shell commands is perhaps the most common and most effective (≈1:09:15).
+The first stage explains why tool descriptions cost context, and why [too many tools can hurt](context-engineering.md#avoid-bloat). The third is where [structured output](structured-output.md) comes in: lecture 2 makes the point that if the surrounding program cannot parse the call, the tool is never run (≈1:10:00). Lecture 2 also notes that formats vary widely in practice, and that having the model write code or shell commands is perhaps the most common way and maybe the most effective (≈1:09:15).
 
 ## Model Context Protocol (MCP)
 
