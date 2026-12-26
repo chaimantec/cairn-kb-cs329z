@@ -1,0 +1,26 @@
+# Licence and attribution
+
+This repository is a study aid compiled from **CS329Z — Engineering AI Agents** (Stanford University, Autumn 2026), taught by Diyi Yang, Michael Ryan and John Yang. It is not an official course publication. Course site: <https://cs329z.stanford.edu/>.
+
+## What the `LICENSE` file covers
+
+[`LICENSE`](LICENSE) applies to what was written for this repository: the pages in `wiki/`, `INDEX.md` and the supporting files. It does **not** apply to the course's own material, which stays with its owners.
+
+## Course material
+
+- `raw/transcripts/`: the published captions of the lecture videos on YouTube, regrouped into timestamped paragraphs. The files directly in the folder are lightly edited; `original/` is unedited.
+- `raw/slides/`: a slide-by-slide transcription of three lecture decks, with figures described in prose.
+- `raw/images/`: renders of 124 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
+  - `01-intro-to-agentic-systems/`: 35 slides of [lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)
+  - `02-llms-for-builders/`: 63 slides of [lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)
+  - `03-retrieval-augmented-generation/`: 26 slides of [lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)
+
+The decks are publicly available on the course site and **state no licence**. They are the work of the course's instructors, and nothing here grants rights to them. The PDFs themselves are linked, not copied.
+
+## Third-party figures inside the slides
+
+Many slides reproduce figures from research papers, product announcements and websites. Those belong to their authors. Where a slide prints a source, its entry in `raw/slides/` gives it.
+
+## Removal
+
+If you hold rights to something here and would like it taken down, open an issue on this repository. An image can be removed by deleting its file and the lines that link to it.

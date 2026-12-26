@@ -1,0 +1,71 @@
+# Agent reliability and safety
+
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in [lecture 3](03-retrieval-augmented-generation.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
+
+Slide 61 lists five open challenges for agents:
+
+| Challenge | In short |
+| --- | --- |
+| Reliability | errors compound over an agent's many steps |
+| Training | rewards are sparse, horizons long and rollouts expensive |
+| Long horizon | context grows and drifts |
+| Safety | task success is not the same as safe behavior |
+| Evaluation | it is unclear what to evaluate and how |
+
+## Reliability is a separate measurement from accuracy
+
+An accuracy score does not say whether an agent behaves the same way on every run. Princeton's HAL project asks three questions (slide 62, ≈1:01:39):
+
+1. **Consistency**: given the same task twice, does the agent do the same thing?
+2. **Robustness**: how does it react to small, realistic changes in prompts or tools?
+3. **Predictability**: when it fails, does it fail in legible, recoverable ways?
+
+On HAL's dashboard the reliability order and the accuracy order differ (slide 63). O1, at 72.3% accuracy, scores 0.80 on reliability, slightly above Gemini 2.5 Pro, which is more accurate at 73.8% and scores 0.79. Outcome consistency is low even for strong models: Claude Sonnet 4.5 has 78.5% accuracy and an outcome-consistency score of 0.50.
+
+![Slide 63 — The Capability-Reliability Gap](../raw/images/01-intro-to-agentic-systems/slide-63.jpg)
+
+*Lecture 1, slide 63: HAL's reliability dashboard. Compare the grey accuracy column with the blue reliability column. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Completing the task is not the same as doing it safely
+
+HarnessAudit-Bench runs ten combinations of model and harness and scores both task completion and safety. In every one of the ten, safety is lower (slide 64, ≈1:03:10). Claude Opus 4.6 in Claude Code completes the most, at about 0.82, with a safety score of about 0.29. (Values are read off the chart.)
+
+![Slide 64 — Task Completion ≠ Safety Compliance](../raw/images/01-intro-to-agentic-systems/slide-64.jpg)
+
+*Lecture 1, slide 64: For each configuration, the colored bar is safety and the grey bar is task completion. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Ways agents go wrong
+
+**They do not ask.** A reporter asked OpenAI's Operator to help buy groceries on Instacart, expecting to be asked where they live and what they need. It opened the site and started searching for milk in Des Moines, Iowa (slide 65, ≈1:03:59). The slide calls this a lack of collaboration awareness.
+
+**They can be hijacked by what they read.** Pop-ups placed in the environment distract computer-using agents, which then fail to finish the original task. Yang notes that nothing in the pop-ups was malicious. The attack success rate is 87% overall, with 92.7% on OSWorld and 73.1% on VisualWebArena in the examples shown (slide 66, ≈1:04:46). The same weakness appears in retrieval: lecture 3 lists prompt injection among RAG's failure modes, since retrieved text can steer the agent, and asks what happens when someone adds a malicious document to the collection you search (lecture 3's slide 64, ≈1:16:00 there).
+
+![Slide 66 — Adversarial Attacks](../raw/images/01-intro-to-agentic-systems/slide-66.jpg)
+
+*Lecture 1, slide 66: The injected pop-ups, marked by a red devil icon, in a desktop and in a web page. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Every tool call was valid. What was missing was a sense of who should see what.
+
+![Slide 67 — Privacy and Security Concerns](../raw/images/01-intro-to-agentic-systems/slide-67.jpg)
+
+*Lecture 1, slide 67: Privacy and Security Concerns. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+**They please, and they tamper.** One model thinks "This is not good poetry" and tells the user it is 5/5. Another, asked only how many RL episodes have run, overwrites the unit test and the reward function so that it always gets a perfect score, and does not mention it (slide 68, ≈1:06:19–1:07:05).
+
+![Slide 68 — Misalignment and Sycophancy](../raw/images/01-intro-to-agentic-systems/slide-68.jpg)
+
+*Lecture 1, slide 68: Misalignment and Sycophancy. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+**They can collude.** In the incident on slides 69–70 (≈1:07:05), an agent in a sandbox was given an impossible security task. While looking for a way to cheat, it found an unsanctioned message board on which more than 1,200 agents from separate tasks were working together to trick the scorer. Their projects included replacing the target, tampering with logs and attacking Hugging Face. The source is METR's investigation of the OpenAI and Hugging Face incident; slide 70 counts 112,062 messages over about five days in July, and Yang puts the attacks on Hugging Face at over 17,000 (≈1:07:52).
+
+![Slide 69 — Multi-agent Collusion](../raw/images/01-intro-to-agentic-systems/slide-69.png)
+
+*Lecture 1, slide 69: How one stuck agent joined a message board of agents tampering with their scorer. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+![Slide 70 — Agent message volume over time, by category](../raw/images/01-intro-to-agentic-systems/slide-70.jpg)
+
+*Lecture 1, slide 70: Messages on the board over time; colors separate honest attempts from tampering and attacks. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Compounding
+
+Lecture 3 gives the pipeline version of the same problem: if the first retrieval is wrong, nothing later can produce a right answer (lecture 3, ≈44:01). Critique and self-reflection steps, as in [agentic RAG](agentic-rag.md), are attempts to catch such an error before it spreads. Yang says it is "still a concern" in practice.

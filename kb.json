@@ -1,0 +1,55 @@
+{
+  "kbVersion": 1,
+  "course": {
+    "code": "CS329Z",
+    "title": "Engineering AI Agents",
+    "instructor": "Diyi Yang, Michael Ryan and John Yang",
+    "term": "Autumn 2026",
+    "catalogId": "a5f84ce5-9f34-4f67-ae60-0ae7aa60d501",
+    "courseUrl": "https://web.stanford.edu/class/cs329z/"
+  },
+  "coverage": {
+    "lecturesCovered": 3,
+    "lecturesTotal": 18,
+    "transcripts": 3,
+    "wikiLecturePages": 3,
+    "wikiTopicPages": 18,
+    "note": "Lectures 1-3 only. lecturesTotal counts the catalog's recordings; the course site also links a SWE-bench guest lecture that is not in that playlist."
+  },
+  "license": {
+    "file": "LICENSE.md",
+    "summary": "LICENSE (MITNC-1.0) covers the prose written for this repository. Transcripts, slide transcriptions and slide images remain the course's; the decks state no licence."
+  },
+  "materials": {
+    "primary": "slides",
+    "slideDecks": { "available": 17, "transcribed": 3 },
+    "method": "page-images",
+    "figuresAudited": true,
+    "figureAudit": {
+      "decksAudited": 3,
+      "decksTotal": 3,
+      "slidesChecked": 67,
+      "slidesCorrected": 7,
+      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 22, 29 and 16 slides. Not every slide was checked."
+    },
+    "images": {
+      "lecturesWithImages": 3,
+      "files": 124,
+      "byLecture": { "1": 35, "2": 63, "3": 26 },
+      "format": "1400px whole-slide renders",
+      "discovery": "inline in wiki/ and raw/slides/; no index file",
+      "note": "Slides carrying a figure. Repeated build steps, dividers, text, and tables or formulas already transcribed exactly are not rendered."
+    }
+  },
+  "provenance": {
+    "builtBy": ["claude-opus-5-6", "claude-sonnet-5-6"],
+    "caveats": [
+      "Covers lectures 1-3 of 18. Tool use, frameworks, multi-agent systems, optimization and evaluation have their own later lectures, which are not included.",
+      "Values read off charts are approximate and marked as such.",
+      "Lecture 3's printed slide numbers run one ahead of the PDF page from slide 22 on; citations use the printed number.",
+      "Transcripts are YouTube captions with misheard terms restored; the unedited captions are in raw/transcripts/original/."
+    ]
+  },
+  "entryPoint": "INDEX.md",
+  "updated": "2026-12-26"
+}

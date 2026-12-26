@@ -1,0 +1,75 @@
+# Course logistics, project and schedule
+
+**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27) and [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32). The site says that dates may change, so check it for anything current.
+
+CS329Z, *Engineering AI Agents*, is a 3-unit Stanford course, taught in Autumn 2026 by Diyi Yang, Michael Ryan and John Yang, with teaching assistants Owen Queen, Anusheh Chaudry, Shreyas Sharma and Houjun Liu. It met Mondays and Wednesdays, 1:30–2:50 p.m. The prerequisite is any of CS224N, CS224U, CS224V or CS336, or an equivalent background in natural language processing.
+
+The description is worth quoting for what the course is about: students learn "how to engineer agentic systems: the full spectrum from simple LLM pipelines to compound AI systems to autonomous agents." They first build the components from scratch, then learn how frameworks such as DSPy abstract them.
+
+## Grading
+
+| Part | Weight |
+| --- | --- |
+| Project (proposal 5, midway report 5, midpoint demo 5, final submission 15, final demo 10) | 40% |
+| Peer review (paper videos, midway demos, HW2 evaluations, final demos; 5 each) | 20% |
+| Homework (two, 7.5 each) | 15% |
+| Quizzes on the homework (two, 7.5 each) | 15% |
+| Paper video, 10–15 minutes | 10% |
+
+## Homework
+
+- **HW1, Build an Agentic Harness** ([code](https://github.com/cs329z/assignment1-harness), released October 5, due October 30). Build a company's internal AI assistant with no agent framework: a chat-completion call and your own code. It starts with pipelines that retrieve and reason over an email archive and grows into a harness with tools, a terminal, memory and a human in the loop. Lecture 2's [context engineering](context-engineering.md) and lecture 3's retrieval material lead into it.
+- **HW2, Evaluate an Agent** ([code](https://github.com/cs329z/assignment2-harness), released November 1). Design an evaluation suite for a given agent, with code-based graders, at least one LLM judge, tasks described by request, environment, stopping criteria and scorer, and an error analysis.
+
+Each homework is followed by a closed-book quiz on your own design decisions. This knowledge base does not contain the assignments or solutions to them.
+
+## AI policy
+
+AI-generated code is allowed in homework and the project, provided you can validate and explain all of it, which oral examinations check. AI may not write the project reports, though it may help with brainstorming and feedback. Submitting work you do not understand is an Honor Code violation. Lecture 1 gives the reasoning: [use AI to learn, not to skip learning](01-intro-to-agentic-systems.md#use-ai-to-learn-not-to-skip-learning).
+
+## The project
+
+Teams of one to three design, build and evaluate an agentic system on a topic of their choice; the site says teams of three have led to the best outcomes. Reports use the ICLR format and need an AI-use disclosure at every stage.
+
+Lecture 3 opens with advice on it (≈0:05–5:32, that lecture's slides 4–8):
+
+- Choose a topic you are excited about, and ask what task the agent does, what research question drives it, what data or API it needs, which framework you will use, and how you will evaluate it.
+- **Evaluate rigorously.** "A demo that works once" will not score highly. Say where the tasks come from, what counts as success, what the baselines are, and where the agent fails.
+- Check that data, frameworks, compute and evaluation are all available. Missing one of them can sink a project (≈4:44).
+- Get your data first, work every week, and aim for results that "teach us something" (≈4:44).
+
+Suggested ideas include a syllabus reader that fills your calendar, a course-schedule optimizer, a research-paper agent, a campus-event recommender, a coding agent for one codebase, and a careful evaluation of an existing agent.
+
+The proposal was due October 9, the midpoint demo and midway report November 6, the demo day was December 9 and the final report was due December 11.
+
+## Schedule
+
+Lectures 1–3 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
+
+| Date | Topic | Slides | Video |
+| --- | --- | --- | --- |
+| Sep 23 | [Introduction: what are agentic systems?](01-intro-to-agentic-systems.md) | [01](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | [video](https://youtu.be/DGI4vucR71w) |
+| Sep 28 | [LLMs for builders](02-llms-for-builders.md) | [02](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) | [video](https://youtu.be/Vr1NzH8bT44) |
+| Sep 30 | [Retrieval-augmented generation](03-retrieval-augmented-generation.md) | [03](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) | [video](https://youtu.be/psLc-46GqY0) |
+| Oct 5 | Tool use and function calling | [04](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | [video](https://youtu.be/s0S38lz6O7M) |
+| Oct 7 | Frameworks and orchestration | [05](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | [video](https://youtu.be/q0Q-Hy8TTps) |
+| Oct 12 | Agent design patterns and scaffolds | [06](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | [video](https://youtu.be/JC_pLC5EX_w) |
+| Oct 14 | Agent memory architectures | [07](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | [video](https://youtu.be/qh5tP6PBZ6U) |
+| Oct 19 | Multi-agent systems | [08](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | [video](https://youtu.be/TlX_ft_PQIM) |
+| Oct 21 | Optimization | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
+| Oct 26 | Guest: Ryan Marten and Alex Shaw on Terminal-Bench | [10](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [video](https://youtu.be/7GW-9ug2nvw) |
+| Oct 28 | What data do agents need? | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
+| Nov 2 | Data selection and quality | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
+| Nov 4 | Evaluation fundamentals and benchmark design | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
+| Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
+| Nov 11 | LLM-as-judge and evaluation infrastructure | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
+| Nov 16 | Guest: Carlos Jimenez and Alexander Wettig on SWE-bench | – | [video](https://youtu.be/heiGKFgvJvk) |
+| Nov 18 | Agent safety and guardrails | [17](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [video](https://youtu.be/svGRZtwuUs4) |
+| Nov 30 | Coding and software agents | [18](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | [video](https://youtu.be/kx6314HoVPI) |
+| Dec 2 | Proactive agents | [19](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | [video](https://youtu.be/qGPH0rxoBwE) |
+
+## Readings for the covered lectures
+
+- **Lecture 1:** Zaharia et al., [The Shift from Models to Compound AI Systems](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/); Weng, [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/); Kapoor et al., [AI Agents That Matter](https://arxiv.org/abs/2407.01502).
+- **Lecture 2:** Vaswani et al., [Attention Is All You Need](https://arxiv.org/abs/1706.03762); Katharopoulos et al., [Transformers are RNNs](https://arxiv.org/abs/2006.16236); Anthropic, [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents).
+- **Lecture 3:** Lewis et al., [Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401); Karpukhin et al., [Dense Passage Retrieval](https://arxiv.org/abs/2004.04906); Khattab and Zaharia, [ColBERT](https://arxiv.org/abs/2004.12832).

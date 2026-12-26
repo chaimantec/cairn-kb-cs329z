@@ -1,0 +1,98 @@
+# Reasoning in agents: ReAct, Reflexion, debate and orchestration
+
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 28:07–42:55. Slide numbers are lecture 1's.
+
+For an agent, reasoning is a set of "internal actions that update the agent's own state" (slide 33). It does not touch the environment. It changes what the agent will do next.
+
+![Slide 33 — Reasoning and Planning](../raw/images/01-intro-to-agentic-systems/slide-33.jpg)
+
+*Lecture 1, slide 33: Reasoning and Planning. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Why reason before acting
+
+Mapping an observation straight to an action can be hard to learn and impossible to explain. In slide 34's example the agent is cooking, sees that the salt is out, and turns right. That action makes sense only with the step in between: the dish should be savory, so soy sauce will do, and it is in the cabinet on the right (≈29:40). Writing the step down has two benefits. **Generalization**: the same reasoning applies to other missing ingredients. **Alignment**: a person can read why the agent acted (≈30:25). Yang adds a caution that the written chain may not faithfully reflect what the model actually computes (≈28:53).
+
+## ReAct: interleave thought, action and observation
+
+Chain-of-thought prompting produces all its reasoning in one pass. ReAct loops: think, act, read the observation, think again (≈38:15). Slides 35–36 show the difference on a HotpotQA question about what else can control the program the Apple Remote was designed for:
+
+- Asked directly, the model answers "iPod". Wrong.
+- Reasoning without acting, it assumes the program is Apple TV and answers with a list of Apple devices. Wrong, and confidently so.
+- With ReAct it searches "Apple Remote", learns that the program was Front Row, searches "Front Row", finds nothing, notices "Front Row (software)" among the suggestions, searches that, and answers "keyboard function keys". Correct.
+
+The failed search is the instructive part. The agent recovers because the failure came back as an observation it could reason about.
+
+### What the numbers say
+
+Slide 37 gives the paper's prompting results:
+
+| Method | HotpotQA (exact match) | FEVER (accuracy) |
+| --- | --- | --- |
+| Standard prompting | 28.7 | 57.1 |
+| Chain of thought (CoT) | 29.4 | 56.3 |
+| CoT with self-consistency | 33.4 | 60.4 |
+| Act only | 25.7 | 58.9 |
+| ReAct | 27.4 | 60.9 |
+| CoT-SC, then ReAct | 34.2 | **64.6** |
+| ReAct, then CoT-SC | **35.1** | 62.0 |
+
+ReAct beats acting alone on both. It does *not* beat chain of thought on HotpotQA; the best results come from combining it with self-consistency. A second table explains why, by classifying failures:
+
+| Failure type | ReAct | CoT |
+| --- | --- | --- |
+| Reasoning error, including repetitive loops | 47% | 16% |
+| Search returned nothing useful | 23% | – |
+| Hallucinated reasoning or facts | 0% | 56% |
+| Right answer, label mismatch | 29% | 28% |
+
+Grounding each step in a search removes hallucination and introduces new ways to go wrong: getting stuck, and depending on what the search returns (≈33:33).
+
+## Self-consistency: sample several times and vote
+
+Instead of one greedy chain of thought, sample several and take the most common final answer (slide 38, ≈34:18). In the example a greedy decode answers $14, while three samples give $18, $26 and $18, so the vote is $18. It needs no verifier. Lecture 2 returns to it as a form of [test-time scaling](test-time-scaling.md).
+
+![Slide 38 — Self-Consistency Wang et al., 2023](../raw/images/01-intro-to-agentic-systems/slide-38.jpg)
+
+*Lecture 1, slide 38: Self-Consistency Wang et al., 2023. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Reflexion: learn from a failed attempt in words
+
+Reflexion adds a loop around the whole attempt (slide 39, ≈35:05). An *actor* tries the task; an *evaluator* judges the trajectory, using a rule, an LLM or unit tests; and a *self-reflection* step writes down what went wrong. That text goes into long-term memory and is read on the next trial. In one example the agent tried to take a pan from stove burner 1; the reflection notes that the pan was not there, and the next attempt goes to burner 2.
+
+![Slide 39 — Reflexion: agents reflect via natural language feedback](../raw/images/01-intro-to-agentic-systems/slide-39.jpg)
+
+*Lecture 1, slide 39: The Reflexion loop (left) and two worked examples of a failed attempt, a written reflection and a corrected attempt (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+On ALFWorld, ReAct with Reflexion climbs from about 63% of environments solved to 94–97% after ten more trials, while ReAct alone levels off at about 75% (slide 40; read off a chart). Hallucination falls from about 32% of environments to about 3%.
+
+![Slide 40 — Reflexion: agents reflect via natural language feedback](../raw/images/01-intro-to-agentic-systems/slide-40.jpg)
+
+*Lecture 1, slide 40: Left: success rate over repeated trials, with and without Reflexion. Right: how often each kind of failure occurs. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+Nothing is trained. In answer to a student, Yang says it is all prompting, with no fine-tuning and no gradient update, even though the paper borrows the word "reinforcement" (≈36:39).
+
+## Multi-agent debate
+
+Several copies of a model answer the same question, read one another's answers and revise (slides 41–42, ≈40:38). On a word problem about gems, agent 1 first answers 225, moves to 560 after seeing agent 2's work, and agrees on the correct 595 in round 3.
+
+![Slide 41 — Multi-agent debate to improve reasoning Du et al.,](../raw/images/01-intro-to-agentic-systems/slide-41.jpg)
+
+*Lecture 1, slide 41: Multi-agent debate to improve reasoning Du et al.,. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+![Slide 42 — Multi-agent debate to improve reasoning Du et al., 2023](../raw/images/01-intro-to-agentic-systems/slide-42.jpg)
+
+*Lecture 1, slide 42: Multi-agent debate to improve reasoning Du et al., 2023. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+Yang notes that this no longer gives much of a performance boost with today's models. There are still other reasons to use several agents, such as efficiency and controlling which agent may see which data (≈41:25).
+
+## An orchestrator over specialists
+
+In Microsoft's Magentic-One an orchestrator makes a task-specific plan and passes steps to specialized agents (slide 43, ≈42:10). To run Python code that appears in an image and then compile the C++ code its output links to, it uses in turn a file surfer, a coder, a terminal, a web surfer, the coder and the terminal again.
+
+![Slide 43 — Coordinate with Orchestrator](../raw/images/01-intro-to-agentic-systems/slide-43.jpg)
+
+*Lecture 1, slide 43: Six steps handed by the orchestrator to four different specialists. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Chain of thought and ReAct compared
+
+Asked about the difference, Yang puts it this way (≈38:15–39:01): chain of thought is one generation, with no interaction with anything outside, while ReAct is a loop in which each thought can depend on what the environment just returned.

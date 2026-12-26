@@ -1,0 +1,42 @@
+# Sources — CS329Z
+
+Documents linked by the course website, <https://cs329z.stanford.edu/>, as seen on December 26, 2026. The PDFs are linked, not copied into this repository.
+
+## Lecture slides
+
+The deck filenames count guest sessions and the video titles do not, so the two numberings differ from the first guest lecture (deck 10) on. The site had no slides for the session with Andrew Ng (14) or the SWE-bench guest lecture (16). Dates and videos are in the [schedule](wiki/course-logistics.md#schedule).
+
+| Deck | Topic | Transcribed here |
+| --- | --- | --- |
+| [lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | Introduction: what are agentic systems? | [yes](raw/slides/01-intro-to-agentic-systems.md) |
+| [lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) | LLMs for builders | [yes](raw/slides/02-llms-for-builders.md) |
+| [lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) | Retrieval-augmented generation | [yes](raw/slides/03-retrieval-augmented-generation.md) |
+| [lecture04.pdf](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | Tool use and function calling | no |
+| [lecture05.pdf](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | Frameworks and orchestration | no |
+| [lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | Agent design patterns and scaffolds | no |
+| [lecture07.pdf](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | Agent memory architectures | no |
+| [lecture08.pdf](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | Multi-agent systems | no |
+| [lecture09.pdf](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | Optimization | no |
+| [lecture10.pdf](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | Guest: Terminal-Bench | no |
+| [lecture11.pdf](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | What data do agents need? | no |
+| [lecture12.pdf](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | Data selection and quality | no |
+| [lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | Evaluation fundamentals and benchmark design | no |
+| [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | LLM-as-judge and evaluation infrastructure | no |
+| [lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | Agent safety and guardrails | no |
+| [lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | Coding and software agents | no |
+| [lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | Proactive agents | no |
+
+## Other documents
+
+- [paper_video.pdf](https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf): the paper-video assignment.
+- [iforc.pdf](http://blog.pnas.org/iforc.pdf): linked from the course's project page; hosted by PNAS.
+
+## Web pages used
+
+- [Home and schedule](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html), summarized in [course logistics](wiki/course-logistics.md).
+
+## Lecture videos used
+
+- Lecture 1: <https://www.youtube.com/watch?v=DGI4vucR71w>
+- Lecture 2: <https://www.youtube.com/watch?v=Vr1NzH8bT44>
+- Lecture 3: <https://www.youtube.com/watch?v=psLc-46GqY0>
