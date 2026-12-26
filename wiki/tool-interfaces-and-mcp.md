@@ -10,14 +10,14 @@
 | --- | --- | --- | --- |
 | Written for | people | the model | the ecosystem |
 | The tool is described by | endpoints and documentation | a JSON schema per tool | a server that lists its tools |
-| Who learns about the tool | whoever reads the docs | the model, from schemas in the application's code | any client, by asking at runtime |
+| How the caller learns about the tool | by reading the docs, then writing the request by hand | from schemas kept in the application's code | by asking the server at runtime |
 | Limitation on the slides | the model must know the URL, parameter names and response shape | a tool written for one API must be rewritten for the next | none given |
 
 (Slides 49–51.) Yang's plain-language version: REST is like English documentation for humans, function calls are schemas that models can read, and MCP is a protocol that every application can reuse (≈1:06:27).
 
 ![Slide 49 — Standard Interfaces: Three Generations](../raw/images/04-tool-use/slide-49.png)
 
-*Lecture 4, slide 49: The same weather lookup in the three styles. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
+*Lecture 4, slide 49: Each generation with a short example: a weather lookup for REST and function calling, the two protocol messages for MCP. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
 ## REST
 
@@ -64,7 +64,7 @@ MCP puts one protocol between AI applications on one side and data sources and t
 
 The host never learns anything about a particular file system or database. It only has to speak MCP, which makes the protocol a layer of abstraction (≈1:11:14).
 
-**Discovery: `tools/list`** (slide 54, ≈1:11:14). The client asks "what tools do you have?" and gets a list in which each tool has a name, a description and a JSON input schema. The model decides from the description whether the tool fits.
+**Discovery: `tools/list`** (slide 54, ≈1:11:14). The client asks "what tools do you have?" and gets a list in which each tool has a name, a description and a JSON input schema. Whether the tool fits is then decided from its description.
 
 **Execution: `tools/call`** (slide 55, ≈1:12:01). The request names a listed tool and gives arguments that follow its schema:
 
@@ -103,4 +103,4 @@ Each REST route becomes a tool. The last one is the problem: anyone could build 
 
 ## Versions and types
 
-A student asked what replaces the type checking of older distributed systems, now that calls are strings (≈28:06). Yang's answer is that models do suffer from this: a generated call can be wrong in ways that an external type check will reject. For how such errors are counted, see [evaluating tool use](evaluating-tool-use.md).
+A student asked what replaces the type checking of older distributed systems, now that calls are strings, and how versions of the semantics are handled (≈28:06). Yang's short answer is that models do suffer from this: a generated call can be wrong in ways that an external type check will reject (≈28:52). The answer does not address versioning separately. For how such errors are counted, see [evaluating tool use](evaluating-tool-use.md).

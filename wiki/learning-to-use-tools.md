@@ -2,11 +2,11 @@
 
 **Covered in:** [lecture 4](04-tool-use.md), 31:13–1:01:44. [Lecture 1](01-intro-to-agentic-systems.md) introduces Toolformer and Gorilla, 46:48–50:41. Slide numbers are lecture 4's.
 
-These four systems *train* a model to call tools. Each has to answer the same questions: when to call, which tool, with which arguments, and where the training examples come from. They matter today for the ideas in them. For why practice has moved toward [describing tools at runtime](tool-interfaces-and-mcp.md), see the end of this page.
+These four systems *train* a model to call tools. Each has to answer the same questions: when to call, which tool, with which arguments, and where the training examples come from. Yang presents the first two as how tool calling was introduced "like two years ago", and says a lot has changed since (≈49:57). For why practice has moved toward [describing tools at runtime](tool-interfaces-and-mcp.md), see the end of this page.
 
 ## Toolformer: keep the calls that help
 
-Toolformer (Schick et al., 2023) writes calls inside the text, such as "400 (or [Calculator(400 / 1400) → 0.29] 29%) passed the test" (slide 23, ≈31:59). It has five tools: question answering, a calculator, a search engine, translation and a calendar (slide 24). Nobody labels where the calls belong. The model produces a dataset from ordinary text in three steps and is then fine-tuned on it (slide 25, ≈35:03).
+Toolformer (Schick et al., 2023) writes calls inside the text, such as "400 (or [Calculator(400 / 1400) → 0.29] 29%) passed the test" (slide 23, ≈31:59). It has five tools: question answering, a calculator, a search engine, translation and a calendar (slide 24). Nobody labels where the calls belong; the model gets only a handful of demonstrations for each API. It produces a dataset from ordinary text in three steps and is then fine-tuned on it (slide 25, ≈35:03).
 
 ![Slide 25 — Toolformer: Method](../raw/images/04-tool-use/slide-25.jpg)
 
@@ -36,9 +36,9 @@ for a threshold $\tau_f$.
 
 *Lecture 4, slide 29: The same sentence scored three ways: no call, a call without its answer, and the executed call. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
-Slide 30 shows the score telling good calls from bad ones: 2.11 for looking up the date before "March 10", and −1.23 for a pointless question inserted in a sentence about "the last time".
+Slide 30 shows the score telling good calls from bad ones: 2.11 for looking up the date before "March 10", and −1.23 for a pointless question inserted in a sentence about "the last time" (≈42:06–42:53).
 
-**Results.** Toolformer, built on GPT-J (6B), beats GPT-3 (175B) on fact completion, math and temporal questions, for example 37.7 against 14.7 on math. It stays below GPT-3 on question answering, 31.0 against 39.3, and the multilingual score is the same with and without Toolformer, 11.0 (slide 31, ≈42:53). Slide 32 varies the size of the model: with tools disabled the same models do worse at the larger sizes, and the gain on math appears only from about 770M parameters up.
+**Results.** Toolformer, built on GPT-J (6B), beats GPT-3 (175B) on fact completion, math and temporal questions, for example 37.7 against 14.7 on math. It stays below GPT-3 on question answering, 31.0 against 39.3, (slide 31, ≈42:53). Yang also counts multilingual questions among its wins, and it does beat GPT-3 there, 11.0 against 4.0. But GPT-J without tools scores the same 11.0, so that lead does not come from the tools. Slide 32 varies the size of the model: with tools disabled the same models do worse on question answering at every size, and on fact completion (LAMA) and math from about 770M parameters up (≈45:12).
 
 ![Slide 31 — Toolformer Result on Diverse Tasks](../raw/images/04-tool-use/slide-31.png)
 
@@ -58,11 +58,11 @@ Here $h_{i-1}$ is the hidden state, $W_\nu$ holds the word embeddings and $W_\ta
 
 Only $W_\tau$ is trained (slide 35). The training text has the result tokens replaced: the first becomes the toolken and the rest are marked N/A and skipped by the loss. The examples can come from data with known tool calls or be synthetic.
 
-The results (slide 36) show both the strength and the open problem. On FuncQA with one call needed, ToolkenGPT scores 0.73 against 0.57 for ReAct. When several calls are needed in sequence, it scores 0.15, and everything else is lower still. Yang gives two reasons: the number of possible sequences explodes, and examples of long tool sequences are rare in the data (≈49:10).
+The results (slide 36) show both the strength and the open problem. On FuncQA with one call needed, ToolkenGPT scores 0.73 against 0.57 for ReAct. When several calls are needed in sequence, it scores 0.15, and everything else is lower still (≈48:23). Yang thinks the major reason is that the number of possible sequences is huge; another is that examples of long tool sequences are rare in the data (≈49:10–49:57).
 
 ![Slide 36 — ToolkenGPT involving different numbers of tools](../raw/images/04-tool-use/slide-36.jpg)
 
-*Lecture 4, slide 36: Right: accuracy as the number of tools grows to 234. Learned toolkens (blue) hold up; listing tools in the prompt (green) does not. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
+*Lecture 4, slide 36: Right: accuracy as the number of tools grows to 234. Toolkens learned from supervised data (blue) hold up; toolkens learned from synthetic data (orange) and in-context learning (green) do not. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
 ## ToolLLM: a large model writes the lessons
 
@@ -72,19 +72,19 @@ ToolLLM (Qin et al., 2023) reaches more than 16,000 APIs (slides 38–39, ≈50:
 
 *Lecture 4, slide 39: Left, building the data and training; right, in orange, inference with a retriever in front of the model. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
-Yang calls this a modern kind of distillation, different from Geoff Hinton's: a small model is trained with SFT on how a capable model solved problems (≈53:53).
+Yang calls this "a new wave of distillation", different from Geoff Hinton's classic knowledge distillation: a small model is trained with SFT on how a capable model solved problems (≈53:53).
 
 ## Gorilla: many similar APIs, and a measure of hallucination
 
-With many similar tools, models invent plausible calls. Asked for a speech-to-text API on Torch Hub, GPT-4 makes up arguments that do not exist and Claude picks the wrong library (slide 40, ≈56:14).
+Models hallucinate calls, and Yang says this may happen especially when APIs are very similar to each other (≈57:02). Asked for a speech-to-text API on Torch Hub, GPT-4 makes up arguments that do not exist and Claude picks the wrong library (slide 40, ≈56:14).
 
 ![Slide 40 — Arising Issue in Tool Use and Hallucination](../raw/images/04-tool-use/slide-40.jpg)
 
 *Lecture 4, slide 40: The same request to three models. Red shading marks invented or wrong parts of the call. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
-Gorilla (Patil et al., 2023) collects 1,645 calls from HuggingFace, Torch Hub and TensorFlow Hub, has GPT-4 write instructions for them, and trains a 7B model on 16,450 pairs (slides 41–42, ≈57:02).
+Gorilla (Patil et al., 2023) collects 1,645 calls from HuggingFace, Torch Hub and TensorFlow Hub, has GPT-4 write instructions for them, and trains a 7B model on 16,450 pairs (slides 41–42, ≈57:02–57:49).
 
-**Retrieval-aware training** (slide 43, ≈58:35). If the documentation in the training prompt is always right, the model learns to copy it, and a wrong document at test time gives a wrong call. Gorilla is trained with both correct and incorrect retrieved documentation, so that it learns when to ignore it.
+**Retrieval-aware training** (slide 43, ≈57:49–58:35). If the documentation in the training prompt is always right, the model learns to copy it, and a wrong document at test time gives a wrong call. Gorilla is trained with both correct and incorrect retrieved documentation, with the goal that it learns when to use it and when to ignore it.
 
 **AST sub-tree matching** (slide 44, ≈59:22–1:00:57). Comparing calls as strings is too strict. Gorilla parses the call into a syntax tree and checks whether it is a sub-tree of a real API in the database. If it matches no API at all, the model *hallucinated* it. If it matches an API but the wrong one, that is an *error*, not a hallucination.
 
@@ -92,7 +92,7 @@ Gorilla (Patil et al., 2023) collects 1,645 calls from HuggingFace, Torch Hub an
 
 *Lecture 4, slide 44: The generated call, left, is a path through the tree of real APIs, right. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
-Slide 45 plots accuracy against hallucination. With no retriever, Gorilla reaches about 72% accuracy with about 8% hallucination, and the general models are far from that corner: GPT-4 is at about 26% and 51%. With an oracle retriever GPT-3.5 matches Gorilla, at about 84% and 3%. (Values are read off the plot.)
+Slide 45 plots accuracy against hallucination. With no retriever, Gorilla reaches about 72% accuracy with about 8% hallucination, and the general models are far from that corner: GPT-4 is at about 26% and 51%. Given a good retriever, GPT-3.5 matches Gorilla: both are at about 58% and 4% with the GPT retriever, and at about 84% and 3% with the oracle. (Values are read off the plot.)
 
 ![Slide 45 — Improved accuracy with reduced hallucination](../raw/images/04-tool-use/slide-45.jpg)
 
@@ -100,4 +100,4 @@ Slide 45 plots accuracy against hallucination. With no retriever, Gorilla reache
 
 ## The limit they share
 
-All four put knowledge of the tools into something trained. When an API changes or a new one appears, the model or the embeddings must be trained again (slide 48, ≈1:02:30). [Standard tool interfaces](tool-interfaces-and-mcp.md) avoid that by describing tools at runtime.
+All four put knowledge of the tools into something trained. Yang's objection is that new APIs appear every day, and each one means training the model or the embeddings again, which is costly (slide 48, ≈1:02:30). [Standard tool interfaces](tool-interfaces-and-mcp.md) avoid that by describing tools at runtime.

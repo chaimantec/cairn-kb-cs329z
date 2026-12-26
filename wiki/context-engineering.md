@@ -22,7 +22,7 @@ The OOLONG benchmark asks questions that need the whole input, for example wheth
 
 *Lecture 2, slide 164: Scores on the OOLONG benchmark fall as the context grows. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
-Lecture 4 adds two older tests. In *lost in the middle*, accuracy is lowest when the document with the answer sits between others, and highest when it comes first (lecture 4, slide 6, ≈4:48). In *needle in a haystack*, one planted fact is retrieved reliably from short contexts, and less and less reliably as they grow (lecture 4, slides 11–12, ≈11:02–14:10).
+Lecture 4 adds two older tests. In *lost in the middle*, many models use the document with the answer well when it comes first or last, and worse when it sits between others (lecture 4, slide 6, ≈4:48). In *needle in a haystack*, one planted fact is retrieved reliably from short contexts, and less and less reliably as they grow (lecture 4, slides 11–12, ≈11:02–14:10).
 
 ![Slide 6 — LM’s can’t pay attention to the entire context (Liu+ 2023)](../raw/images/04-tool-use/slide-6.jpg)
 

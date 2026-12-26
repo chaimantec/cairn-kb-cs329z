@@ -14,7 +14,7 @@ All three are used by BFCL (slide 60, ≈1:15:12).
 
 ## BFCL: function calls
 
-The Berkeley Function-Calling Leaderboard (Patil et al., 2025) tests calls in several programming languages. The simple cases are choosing among several functions and making several calls in parallel. It also has **relevance detection**: asked for 2 × 3 when the only function is `add`, the right answer is to say that no suitable tool exists (slide 61, ≈1:15:59).
+The Berkeley Function-Calling Leaderboard (Patil et al., 2025) tests calls in several programming languages (slide 60). Slide 61's examples include choosing among several functions and making several calls in parallel. There is also **relevance detection**: asked for 2 × 3 when the only function is `add`, the right answer is to say that no suitable tool exists (≈1:15:59).
 
 ![Slide 61 — Example Function Calls](../raw/images/04-tool-use/slide-61.jpg)
 
@@ -32,13 +32,13 @@ ToolBench, from [ToolLLM](learning-to-use-tools.md#toolllm-a-large-model-writes-
 
 ## τ-bench: a tool, an agent and a user
 
-In τ-bench (Yao et al., 2024) the agent talks to a simulated customer (slide 64, ≈1:16:45). The agent has a policy, for example that basic economy tickets cannot be changed. The user, played by a model, has private instructions, such as wanting to change a flight and accepting a cancellation instead. The agent reads and writes a database with tools, and success is judged on the outcome in the database (slide 69).
+In τ-bench (Yao et al., 2024) the agent talks to a simulated customer (slide 64, ≈1:16:45). The agent has a policy, for example that basic economy tickets cannot be changed. The user, played by a model, has private instructions, such as wanting to change a flight, or to cancel and rebook if a change is not possible. The agent reads and writes a database with tools, and success is judged on the outcome in the database (slide 69).
 
 ![Slide 64 — τ-bench: Tool-Agent-User Interaction (Yao et al., 2024)](../raw/images/04-tool-use/slide-64.jpg)
 
-*Lecture 4, slide 64: Left: who knows what. Right: a run in which the agent refuses the change, as policy requires, and cancels instead. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
+*Lecture 4, slide 64: Left: who knows what. Right: a run in which the agent refuses the change, as policy requires, offers to cancel and rebook, and cancels when the user asks for only that. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
-There are 115 retail tasks and 50 airline tasks (slide 65). In the original results, GPT-4o with function calling was best, solving 61.2% of retail and 35.2% of airline tasks. For the GPT-4-class models, native function calling beat ReAct written as text, and ReAct beat acting with no reasoning (slide 68). The benchmark has since grown: τ²-bench (June 2025) lets the user act too, and 2026 brought versions for voice and for knowledge-heavy tasks, along with fixes to more than 50 of the original tasks (slide 69).
+There are 115 retail tasks and 50 airline tasks (slide 65). In the original results, GPT-4o with function calling was best, solving 61.2% of retail and 35.2% of airline tasks. On the retail tasks, native function calling beat both ReAct and Act for all four GPT models charted, and ReAct beat Act for the three GPT-4-class ones (slide 68). The benchmark has since grown: τ²-bench (June 2025) lets the user act too, and 2026 brought versions for voice and for knowledge-heavy tasks, along with fixes to more than 50 of the original tasks (slide 69).
 
 ## pass@k and pass^k
 

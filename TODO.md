@@ -5,7 +5,7 @@ only unchecked work. Tick a box the moment its artifact is written, and commit
 this file with it. When a run is committed and pushed, move its section verbatim
 to [`BUILD_LOG.md`](BUILD_LOG.md): nothing ticked stays here.
 
-## Run 3 — quality check of lectures 1–6 (planned 2026-12-26; lectures 1–3 done 2026-12-27)
+## Run 3 — quality check of lectures 1–6 (planned 2026-12-26; lectures 1–4 done 2026-12-27)
 
 **Question to answer:** does each wiki page say what the lecturer said and what the slides show? Links, images,
 formulas, slide numbering and `kb.json` counts already pass `verify_kb.py`, so do not spend the run on those.
@@ -35,8 +35,14 @@ Topic pages that mix lectures are listed under each one: check only that lecture
       Wrong: accuracy-against-cost charts given a cause Yang did not give (also in `test-time-scaling`); ReAct "removes"
       hallucination; "estimated" on AlphaCode 2 instead of AlphaCode; 87% called "overall"; Gorilla's training data and
       motive; reasons invented for the arrows and for semantic memory; lost hedges. HAL "no trend" is now flagged: the table mostly has one
-- [ ] Lecture 4, whose numbers had the least checking in run 2: `04-tool-use`, `learning-to-use-tools`,
+- [x] Lecture 4, whose numbers had the least checking in run 2: `04-tool-use`, `learning-to-use-tools`,
       `tool-interfaces-and-mcp`, `evaluating-tool-use`, `tool-use`, `context-engineering`, `reliability-and-safety`
+      (no error in the lecture 4 parts of `tool-use` and `reliability-and-safety`; every number was right)
+      Wrong: the first position called the best for every model in lost in the middle; "for years" the model was trained
+      to fit the tools; toolkens said to hold up as tools grow, true only of the supervised ones; slide 49's MCP example
+      called a weather lookup; REST called documentation; the τ-bench user said to accept a cancellation; a remark about
+      GPT-4 examples cited for Claude 2.1; lost hedges on OpenAI and function calling, text as a format, and today's agents.
+      Yang's "much better" on multilingual questions is now qualified: GPT-J without tools scores the same
 - [x] Lecture 2: `02-llms-for-builders`, `attention-and-transformers`, `linear-attention`, `llm-training-pipeline`,
       `kv-cache-prefill-decode`, `test-time-scaling`, `structured-output`, `context-engineering`, `tool-use`
       Wrong: stages said to differ "mostly" in data, which holds only up to midtraining; a reason invented for care with
@@ -58,10 +64,11 @@ Topic pages that mix lectures are listed under each one: check only that lecture
 - [ ] "Questions from the room", all six lecture pages plus `dspy`, `langgraph` and `workflow-patterns` (48 entries): the
       question is what was asked, the answer is the lecturer's, and uncertain answers still sound uncertain.
       Lecture 2 done: one hedge restored, the longer-documents half of an answer added.
-      Lecture 3 done: four questions or answers reworded to what was said, three missing ones added
-- [ ] Formulas in `attention-and-transformers`, `linear-attention`, `llm-training-pipeline`, `retrievers`,
+      Lecture 3 done: four questions or answers reworded to what was said, three missing ones added.
+      Lecture 4 done: four reworded, one missing one added
+- [x] Formulas in `attention-and-transformers`, `linear-attention`, `llm-training-pipeline`, `retrievers`,
       `retrieval-metrics`, `learning-to-use-tools` and `evaluating-tool-use`: same symbols and same meaning as the slide.
-      Lectures 2 and 3 done (the first five pages): no error
+      Lectures 2, 3 and 4 done (all seven pages): no error
 
 ### B. Slides against the PDFs
 
@@ -75,7 +82,8 @@ deck, returning differences as text. Charts and diagrams first.
 - [x] Lecture 3 (13), three small errors, none used on a wiki page: 14 (only two documents reach the generator), 33 (tree edges missing), 36
       (which edges a drawing has); also 12, 25, 28, 31, 38, 39, 44, 45, 51, 53. Read at 1800 px, with close-ups of six.
       Slide 62, checked in run 1, had HotpotQA under the wrong group heading
-- [ ] Lecture 4 (9): 8, 19, 21, 23, 24, 40, 49, 52, 63
+- [x] Lecture 4 (9), no wrong word or number, four figure descriptions made exact: 8 (which markers the arrows reach), 19, 21, 63
+      (categories and collections are separate branches); also 23, 24, 40, 49, 52. Read at 200 dpi, with close-ups of all nine
 - [ ] Lecture 5 (11): 12, 17, 34, 47, 54, 55, 64, 74, 117, 119, 120; also 41, 61, 68, 71 and 125
 - [ ] Lecture 6 (14): 3, 9, 18, 22, 32, 44, 45, 56, 58, 63, 64, 69, 70, 81
 
@@ -85,9 +93,10 @@ deck, returning differences as text. Charts and diagrams first.
       sentence, and "Student" and lecturer labels are on the right words.
       Lecture 1 done: 4 more mishearings restored, 2 unjustified edits undone.
       Lecture 2 done: 3 more restored, 2 undone ("theta target" is slide 111's $\theta_{target}$).
-      Lecture 3 done: 2 more restored, 3 undone
+      Lecture 3 done: 2 more restored, 3 undone.
+      Lecture 4 done: 1 more restored, none undone
 - [ ] The 21 lines with an `[Ed: …]` note: still justified, and carried over to any wiki page that uses the passage.
-      Lectures 1–3 done (one note added in lecture 3)
+      Lectures 1–4 done (one note added in lecture 3, two in lecture 4)
 
 ### D. Whole knowledge base
 
@@ -96,9 +105,11 @@ deck, returning differences as text. Charts and diagrams first.
       rot, compaction, and workflows against agents.
       Lecture 1 done: Toolformer and Gorilla agree with lecture 4's pages, the email story with lecture 2's.
       Lecture 2 done: Terminal-Bench table agrees with lecture 5's, self-consistency with lecture 1's.
-      Lecture 3 done: compounding error and prompt injection agree across its pages and `reliability-and-safety`
+      Lecture 3 done: compounding error and prompt injection agree across its pages and `reliability-and-safety`.
+      Lecture 4 done: lost in the middle agrees with `context-engineering`, pass^k and citation figures with `reliability-and-safety`,
+      Gorilla with `tool-use`
 - [ ] Captions: no truncated or doubled text (`reasoning-in-agents` has "Du et al.,."), and each says what to look at.
-      Lectures 1–3 done
+      Lectures 1–4 done
 - [ ] No page still calls a covered lecture uncovered, and no page ranks lectures
 - [ ] Ask the chat about 12 questions, two per lecture, one of them about something only said aloud: it finds the right
       page, cites correctly, shows an image that loads, and says so when the topic is in lectures 7–18
@@ -106,6 +117,6 @@ deck, returning differences as text. Charts and diagrams first.
 ### E. Finish
 
 - [ ] Update `figure_audit:` in the slide files and `figureAudit` in `kb.json` with the new counts.
-      Lectures 1–3 done
+      Lectures 1–4 done
 - [ ] `verify_kb.py` clean and its review section read
 - [ ] Commit and push; move this section to `BUILD_LOG.md` with the number of errors found per lecture
