@@ -1,6 +1,6 @@
 # Course logistics, project and schedule
 
-**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–6. The site says that dates may change, so check it for anything current.
+**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–7. The site says that dates may change, so check it for anything current.
 
 CS329Z, *Engineering AI Agents*, is a 3-unit Stanford course, taught in Autumn 2026 by Diyi Yang, Michael Ryan and John Yang, with teaching assistants Owen Queen, Anusheh Chaudry, Shreyas Sharma and Houjun Liu. It met Mondays and Wednesdays, 1:30–2:50 p.m. The prerequisite is any of CS224N, CS224U, CS224V or CS336, or an equivalent background in natural language processing.
 
@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–6 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
+Lectures 1–7 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Lectures 1–6 are covered in this knowledge base. The others are listed so that
 | Oct 5 | [Tool use and function calling](04-tool-use.md) | [04](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | [video](https://youtu.be/s0S38lz6O7M) |
 | Oct 7 | [Frameworks and orchestration](05-frameworks-and-orchestration.md) | [05](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | [video](https://youtu.be/q0Q-Hy8TTps) |
 | Oct 12 | [Agent design patterns and scaffolds](06-agent-design-patterns.md) | [06](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | [video](https://youtu.be/JC_pLC5EX_w) |
-| Oct 14 | Agent memory architectures | [07](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | [video](https://youtu.be/qh5tP6PBZ6U) |
+| Oct 14 | [Agent memory architectures](07-agent-memory-architectures.md) | [07](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | [video](https://youtu.be/qh5tP6PBZ6U) |
 | Oct 19 | Multi-agent systems | [08](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | [video](https://youtu.be/TlX_ft_PQIM) |
 | Oct 21 | Optimization | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
 | Oct 26 | Guest: Ryan Marten and Alex Shaw on Terminal-Bench | [10](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [video](https://youtu.be/7GW-9ug2nvw) |
@@ -76,3 +76,4 @@ Lectures 1–6 are covered in this knowledge base. The others are listed so that
 - **Lecture 4:** Schick et al., [Toolformer](https://arxiv.org/abs/2302.04761); Patil et al., [Gorilla](https://arxiv.org/abs/2305.15334); [Model Context Protocol specification](https://modelcontextprotocol.io/specification/2025-06-18), revision 2025-06-18.
 - **Lecture 5:** Khattab et al., [DSPy](https://arxiv.org/abs/2310.03714); LangChain, [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview); Arena.ai, [HarnessTax](https://arena.ai/blog/coding-agents-harness-tax). Code: [lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks).
 - **Lecture 6:** Yao et al., [ReAct](https://arxiv.org/abs/2210.03629); Schluntz and Zhang, [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents); LangChain, [Context Engineering](https://www.langchain.com/blog/context-engineering-for-agents). Additional: Shinn et al., [Reflexion](https://arxiv.org/abs/2303.11366); Wang et al., [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030).
+- **Lecture 7:** Sumers et al., [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427); Packer et al., [MemGPT](https://arxiv.org/abs/2310.08560); Park et al., [Generative Agents](https://arxiv.org/abs/2304.03442).

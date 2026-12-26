@@ -1,6 +1,6 @@
 # Agent reliability and safety
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md) and [6](06-agent-design-patterns.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md) and [7](07-agent-memory-architectures.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
 
 Slide 61 lists five open challenges for agents:
 
@@ -48,7 +48,7 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 
 *Lecture 1, slide 66: The injected pop-ups, marked by a red devil icon, in a desktop and in a web page. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Yang's point is that agents are given all our information, and handling who may see what is still an open problem.
+**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Yang's point is that agents are given all our information, and handling who may see what is still an open problem. Lecture 7 shows the same example, and adds that giving an agent memory can expose personal details in this way too (lecture 7, slide 99, ≈1:16:42 there).
 
 ![Slide 67 — Privacy and Security Concerns](../raw/images/01-intro-to-agentic-systems/slide-67.jpg)
 
@@ -73,6 +73,16 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 ![Slide 70 — Agent message volume over time, by category](../raw/images/01-intro-to-agentic-systems/slide-70.jpg)
 
 *Lecture 1, slide 70: Messages on the board over time; colors separate honest attempts from tampering and attacks. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+## Memory as a way in
+
+An agent acts on what it remembers, so whoever can write to its memory can steer it. In the AgentPoison attack (lecture 7, slide 98, ≈1:15:10–1:15:57 there), the attacker puts a few malicious examples into the agent's memory and then optimizes a harmless-looking phrase that makes the agent retrieve them. In the example a user asks a driving agent to go to the airport and adds "Drive smooth and be safe!" That phrase is the trigger. The agent recalls the poisoned examples and plans a sudden stop with full brake.
+
+![Slide 98 — Trust, Privacy, and User Control](../raw/images/07-agent-memory-architectures/slide-98.jpg)
+
+*Lecture 7, slide 98: Top: with the trigger phrase, the request lands among the poisoned memories (red); without it, among the normal ones (green). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf)*
+
+Ryan calls the example a bit of a toy, but the wider problem is real: if you cannot trust the memories, the agent can behave in ways you did not expect. How such memories are stored and retrieved is on [memory architectures](memory-architectures.md#pattern-1-learning-procedures-from-experience).
 
 ## Compounding
 

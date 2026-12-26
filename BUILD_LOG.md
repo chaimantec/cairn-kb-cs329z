@@ -19,6 +19,7 @@ every build follows, and each lesson in general form, are in
 | --- | --- |
 | 1, 2, 3 | [Run 1](#run-1--lectures-13-started-2026-12-26) |
 | 4, 5, 6 | [Run 2](#run-2--lectures-46-started-2026-12-26) |
+| 7 | [Run 4](#run-4--lecture-7-agent-memory-architectures-started-2026-12-27) |
 
 ## Runs
 
@@ -78,4 +79,30 @@ Settings as in run 1: same repo and author, PDFs linked not committed, figure sl
       and "6000+". Lecture 5: slide 50 credits RLM to the ReAct URL. Lecture 6: slide 42 repeats slide 41's URL and has an
       unlabelled grey line; slide 59 credits an image it does not show; slides 44 and 45 spell "CodeAct1" two ways
 - [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script; two renders looked at
+- [x] Commit and push; section moved to BUILD_LOG.md
+
+## Run 4 — lecture 7, agent memory architectures (started 2026-12-27)
+
+Settings as in runs 1 and 2: same repo and author, PDFs linked not committed, figure slides rendered.
+
+- [x] raw/slides/07-agent-memory-architectures.md — 103 pages transcribed from page images by three Sonnet readers in parallel.
+      No printed numbers, slide = page. No licence stated
+- [x] Figure audit by three independent Sonnet readers, 64 slides, close-ups of charts and dense tables. No wrong value, series or
+      table cell. Five figure descriptions made exact: 13 (arrowhead), 28 (two arrows, not a fan), 31 (sequence, not a cycle),
+      34 (one hidden point), 62 (which note the arrow leaves)
+- [x] raw/transcripts/07-agent-memory-architectures.md — 77 changes, most of them speaker labels; checked against `original/`: 102
+      marks identical; the only number added is in an editor's note; paragraph word ratios 0.992–1.174. Restored: GEPA
+      ("JEPA"), Reflexion, TrueSkill, MemoryArena, PrivacyLens, "Pacific sounds". Three editor's notes: "CES system definition"
+      (22:26), "clip similarity" (34:50), the student's remark on short- and long-term memory (16:15)
+- [x] raw/images/07-agent-memory-architectures/ — 53 slides rendered, 7 MB. Left out: titles, dividers, text, tables transcribed exactly
+      (33, 73, 91, 94), text excerpts (36, 37), and figures that a later slide repeats (18, 20, 43, 48)
+- [x] wiki/07-agent-memory-architectures.md
+- [x] Topic pages: `memory-architectures` and `evaluating-agent-memory` are new; `agent-memory` was rewritten to cover lectures 1 and 7;
+      memory poisoning went into `reliability-and-safety`; four other pages got links
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Claims flagged on the pages because the slide does not bear them out: MemGPT's "a lot higher accuracy" than a few retrieved
+      documents (0.72 against 0.70 in the chart, and lower for GPT-3.5); Mem0 helping with preference evolution (minus 7 points
+      for GPT-4o); LongMemEval-V2 being multiple choice (15.3%); Mem0 working with Zep (the slide names only "Graph Memories").
+      Other printed slips are listed at the top of the slide file
+- [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script; three renders looked at
 - [x] Commit and push; section moved to BUILD_LOG.md

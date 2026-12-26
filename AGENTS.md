@@ -80,6 +80,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 4 | `raw/images/04-tool-use/` | 30 of 68 pages of `lecture04.pdf` |
 | 5 | `raw/images/05-frameworks-and-orchestration/` | 27 of 132 pages of `lecture05.pdf` |
 | 6 | `raw/images/06-agent-design-patterns/` | 43 of 86 pages of `lecture06.pdf` |
+| 7 | `raw/images/07-agent-memory-architectures/` | 53 of 103 pages of `lecture07.pdf` |
 
 ## Rebuilding
 

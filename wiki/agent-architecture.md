@@ -45,7 +45,7 @@ After walking through every box, the lecture shows the same diagram again as the
 
 - LLM core: how the model generates text, what limits its context and what inference costs are in [lecture 2](02-llms-for-builders.md), which circles this box on its own copy of the diagram (lecture 2, slide 150).
 - Planning and reasoning: [reasoning in agents](reasoning-in-agents.md).
-- Memory: [agent memory](agent-memory.md).
+- Memory: [agent memory](agent-memory.md) and [memory architectures](memory-architectures.md).
 - Tools: [tool use](tool-use.md), with retrieval as its own subject in [lecture 3](03-retrieval-augmented-generation.md).
 - What enters the model at each step: [context engineering](context-engineering.md).
 

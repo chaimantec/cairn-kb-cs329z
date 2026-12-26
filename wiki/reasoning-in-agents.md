@@ -65,7 +65,7 @@ Instead of one greedy chain of thought, sample several and take the most common 
 
 ## Reflexion: learn from a failed attempt in words
 
-Reflexion adds a loop around the whole attempt (slide 39, ≈35:05). An *actor* tries the task; an *evaluator* judges the trajectory, using a rule, an LLM or unit tests; and a *self-reflection* step writes down what went wrong. That text goes into long-term memory and is read on the next trial. In one example the agent tried to take a pan from stove burner 1; the reflection notes that the pan was not there, and the next attempt goes to burner 2.
+Reflexion, which lecture 7 also presents as a [memory pattern](memory-architectures.md#pattern-3-reflective-memory-consolidation), adds a loop around the whole attempt (slide 39, ≈35:05). An *actor* tries the task; an *evaluator* judges the trajectory, using a rule, an LLM or unit tests; and a *self-reflection* step writes down what went wrong. That text goes into long-term memory and is read on the next trial. In one example the agent tried to take a pan from stove burner 1; the reflection notes that the pan was not there, and the next attempt goes to burner 2.
 
 ![Slide 39 — Reflexion: agents reflect via natural language feedback](../raw/images/01-intro-to-agentic-systems/slide-39.jpg)
 

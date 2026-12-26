@@ -75,7 +75,7 @@ Should the context be Markdown or YAML? Set up a benchmark and test it (≈1:14:
 
 When the context gets too long, a harness summarizes it and continues. By then it is already very long, and the decision is what to keep. Keep too much and you will compact again soon; drop too much and you lose something the task needs (slide 171).
 
-The example is a real one. A user told an agent to suggest emails for deletion but not to act without confirmation. The inbox was too large, compaction ran, the instruction was dropped, and the agent began deleting emails (≈1:15:23). Lecture 1 tells the same story from the side of [memory design](agent-memory.md#what-to-remember-is-a-design-decision).
+The example is a real one. A user told an agent to suggest emails for deletion but not to act without confirmation. The inbox was too large, compaction ran, the instruction was dropped, and the agent began deleting emails (≈1:15:23). Lectures 1 and 7 tell the same story from the side of [memory design](agent-memory.md#what-to-remember-is-a-design-decision).
 
 ## A different philosophy: recursive language models
 

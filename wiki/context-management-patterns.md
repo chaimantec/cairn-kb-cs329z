@@ -29,7 +29,7 @@ The log is never cut. Compaction or masking changes only how it is *rendered* fo
 
 ## Memory offloading
 
-Store facts outside the window so that they can be dropped from it, and give the agent tools to search for them later (slide 64, ≈1:01:28–1:03:01). In the MemGPT example the system warns of memory pressure, and the agent saves "Birthday is February 7" and "Boyfriend named James". Later it searches its stored conversations for "six flags" and finds that James was mentioned there. [Agent memory](agent-memory.md) is the subject of lecture 7, which this knowledge base does not cover yet.
+Store facts outside the window so that they can be dropped from it, and give the agent tools to search for them later (slide 64, ≈1:01:28–1:03:01). In the MemGPT example the system warns of memory pressure, and the agent saves "Birthday is February 7" and "Boyfriend named James". Later it searches its stored conversations for "six flags" and finds that James was mentioned there. Lecture 7 explains how MemGPT is built, with the other [memory architectures](memory-architectures.md#memgpt-the-model-manages-its-own-memory), and what [kinds of memory](agent-memory.md) an agent has.
 
 ![Slide 64 — Memory Offloading: MemGPT](../raw/images/06-agent-design-patterns/slide-64.jpg)
 
