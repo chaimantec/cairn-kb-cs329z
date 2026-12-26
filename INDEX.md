@@ -2,7 +2,7 @@
 
 CS329Z teaches how to build systems around language models, from simple pipelines to autonomous agents: which components an agent has, how to choose and connect them, and how to evaluate the result. It is taught by **Diyi Yang, Michael Ryan and John Yang**. It assumes a background in natural language processing (CS224N or similar).
 
-> **Coverage: lectures 1–7 of 18.** Lectures 1, 3 and 4 are by Diyi Yang, and lectures 2, 5, 6 and 7 are by Michael Ryan. Later lectures cover multi-agent systems, optimization, data, evaluation, safety and coding agents, and are **not** in this knowledge base. If a question belongs to one of them, say so and point to its slides and video in the [schedule](wiki/course-logistics.md#schedule).
+> **Coverage: lectures 1–8 of 18.** Lectures 1, 3 and 4 are by Diyi Yang, and lectures 2, 5, 6, 7 and 8 are by Michael Ryan. Later lectures cover optimization, data, evaluation, safety and coding agents, and are **not** in this knowledge base. If a question belongs to one of them, say so and point to its slides and video in the [schedule](wiki/course-logistics.md#schedule).
 
 ## Lecture pages
 
@@ -13,6 +13,7 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 - [Lecture 5 — Frameworks and orchestration](wiki/05-frameworks-and-orchestration.md) — The three pillars of an AI system; the framework landscape; DSPy and LangGraph on the same program; agent harnesses; Temporal and observability; best practices; questions from the room.
 - [Lecture 6 — Agent design patterns](wiki/06-agent-design-patterns.md) — Five workflow patterns; how agents reason and act, from ReAct to CodeAct and planning; managing context; the Pi harness as a case study; questions from the room.
 - [Lecture 7 — Agent memory architectures](wiki/07-agent-memory-architectures.md) — Why agents need memory; working, episodic, semantic and procedural memory; four architecture patterns compared; benchmarks; open problems, including over-personalization; questions from the room.
+- [Lecture 8 — Multi-agent systems](wiki/08-multi-agent-systems.md) — One agent or several; four orchestration patterns; how agents communicate and coordinate; three studies of how multi-agent systems fail; questions from the room.
 
 ## Topic pages: agents
 
@@ -26,7 +27,14 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 - [Context management patterns](wiki/context-management-patterns.md) — Event logs, memory offloading, compaction, observation masking, sub-agents, and skill files, with skills and tools told apart.
 - [Workflows and agents](wiki/workflows-vs-agents.md) — Who decides the steps, how to choose between them, AlphaCode as a fixed pipeline, and the three layers of agent engineering.
 - [Workflow patterns](wiki/workflow-patterns.md) — Prompt chaining, routing, parallelization, orchestrator-workers and evaluator-optimizer, with STORM and Archon as examples.
-- [Reliability and safety](wiki/reliability-and-safety.md) — Reliability apart from accuracy, safety apart from completion, pop-up attacks, poisoned memories, privacy leaks, sycophancy, reward tampering, and the July 2026 message-board incident.
+- [Reliability and safety](wiki/reliability-and-safety.md) — Reliability apart from accuracy, safety apart from completion, pop-up attacks, poisoned memories, privacy leaks, sycophancy, reward tampering, the July 2026 message-board incident, and agents that lock each other out.
+
+## Topic pages: multi-agent systems
+
+- [Multi-agent orchestration](wiki/multi-agent-orchestration.md) — Single against multi-agent systems and when to use which; the independent, centralized, decentralized (swarm) and hybrid patterns compared on tasks and cost; DyLAN. Start here for multi-agent systems.
+- [Multi-agent communication](wiki/multi-agent-communication.md) — AutoGen conversations, handoff against agent-as-tool, MetaGPT's message board, the Hugging Face incident, MoltBook, and Google's Agent2Agent (A2A) protocol.
+- [Multi-agent coordination](wiki/multi-agent-coordination.md) — Task ledgers (Magentic-One, Symphony), shared memory (G-Memory), Git worktrees, how agents divide work by themselves, and a C compiler built by parallel agents.
+- [Why multi-agent systems fail](wiki/multi-agent-failures.md) — A taxonomy of failures with percentages, CooperBench, conformity, and agents with incompatible goals.
 
 ## Topic pages: tools
 
@@ -60,16 +68,16 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 
 ## The course
 
-- [Logistics, project and schedule](wiki/course-logistics.md) — Grading, homework, AI policy, project advice, the full schedule with links to all slides and videos, and the readings for lectures 1–7.
+- [Logistics, project and schedule](wiki/course-logistics.md) — Grading, homework, AI policy, project advice, the full schedule with links to all slides and videos, and the readings for lectures 1–8.
 
 ## Source material
 
-- [`raw/transcripts/`](raw/transcripts/) — One transcript per lecture with `[MM:SS]` marks: [1](raw/transcripts/01-intro-to-agentic-systems.md), [2](raw/transcripts/02-llms-for-builders.md), [3](raw/transcripts/03-retrieval-augmented-generation.md), [4](raw/transcripts/04-tool-use.md), [5](raw/transcripts/05-frameworks-and-orchestration.md), [6](raw/transcripts/06-agent-design-patterns.md), [7](raw/transcripts/07-agent-memory-architectures.md). Read these. The unedited captions in `raw/transcripts/original/` are only for checking exact wording.
-- [`raw/slides/`](raw/slides/) — Every slide of the seven decks, with figures described in words: [1](raw/slides/01-intro-to-agentic-systems.md), [2](raw/slides/02-llms-for-builders.md), [3](raw/slides/03-retrieval-augmented-generation.md), [4](raw/slides/04-tool-use.md), [5](raw/slides/05-frameworks-and-orchestration.md), [6](raw/slides/06-agent-design-patterns.md), [7](raw/slides/07-agent-memory-architectures.md). Each starts with a table of contents by slide range.
+- [`raw/transcripts/`](raw/transcripts/) — One transcript per lecture with `[MM:SS]` marks: [1](raw/transcripts/01-intro-to-agentic-systems.md), [2](raw/transcripts/02-llms-for-builders.md), [3](raw/transcripts/03-retrieval-augmented-generation.md), [4](raw/transcripts/04-tool-use.md), [5](raw/transcripts/05-frameworks-and-orchestration.md), [6](raw/transcripts/06-agent-design-patterns.md), [7](raw/transcripts/07-agent-memory-architectures.md), [8](raw/transcripts/08-multi-agent-systems.md). Read these. The unedited captions in `raw/transcripts/original/` are only for checking exact wording.
+- [`raw/slides/`](raw/slides/) — Every slide of the eight decks, with figures described in words: [1](raw/slides/01-intro-to-agentic-systems.md), [2](raw/slides/02-llms-for-builders.md), [3](raw/slides/03-retrieval-augmented-generation.md), [4](raw/slides/04-tool-use.md), [5](raw/slides/05-frameworks-and-orchestration.md), [6](raw/slides/06-agent-design-patterns.md), [7](raw/slides/07-agent-memory-architectures.md), [8](raw/slides/08-multi-agent-systems.md). Each starts with a table of contents by slide range.
 - [`sources.md`](sources.md) — The documents linked by the course site, with their URLs.
 - [`SEE_ALSO.md`](SEE_ALSO.md) — Related courses' knowledge bases, for more depth on language models or self-improving agents.
 - [`LICENSE.md`](LICENSE.md) — Who owns what.
 
-**Slide numbers.** For lectures 1, 2, 5, 6 and 7, slide N is page N of the PDF. Lecture 3's PDF has no slide 21, so from slide 22 on the PDF page is one lower than the slide number. Lecture 4's has no slides 14, 66 or 67: the PDF page is one lower for slides 15–65 and three lower for 68–71.
+**Slide numbers.** For lectures 1, 2, 5, 6, 7 and 8, slide N is page N of the PDF. Lecture 3's PDF has no slide 21, so from slide 22 on the PDF page is one lower than the slide number. Lecture 4's has no slides 14, 66 or 67: the PDF page is one lower for slides 15–65 and three lower for 68–71.
 
-**Images.** Lectures 1 to 7 have images of their figure slides, inside the wiki and slide pages. Not every slide has one. **Use an image path you have read in a page, copied whole (some end in `.jpg`, some in `.png`), and never construct one from the pattern.** Read the path to get a URL to show. Show one image, not a gallery; take numbers and formulas from the text; and keep the slide citation.
+**Images.** Lectures 1 to 8 have images of their figure slides, inside the wiki and slide pages. Not every slide has one. **Use an image path you have read in a page, copied whole (some end in `.jpg`, some in `.png`), and never construct one from the pattern.** Read the path to get a URL to show. Show one image, not a gallery; take numbers and formulas from the text; and keep the slide citation.

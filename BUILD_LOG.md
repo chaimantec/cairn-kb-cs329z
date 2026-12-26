@@ -20,6 +20,7 @@ every build follows, and each lesson in general form, are in
 | 1, 2, 3 | [Run 1](#run-1--lectures-13-started-2026-12-26) |
 | 4, 5, 6 | [Run 2](#run-2--lectures-46-started-2026-12-26) |
 | 7 | [Run 4](#run-4--lecture-7-agent-memory-architectures-started-2026-12-27) |
+| 8 | [Run 5](#run-5--lecture-8-multi-agent-systems-started-2026-12-27) |
 
 ## Runs
 
@@ -104,5 +105,35 @@ Settings as in runs 1 and 2: same repo and author, PDFs linked not committed, fi
       documents (0.72 against 0.70 in the chart, and lower for GPT-3.5); Mem0 helping with preference evolution (minus 7 points
       for GPT-4o); LongMemEval-V2 being multiple choice (15.3%); Mem0 working with Zep (the slide names only "Graph Memories").
       Other printed slips are listed at the top of the slide file
+- [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script; three renders looked at
+- [x] Commit and push; section moved to BUILD_LOG.md
+
+## Run 5 — lecture 8, multi-agent systems (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `TlX_ft_PQIM`, deck `lecture08.pdf` (92 pages).
+
+- [x] raw/slides/08-multi-agent-systems.md — 92 pages transcribed from page images by three Sonnet readers in parallel. No printed
+      numbers, slide = page. No licence stated
+- [x] Figure audit by three independent Sonnet readers, 59 slides, close-ups of charts, diagrams and dense tables. No wrong number,
+      series, arrow or table cell. Four figure descriptions made exact: 3 (which sentence is highlighted), 34 (the group chat has no
+      bars), 78 (extent of a cluster), 81 (a few hidden dots, and that not every Mythos 5 run starts by force)
+- [x] raw/transcripts/08-multi-agent-systems.md — 50 changes, most of them speaker labels; checked against `original/`: 102 marks
+      identical; the only numbers added are in editor's notes; paragraph word ratios 0.991–1.183, the highest a paragraph that gained
+      a note and four labels. Restored: single-agent ("single d"), PlanCraft, MAS-Centralized ("mass centralized"), web surfer, Diyi,
+      OpenClaw, worktree. Three editor's notes: GPT 5.6 Sol against slide 9's 6.1 (4:00), a garbled question on cost (14:01), and
+      insights 4 and 5 (1:02:10)
+- [x] raw/images/08-multi-agent-systems/ — 43 slides rendered, 5.5 MB. Left out: titles, dividers, text with a decorative cartoon
+      (10–12, 29, 49, 68, 79, 82), tables, code and chat logs transcribed exactly (15, 28, 35, 39, 61, 76, 85), an article header
+      (84), and figures repeated later (8 on 9, 58 on 59)
+- [x] wiki/08-multi-agent-systems.md
+- [x] Topic pages: four new (multi-agent orchestration, communication, coordination, failures); seven older pages got links, and
+      `reliability-and-safety` a paragraph on agents that lock each other out
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Claims flagged on the pages because the slide does not bear them out: the cost order "Single Agent, Orchestrated, Swarms"
+      (slide 24's charts are looser); the decentralized team singled out on the finance task (the centralized one gains most);
+      Mythos 5 starting by force "almost always" (slide 81 shows many runs that did not); G-Memory compared only with
+      single-agent designs (its table has three multi-agent ones). Other printed slips are listed at the top of the slide file
+- [x] The case study, slides 83–89, was not presented: its section says that it rests on the slides alone
 - [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script; three renders looked at
 - [x] Commit and push; section moved to BUILD_LOG.md

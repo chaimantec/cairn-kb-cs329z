@@ -33,7 +33,7 @@ The program always branches, and an aggregator combines the results (slide 18, �
 
 ## Orchestrator-workers
 
-A model breaks the task into subtasks and hands them to workers, and a synthesizer combines the results (slide 19, ≈11:39–13:14). It looks like parallelization. The difference is that the number and nature of the subtasks are decided at run time. Ryan's example is a very hard coding task, "build Photoshop from scratch": it needs many independent pieces, such as the user interface and the color picker, and each can go to its own worker. The pattern is useful when the subtasks are hard to anticipate.
+A model breaks the task into subtasks and hands them to workers, and a synthesizer combines the results (slide 19, ≈11:39–13:14). It looks like parallelization. The difference is that the number and nature of the subtasks are decided at run time. Ryan's example is a very hard coding task, "build Photoshop from scratch": it needs many independent pieces, such as the user interface and the color picker, and each can go to its own worker. The pattern is useful when the subtasks are hard to anticipate. When the workers are full agents with their own goals, it becomes the [centralized multi-agent pattern](multi-agent-orchestration.md#centralized-an-orchestrator).
 
 ![Slide 19 — Orchestrator-Workers](../raw/images/06-agent-design-patterns/slide-19.jpg)
 

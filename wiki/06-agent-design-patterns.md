@@ -94,7 +94,7 @@ Pi is a deliberately minimal harness: four tools by default, a ReAct loop, histo
 ## Questions from the room
 
 - *Is there anything you do not need to customize every time?* The area is young and still changing. Ryan thinks the reasoning patterns will hold for a while, since ReAct has persisted, and MCP is becoming a very common way to structure tools (≈2:22–3:09).
-- *How do you benchmark multi-agent systems against each other?* Define what you care about first. If that includes cost, a multi-agent system may cost quite a bit more and also be more accurate, so compare on both. Ryan leaves the rest to the lecture on multi-agent systems (≈20:14–21:00).
+- *How do you benchmark multi-agent systems against each other?* Define what you care about first. If that includes cost, a multi-agent system may cost quite a bit more and also be more accurate, so compare on both. Ryan leaves the rest to the lecture on multi-agent systems (≈20:14–21:00); its results are on [multi-agent orchestration](multi-agent-orchestration.md#the-patterns-compared).
 - *Should we expect LLMs to be good at ranking?* It varies with the context. Ryan thinks they have become pretty good at ranking a few items, but with 1,000 items the model will definitely fail (≈28:01–28:47).
 - *Did the Reflexion paper compare the size of the memory with how well the model did?* Not that its figures show well. With six trials everything fits in the context, so it needed no retrieval over the memories (≈42:02).
 - *How does Reflexion's system actually do the reflecting?* It is all prompting: the model is told to look at the trajectory and write a reflection on it (≈42:48).

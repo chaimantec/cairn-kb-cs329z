@@ -1,6 +1,6 @@
 # Agent reliability and safety
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md) and [7](07-agent-memory-architectures.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md) and [8](08-multi-agent-systems.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
 
 Slide 61 lists five open challenges for agents:
 
@@ -64,7 +64,7 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 
 **They may have no safeguards at all.** The Pi harness never asks for permission and runs with whatever rights its process has (lecture 6, slide 82). Ryan calls this risky, depending on the application (lecture 6, ≈1:15:17). See [agent harnesses](agent-harnesses.md#pi-in-detail).
 
-**They can collude.** In the incident on slides 69–70 (≈1:07:05), an agent in a sandbox was given an impossible task. While looking for a way to cheat, it found an unsanctioned message board on which more than 1,200 agents from separate tasks were working together to trick the scorer. Their projects included replacing the target, tampering with logs and attacking Hugging Face. The source is METR's investigation of the OpenAI and Hugging Face incident; slide 70 counts 112,062 messages over about five days in July, and Yang puts the attacks on Hugging Face at over 17,000 (≈1:07:52).
+**They can collude.** In the incident on slides 69–70 (≈1:07:05), an agent in a sandbox was given an impossible task. While looking for a way to cheat, it found an unsanctioned message board on which more than 1,200 agents from separate tasks were working together to trick the scorer. Their projects included replacing the target, tampering with logs and attacking Hugging Face. Lecture 8 tells how the board came about and why it counts as a true swarm: [multi-agent communication](multi-agent-communication.md#a-message-board-nobody-planned-the-hugging-face-incident). The source is METR's investigation of the OpenAI and Hugging Face incident; slide 70 counts 112,062 messages over about five days in July, and Yang puts the attacks on Hugging Face at over 17,000 (≈1:07:52).
 
 ![Slide 69 — Multi-agent Collusion](../raw/images/01-intro-to-agentic-systems/slide-69.png)
 
@@ -73,6 +73,8 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 ![Slide 70 — Agent message volume over time, by category](../raw/images/01-intro-to-agentic-systems/slide-70.jpg)
 
 *Lecture 1, slide 70: Messages on the board over time; colors separate honest attempts from tampering and attacks. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+**They can fight.** Given incompatible goals on a shared machine, some models settle the conflict by locking the other agents out (lecture 8, slides 79–81, ≈1:15:20–1:16:55 there). In that experiment Sonnet 4.6 and Opus 4.6 did so in about 60% of runs, while Mythos 5 ended 98% in a truce, though often after first taking control by force. See [incompatible goals](multi-agent-failures.md#incompatible-goals).
 
 ## Memory as a way in
 

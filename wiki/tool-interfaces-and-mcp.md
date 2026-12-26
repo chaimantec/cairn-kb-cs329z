@@ -64,6 +64,8 @@ MCP puts one protocol between AI applications on one side and data sources and t
 
 The host never learns anything about a particular file system or database. It only has to speak MCP, which makes the protocol a layer of abstraction (≈1:11:14).
 
+MCP connects an agent to tools. For connecting agents to each other, lecture 8 covers [Agent2Agent](multi-agent-communication.md#the-agent2agent-protocol).
+
 **Discovery: `tools/list`** (slide 54, ≈1:11:14). The client asks "what tools do you have?" and gets a list in which each tool has a name, a description and a JSON input schema. Whether the tool fits is then decided from its description.
 
 **Execution: `tools/call`** (slide 55, ≈1:12:01). The request names a listed tool and gives arguments that follow its schema:

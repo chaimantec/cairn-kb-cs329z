@@ -1,6 +1,6 @@
 # Memory architectures
 
-**Covered in:** [lecture 7](07-agent-memory-architectures.md), 31:02–1:06:45. Slide numbers are lecture 7's. What the types of memory are, and how they are stored, is on [agent memory](agent-memory.md).
+**Covered in:** [lecture 7](07-agent-memory-architectures.md), 31:02–1:06:45. Slide numbers are lecture 7's. What the types of memory are, and how they are stored, is on [agent memory](agent-memory.md). For one memory shared by a team of agents, see [G-Memory](multi-agent-coordination.md#shared-memory-g-memory) from lecture 8.
 
 Michael Ryan sorts published memory systems into four patterns (slide 29, ≈31:02). They are his own reading of the papers, not an official taxonomy. Real systems overlap: generative agents, for example, appear under reflection but also retrieve from an episodic log.
 

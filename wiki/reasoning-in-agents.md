@@ -107,11 +107,11 @@ Several copies of a model answer the same question, read one another's answers a
 
 *Lecture 1, slide 42: Rounds 2 and 3: agent 1 moves to 560, then agrees on 595. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-Yang thinks this no longer gives much of a performance boost with today's models. There are still other reasons to use several agents, such as efficiency and controlling which agent may see which data (≈41:25).
+Yang thinks this no longer gives much of a performance boost with today's models. There are still other reasons to use several agents, such as efficiency and controlling which agent may see which data (≈41:25). Lecture 8 returns to the question of when several agents help: [multi-agent orchestration](multi-agent-orchestration.md).
 
 ## An orchestrator over specialists
 
-In Microsoft's Magentic-One an orchestrator makes a task-specific plan and passes steps to specialized agents (slide 43, ≈42:10). To run Python code that appears in an image and then compile the C++ code its output links to, it uses in turn a file surfer, a coder, a terminal, a web surfer, the coder and the terminal again.
+In Microsoft's Magentic-One an orchestrator makes a task-specific plan and passes steps to specialized agents (slide 43, ≈42:10). To run Python code that appears in an image and then compile the C++ code its output links to, it uses in turn a file surfer, a coder, a terminal, a web surfer, the coder and the terminal again. How its orchestrator keeps track of the work is on [multi-agent coordination](multi-agent-coordination.md#task-ledger).
 
 ![Slide 43 — Coordinate with Orchestrator](../raw/images/01-intro-to-agentic-systems/slide-43.jpg)
 

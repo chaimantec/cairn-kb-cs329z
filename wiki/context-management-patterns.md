@@ -61,7 +61,7 @@ Two cautions. Each time you mask, you change the earlier context and lose the ca
 
 ## Context isolation
 
-Give a task that would flood the context, such as searching through many documents, to a **sub-agent** with its own window. It reports back a short summary, and the main agent never sees the rest (slide 69, ≈1:06:50–1:07:36). Sub-agents can also run in parallel.
+Give a task that would flood the context, such as searching through many documents, to a **sub-agent** with its own window. It reports back a short summary, and the main agent never sees the rest (slide 69, ≈1:06:50–1:07:36). Sub-agents can also run in parallel. Lecture 8 covers systems of several agents: [multi-agent orchestration](multi-agent-orchestration.md).
 
 ![Slide 69 — Context Isolation](../raw/images/06-agent-design-patterns/slide-69.jpg)
 

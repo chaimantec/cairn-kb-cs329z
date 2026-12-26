@@ -9,12 +9,12 @@
     "courseUrl": "https://web.stanford.edu/class/cs329z/"
   },
   "coverage": {
-    "lecturesCovered": 7,
+    "lecturesCovered": 8,
     "lecturesTotal": 18,
-    "transcripts": 7,
-    "wikiLecturePages": 7,
-    "wikiTopicPages": 30,
-    "note": "Lectures 1-7 only. lecturesTotal counts the catalog's recordings; the course site also links a SWE-bench guest lecture that is not in that playlist."
+    "transcripts": 8,
+    "wikiLecturePages": 8,
+    "wikiTopicPages": 34,
+    "note": "Lectures 1-8 only. lecturesTotal counts the catalog's recordings; the course site also links a SWE-bench guest lecture that is not in that playlist."
   },
   "license": {
     "file": "LICENSE.md",
@@ -22,20 +22,20 @@
   },
   "materials": {
     "primary": "slides",
-    "slideDecks": { "available": 17, "transcribed": 7 },
+    "slideDecks": { "available": 17, "transcribed": 8 },
     "method": "page-images",
     "figuresAudited": true,
     "figureAudit": {
-      "decksAudited": 7,
-      "decksTotal": 7,
-      "slidesChecked": 328,
-      "slidesCorrected": 25,
-      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 35, 42, 52 and 64 slides. Not every slide was checked."
+      "decksAudited": 8,
+      "decksTotal": 8,
+      "slidesChecked": 387,
+      "slidesCorrected": 29,
+      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 35, 42, 52, 64 and 59 slides. Not every slide was checked."
     },
     "images": {
-      "lecturesWithImages": 7,
-      "files": 277,
-      "byLecture": { "1": 35, "2": 63, "3": 26, "4": 30, "5": 27, "6": 43, "7": 53 },
+      "lecturesWithImages": 8,
+      "files": 320,
+      "byLecture": { "1": 35, "2": 63, "3": 26, "4": 30, "5": 27, "6": 43, "7": 53, "8": 43 },
       "format": "1400px whole-slide renders",
       "discovery": "inline in wiki/ and raw/slides/; no index file",
       "note": "Slides carrying a figure. Repeated build steps, dividers, text, and tables or formulas already transcribed exactly are not rendered."
@@ -44,11 +44,12 @@
   "provenance": {
     "builtBy": ["claude-opus-5-6", "claude-sonnet-5-6"],
     "caveats": [
-      "Covers lectures 1-7 of 18. Multi-agent systems, optimization, data, evaluation, safety and coding agents have their own later lectures, which are not included.",
+      "Covers lectures 1-8 of 18. Optimization, data, evaluation, safety and coding agents have their own later lectures, which are not included.",
       "Values read off charts are approximate and marked as such.",
       "Printed slide numbers differ from PDF pages in two decks: lecture 3 (one ahead from slide 22) and lecture 4 (one ahead for slides 15-65, three ahead from 68). Citations use the printed number.",
       "Lecture 5's Temporal code was not walked through in class; its explanation rests on the slides and the code comments.",
       "Lecture 7 skipped LongMemEval-V2 and rushed its last benchmarks; those pages rest mostly on the slides.",
+      "Lecture 8 did not reach its case study (a C compiler built by parallel agents); that section rests on the slides alone.",
       "Transcripts are YouTube captions with misheard terms restored; the unedited captions are in raw/transcripts/original/."
     ]
   },

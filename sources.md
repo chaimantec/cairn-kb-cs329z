@@ -15,7 +15,7 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 | [lecture05.pdf](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | Frameworks and orchestration | [yes](raw/slides/05-frameworks-and-orchestration.md) |
 | [lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | Agent design patterns and scaffolds | [yes](raw/slides/06-agent-design-patterns.md) |
 | [lecture07.pdf](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | Agent memory architectures | [yes](raw/slides/07-agent-memory-architectures.md) |
-| [lecture08.pdf](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | Multi-agent systems | no |
+| [lecture08.pdf](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | Multi-agent systems | [yes](raw/slides/08-multi-agent-systems.md) |
 | [lecture09.pdf](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | Optimization | no |
 | [lecture10.pdf](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | Guest: Terminal-Bench | no |
 | [lecture11.pdf](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | What data do agents need? | no |
@@ -44,3 +44,4 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 - Lecture 5: <https://www.youtube.com/watch?v=q0Q-Hy8TTps>
 - Lecture 6: <https://www.youtube.com/watch?v=JC_pLC5EX_w>
 - Lecture 7: <https://www.youtube.com/watch?v=qh5tP6PBZ6U>
+- Lecture 8: <https://www.youtube.com/watch?v=TlX_ft_PQIM>
