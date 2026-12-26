@@ -4,7 +4,7 @@ lecture: 3
 slides: 63
 source_pdf: https://web.stanford.edu/class/cs329z/slides/lecture03.pdf
 note: Headings use the printed slide numbers, 1 to 64. Slide 21 is not in the published PDF. Slides 1-20 are PDF pages 1-20; from slide 22 on, the PDF page is the slide number minus 1.
-figure_audit: 16 figure- and table-heavy slides (20, 22, 30, 32, 34, 35, 43, 48, 49, 52, 54, 58-62) were checked against high-resolution crops of the PDF by an independent reader. All agreed except slide 34, where one arrow of the RAPTOR tree was reassigned. Values read off charts are approximate.
+figure_audit: 16 figure- and table-heavy slides (20, 22, 30, 32, 34, 35, 43, 48, 49, 52, 54, 58-62) were checked against high-resolution crops of the PDF by an independent reader. All agreed except slide 34, where one arrow of the RAPTOR tree was reassigned. The other 13 slides with a rendered image (12, 14, 25, 28, 31, 33, 36, 38, 39, 44, 45, 51, 53) were checked later by an independent reader at 1800 pixels, six of them (14, 28, 31, 33, 36, 38) again in close-up; 10 agreed, and 14, 33 and 36 are corrected. The group headings of slide 62's table were also corrected. Values read off charts are approximate.
 images: 26 slides have a rendered image, embedded under their heading. The other 37 are the title, agenda and project-advice slides, and text, formulas and tables already transcribed exactly.
 ---
 
@@ -215,9 +215,9 @@ Architecture diagram of the RAG model, flowing left to right.
 - "Query Encoder" $q$: the input x goes into it and it outputs the vector $q(x)$.
 - $q(x)$ feeds "MIPS".
 - Dashed arrows go from MIPS to four document vectors $d(z)$ in the "Document Index", shown as green bars of different shades, attached to documents $z_1, z_2, z_3, z_4$.
-- A solid line also carries the input x along the bottom up into the retrieved documents, where it appears as a purple segment attached to each document.
+- A solid line also carries the input x along the bottom up into the retrieved documents, with an arrowhead into $z_1$ and another into $z_3$. Only these two documents, drawn with thick borders, carry the purple segment that stands for x.
 
-**Generator $p_\theta$ (Parametric)**, a blue box: arrows carry the retrieved documents (with x attached) into $p_\theta$. Its output passes through "Marginalize" to the output y.
+**Generator $p_\theta$ (Parametric)**, a blue box: two arrows, one from $z_1$ and one from $z_3$, carry the retrieved documents with x attached into $p_\theta$. Its output passes through "Marginalize" to the output y.
 
 **Outputs (y), right:**
 
@@ -534,7 +534,7 @@ Below the table are three grouped bar charts: WikiMultiHopQA, SummScreenFD and Q
 
 Figure in three panels, linked left to right by dashed arrows from magnifying glasses.
 
-- **RAPTOR Tree**: "Leaf layer" nodes 1–5, a middle layer of nodes 6, 7, 8, and a "Root layer" with nodes 9 and 10, connected by edges between adjacent layers.
+- **RAPTOR Tree**: "Leaf layer" nodes 1–5, a middle layer of nodes 6, 7, 8, and a "Root layer" with nodes 9 and 10. Edges run from parent to child: 9 → 6, 7; 10 → 6, 8; 6 → 3, 5; 7 → 1, 4; 8 → 2, 3. (The middle panel also puts chunk 5 in node 7's cluster; the tree draws no such edge.)
 - **Formation of one tree layer**: "Text chunks" 1–5 go through "1. Clustering" into three clusters: {3, 5}, {1, 4, 5} and {2, 3} (a chunk can be in more than one cluster). Then "2. Summarization by LLM" turns them into nodes 6, 7 and 8 respectively.
 - **Contents of a node**: "Index #8"; "Child Nodes: 2, 3"; "Text: summary of nodes 2 and 3"; "Text Embedding", a column vector with entries 3, .1, 4, .1, 5.
 
@@ -616,7 +616,7 @@ Right panel, **Graph-structured Data**:
 
 - Node (circle) and Edge (pink line) → Entity, Paper, Product, Customer (icons).
 - Graph (six nodes joined by edges) → "Text+Image Triplet Knowledge": California → USA, edge labelled "State"; and "Protein" (a 3D protein structure).
-- Cellular Complex (the graph with its faces filled purple) → Benzene (molecule), Math Club (four people all interconnected), Protein Interaction (overlapping groups of nodes).
+- Cellular Complex (the same six nodes with both regions filled purple; here two diagonals cross in the left square, where the graph above has one diagonal in the right square) → Benzene (molecule), Math Club (four people all interconnected), Protein Interaction (overlapping groups of nodes).
 - **Homophily** (Facebook and X logos, birds captioned "Birds of a feather flock together", a clustered network) "VS" **Heterophily** (dating app logos, a "Dating Network" of crossing arrows, a network mixing two node colours).
 - A tree of nodes 1 to 7 (1 is the parent of 2 and 3; 2 of 4 and 5; 3 of 6 and 7). A blue ellipse around nodes 2 and 4 is labelled "Proximity Similar"; a red ellipse around nodes 2 and 3 is labelled "Role Similar".
 - "Benzene: 6-cycle" and "Road: 4-cycle" (a road-network drawing).
@@ -1006,7 +1006,7 @@ Below the diagrams is the prompt template:
 
 ![Slide 62 — Search-R1: learn the search policy with RL (Jin et al., 2025)](../images/03-retrieval-augmented-generation/slide-62.jpg)
 
-Results table. NQ, TriviaQA, PopQA and HotpotQA are grouped under "General QA"; 2wiki and Musique under "Multi-Hop QA". The rows are under the heading **Qwen2.5-7b-Base/Instruct**, and a dashed line separates the two Search-R1 rows from the baselines. Bold as printed.
+Results table with two group headings, "General QA" on the left and "Multi-Hop QA" on the right. No rule separates the groups; the headings are centered as if NQ, TriviaQA and PopQA were the first group and HotpotQA, 2wiki and Musique, with the table cut off at the right, the second. The rows are under the heading **Qwen2.5-7b-Base/Instruct**, and a dashed line separates the two Search-R1 rows from the baselines. Bold as printed.
 
 | Methods | NQ† | TriviaQA⋆ | PopQA⋆ | HotpotQA† | 2wiki⋆ | Musique⋆ |
 |---|---|---|---|---|---|---|

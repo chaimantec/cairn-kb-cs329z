@@ -76,4 +76,4 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 
 ## Compounding
 
-Lecture 3 gives the pipeline version of the same problem: if the first retrieval is wrong, nothing later can produce a right answer (lecture 3, ≈44:01). Critique and self-reflection steps, as in [agentic RAG](agentic-rag.md), are attempts to catch such an error before it spreads. Yang says it is "still a concern" in practice.
+Lecture 3 gives the pipeline version of the same problem: if the first retrieval is wrong, nothing later can produce a right answer (lecture 3, ≈44:01). Critique and self-reflection steps, as in [agentic RAG](agentic-rag.md), are attempts to catch such an error before it spreads. Yang says it is "still a concern" in practice (lecture 3, ≈44:47).

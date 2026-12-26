@@ -28,9 +28,9 @@
     "figureAudit": {
       "decksAudited": 6,
       "decksTotal": 6,
-      "slidesChecked": 207,
-      "slidesCorrected": 11,
-      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 16, 26, 26 and 33 slides. Not every slide was checked."
+      "slidesChecked": 220,
+      "slidesCorrected": 15,
+      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 26, 26 and 33 slides. Not every slide was checked."
     },
     "images": {
       "lecturesWithImages": 6,
@@ -52,5 +52,5 @@
     ]
   },
   "entryPoint": "INDEX.md",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }

@@ -2,13 +2,13 @@
 
 **Covered so far in:** [lecture 3](03-retrieval-augmented-generation.md), 1:08:06–1:16:00. Slide numbers are lecture 3's printed numbers.
 
-A standard RAG pipeline retrieves once, for every question, using the question as the query. In agentic RAG, retrieval becomes **an action the agent takes**, which means it makes three decisions (slide 57, ≈1:08:57):
+The RAG pipeline so far answers one question well, but it cannot decide whether to retrieve, what to ask, or when to stop (≈1:08:06). In agentic RAG, retrieval becomes **an action the agent takes**, which means it makes three decisions (slide 57, ≈1:08:57):
 
 1. Retrieve, or answer directly?
 2. What query to issue?
 3. Is the result good enough to stop?
 
-This is the [workflow and agent](workflows-vs-agents.md) distinction applied to search. The three systems below differ in where they put the decision-making.
+The three systems below differ in where they put the decision-making.
 
 ## Self-RAG: train it into the generator
 
@@ -22,7 +22,7 @@ One model learns to retrieve, critique and generate, by emitting special *reflec
 
 *Lecture 3, slide 58: One question worked through: retrieve, generate a segment per passage, critique, keep the best. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)*
 
-This builds decisions 1 and 3 into the generator. The cost is a training pipeline with labeled critiques.
+This builds decisions 1 and 3 into the generator. The cost is a training pipeline with labeled critiques (≈1:10:30).
 
 ## CRAG: add a separate judge
 
@@ -36,11 +36,11 @@ CRAG leaves the generator alone and puts a lightweight **retrieval evaluator** b
 
 *Lecture 3, slide 59: The evaluator's verdict decides whether to refine, to search the web, or both. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)*
 
-It handles decision 3 and can be added to an existing RAG system without retraining it.
+It handles decision 3 and can be plugged into any RAG system without touching the generator (≈1:11:18).
 
 ## Search-R1: learn the whole policy
 
-Search-R1 does not design the loop by hand. It trains the model with reinforcement learning to reason and search in turns (slides 60–62, ≈1:11:18). In the example, "Who is older, Jed Hoyer or John William Henry II?", the model thinks, searches for both, searches for one, searches again for a birth year, and answers. Nobody wrote that plan.
+Search-R1 does not design the loop by hand. It trains the model with reinforcement learning to reason and search in turns (slides 60–62, ≈1:11:18–1:13:40). In the example, "Who is older, Jed Hoyer or John William Henry II?", the model thinks, searches for both, searches for one, searches again for a birth year, and answers. Nobody wrote that plan, and Yang recalls the difference between [workflows and agents](workflows-vs-agents.md) here (≈1:12:05).
 
 ![Slide 60 — Search-R1: learn the search policy with RL (Jin et al., 2025)](../raw/images/03-retrieval-augmented-generation/slide-60.jpg)
 
@@ -56,7 +56,7 @@ Search-R1 does not design the loop by hand. It trains the model with reinforceme
 
 Training is ordinary PPO or GRPO with one addition: when the model writes a search query during a rollout, the search engine runs and the results are put into the context (≈1:12:55). The reward looks only at whether the final answer is right (≈1:13:40).
 
-With Qwen2.5-7B, Search-R1 has the best score on all six datasets in slide 62. On HotpotQA, which needs several steps, the base version scores 0.433 against 0.299 for standard RAG. During training the number of searches per question rises from about 1.4 to about 1.9 as the reward improves (read off a chart): the model learns to search more.
+With Qwen2.5-7B, one of the two Search-R1 versions has the best score on each of the six datasets in slide 62. On HotpotQA the base version scores 0.433 against 0.299 for standard RAG. During training the number of searches per question rises from about 1.4 to about 1.9 as the reward improves (read off a chart): the model learns to search more.
 
 One caution about the printed trace: the final step states a birth date for Jed Hoyer that does not appear in the excerpts shown. Yang notes that retrieved passages are truncated on the slide, so the trace does not show everything the model saw (≈1:12:55).
 
