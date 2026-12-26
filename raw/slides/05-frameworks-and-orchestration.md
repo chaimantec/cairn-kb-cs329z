@@ -4,7 +4,7 @@ lecture: 5
 slides: 132
 source_pdf: https://web.stanford.edu/class/cs329z/slides/lecture05.pdf
 note: The deck prints no slide numbers. Slide N here is page N of the PDF.
-figure_audit: 26 figure-, table- and code-heavy slides (14, 16, 27, 28, 32, 39, 44, 49, 50, 56, 58, 69, 70, 80, 86-88, 92, 98, 101, 102, 106, 111, 114, 121, 126) were checked against the PDF by an independent reader. All agreed. Values read off charts are approximate.
+figure_audit: 26 figure-, table- and code-heavy slides (14, 16, 27, 28, 32, 39, 44, 49, 50, 56, 58, 69, 70, 80, 86-88, 92, 98, 101, 102, 106, 111, 114, 121, 126) were checked against the PDF by an independent reader. All agreed. The other 11 slides with a rendered image (12, 17, 34, 47, 54, 55, 64, 74, 117, 119, 120) and five more (41, 61, 68, 71, 125) were checked later by an independent reader at 200 dpi with close-ups. All agreed. Values read off charts are approximate.
 images: 27 slides have a rendered image, embedded under their heading. The other 105 are titles, dividers, logos, build steps, code already transcribed exactly, and calendar screenshots given as tables.
 ---
 
@@ -12,7 +12,7 @@ images: 27 slides have a rendered image, embedded under their heading. The other
 
 Text, code and figures of every slide in [`lecture05.pdf`](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf), transcribed from the deck. The deck prints no slide numbers, so slide N here is page N of the PDF. Diagrams, charts and screenshots are described in prose, so that they can be searched and quoted.
 
-**Backup slides.** Slides 24–48, 60–75 and 100–117 are screenshots of the lecture notebook, prepared in case the live demo failed. The demo ran the same DSPy and LangGraph code, so these slides are the place to look up what was typed. The Temporal code (101–115) was not walked through in class for lack of time. Code that runs off the edge of a screenshot is marked as cut off. The full notebook is at [cs329z/lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks) (slide 8).
+**Backup slides.** Slides 24–48, 60–75 and 100–117 are screenshots of the lecture notebook, prepared in case the live demo failed. The demo ran the same DSPy and LangGraph code, so these slides are the place to look up what was typed. The Temporal program was run and its web interface shown, but its code (101–115) was not walked through in class for lack of time. Code that runs off the edge of a screenshot is marked as cut off. The full notebook is at [cs329z/lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks) (slide 8).
 
 **Slides that build up.** 10–12, 14–16, 53–57 and 95–98 add one element at a time; the last of each group is complete, except that the captions on 54 and 55 are not repeated on 56 and 57. Slides 20, 79 and 91 are the landscape of slide 14 with a "you are here" marker.
 

@@ -70,11 +70,11 @@ from langchain.agents import create_agent
 langchain_cal_agent = create_agent(langchain_llm, tools=tinycal.TOOLS)
 ```
 
-Asked to move a coffee 30 minutes later, the agent did so (slide 75, ≈52:01).
+Ryan believes this does something like [ReAct](reasoning-in-agents.md) underneath (≈51:15). Asked to move a coffee 30 minutes later, the agent did so (slide 75, ≈52:01).
 
 ## When to use it
 
-The strengths Ryan names are retrying a node, observability, robustness, running nodes on different machines, and state machines being a natural way to think about some problems (≈46:38). Compared with DSPy, LangGraph is about orchestrating the graph and DSPy about optimizing the prompts. One can run inside the other (≈50:29).
+The strengths Ryan names are retrying a node, easier observability, being "somewhat robust", running nodes on different machines, and state machines being a nice way to think about a problem (≈46:38). Compared with DSPy, he thinks LangGraph is more about orchestrating graphs, and DSPy more about regular Python control flow and optimizing prompts. DSPy calls can be a node in a LangGraph graph (≈49:43–50:29).
 
 ## Questions from the room
 
@@ -82,4 +82,5 @@ Ryan says before taking questions that he knows DSPy much better than LangGraph 
 
 - *Does LangGraph build the graph for me?* No, the developer defines it. A person using the finished system never sees it (≈46:38–47:25).
 - *Does it have optimizers?* "To my knowledge, it does not", without great confidence (≈50:29).
+- *Can you use chain-of-thought in it?* Yes, there is a way, but Ryan does not remember offhand how (≈53:33).
 - *Can the ready-made agent be more than a model and tools loop?* He thinks so, and points to a package called something like "deep agents" (≈53:33–54:19).

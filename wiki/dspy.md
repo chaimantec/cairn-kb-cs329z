@@ -13,7 +13,7 @@ chat = dspy.Predict("message -> response")
 print(chat(message="Hello, how are you?").response)
 ```
 
-The names carry meaning. With `"message -> sentiment"` the model works out by itself what "sentiment" is. Without types, though, the answers came back as "positive", "Negative" and "negative", in mixed case (slide 26, ≈12:32). Types fix this (slide 27, ≈14:03):
+The names carry meaning. With `"message -> sentiment"` the model works out by itself what "sentiment" is. Without types, though, the answers came back as "positive", "Negative" and "negative", in mixed case (slide 26, ≈11:47–13:18). Types fix this (slide 27, ≈14:03):
 
 ```python
 typed_signature = "message: str -> sentiment: " \
@@ -32,15 +32,15 @@ class ExtractEvent(dspy.Signature):
     duration_minutes: int | None = dspy.OutputField(...)
 ```
 
-(The last field's description is cut off on the slide.) The docstring acts as the system prompt, so general instructions such as taking the first date when there are several, go there (≈17:56). Each field is explained to the model by its name, its type and an optional `desc`. `| None` lets the model say that something was not in the email.
+(The last field's description is cut off on the slide.) The docstring acts as the system prompt, so general instructions, such as taking the first date when there are several, go there (≈17:56). Each field is explained to the model by its name, its type and an optional `desc`. `| None` lets the model say that something was not in the email.
 
-**How it is enforced** (≈12:32–15:36). An *adapter* turns the signature into a prompt, deterministically and without an LLM. DSPy then parses the reply back into typed fields. If the chat format fails it falls back to a JSON adapter, and if nothing works it raises an error. For the alternative of constraining the tokens themselves, see [structured output](structured-output.md).
+**How it is enforced** (≈12:32–15:36, 19:27). An *adapter* turns the signature into a prompt, deterministically and without an LLM. DSPy then parses the reply back into typed fields. If the chat format fails it falls back to a JSON adapter, and if nothing works it raises an error. For the alternative of constraining the tokens themselves, see [structured output](structured-output.md).
 
 ## Modules: how the call is made
 
-`dspy.Predict` simply asks. `dspy.ChainOfThought(ExtractEvent)` uses the same signature and adds a `reasoning` output *before* the others, so that the model reasons before it commits to an answer (slide 30, ≈20:14). Slide 51 also lists `dspy.BestOfN`.
+`dspy.Predict` simply asks. `dspy.ChainOfThought(ExtractEvent)` uses the same signature and adds a `reasoning` output *before* the others, so that the model reasons before it commits to an answer (slide 30, ≈20:14). Slide 51 also lists `dspy.BestOfN`, which was not demonstrated (≈41:14).
 
-Modules combine with plain Python in a class whose `forward` method is inspired by PyTorch's forward pass (slide 32, ≈23:21–25:38):
+Modules combine with plain Python in a class whose `forward` method is inspired by PyTorch's forward pass (slide 32, shortened here, ≈23:21–25:38):
 
 ```python
 class UpdateCalendarFromEmail(dspy.Module):
@@ -76,7 +76,7 @@ gepa = dspy.GEPA(metric=event_metric, max_metric_calls=100, reflection_lm=dspy_l
 extract_optimized = gepa.compile(extract_small, trainset=trainset)
 ```
 
-GEPA runs the program many times, has a stronger model reflect on the mistakes, and rewrites the instruction. How it works inside is left to the course's lecture on optimization, which this knowledge base does not cover yet.
+GEPA runs the program many times, has a second model (here GPT-5.4 nano) reflect on the mistakes, and rewrites the instruction (slide 42, ≈31:10). How it works inside is left to the course's lecture on optimization, which this knowledge base does not cover yet.
 
 | System | Correct on 20 test emails |
 | --- | --- |
@@ -96,7 +96,7 @@ agent = dspy.ReAct("request -> summary", tools=tinycal.TOOLS)
 
 Asked to schedule a coffee after the lectures and to put a book emoji on every lecture that week, it did both.
 
-`dspy.RLM` builds a [recursive language model](context-engineering.md#a-different-philosophy-recursive-language-models) for long inputs (slides 48 and 50, ≈38:09). In the demo, 50 emails are joined into one string and the question is which events are in the Gates building. The model never reads the string directly. It gets a variable called `inbox` in a code environment and writes code to search it (≈38:55–39:41).
+`dspy.RLM` builds a [recursive language model](context-engineering.md#a-different-philosophy-recursive-language-models) for long inputs (slides 48 and 50, ≈38:09). In the demo, 50 emails are joined into one string and the question is which events are in the Gates building. The model does not read all the emails itself. It gets a variable called `inbox` in a code environment and works on it with code; Ryan guesses that here it searched for the word "Gates" (≈38:55–39:41).
 
 ![Slide 50 — RLM](../raw/images/05-frameworks-and-orchestration/slide-50.jpg)
 
@@ -105,10 +105,11 @@ Asked to schedule a coffee after the lectures and to put a book emoji on every l
 ## Questions from the room
 
 - *Is the name of the field all the model has to go on? What if an email has two dates?* The name, the type and any description. If something matters and is not in the signature, the model cannot tell you (≈17:10).
-- *How detailed should the docstring be?* Put in everything essential to the task, and let an optimizer work out the small details (≈18:42).
-- *How many tokens does optimizing take?* It runs the program a couple of hundred times, so perhaps on the order of a million tokens, depending on the budget. It is a one-time cost (≈31:57–32:45).
+- *How detailed should the docstring be?* Ryan thinks it depends on the task. Put in everything essential to the task, and let an optimizer work out the small details (≈18:42).
+- *Why is the system prompt a docstring and not another variable?* There is one per module, and setting it apart makes the code easy to read. Ryan worked on the optimizers and had little say in this choice. A student adds that a docstring rules out mistakes such as two system prompts or one of the wrong type. To the objection that it turns documentation into executable code, Ryan answers that this is a fair point (≈21:01–23:21).
+- *How many tokens does optimizing take?* Ryan does not know the figure for this run. In general an optimizer runs the program a couple of hundred times, so perhaps on the order of a million tokens, depending on the budget. It is a one-time cost (≈31:57–32:45).
 - *Does it overfit?* It can. The usual train, dev and test split applies, and the 100% above is on test emails the optimizer did not see (≈32:45–33:30).
 - *Is the result reproducible?* Only through DSPy's cache, which returns the saved output for an identical call. Without it you would get a different prompt (≈33:30).
-- *Can the optimized prompt be nonsense?* About two years ago an optimizer produced a prompt casting the model as a Starfleet captain, and it did improve math scores. It is less common now. The lesson is to make sure the metric and data measure what you care about (≈34:16–35:02).
+- *Can the optimized prompt be nonsense?* About two years ago an optimizer produced a prompt casting the model as a Starfleet captain, and it did make the model better at math. Ryan does not see this as much now, but it can still happen. The lesson is to make sure the metric and data measure what you care about (≈34:16–35:02).
 - *Can I write my own prompt?* Yes, in the docstring. An optimizer then starts from it (≈39:41–40:27).
 - *Which model does the optimizing?* You choose it; the lecture used GPT-5.4 nano (≈42:00).

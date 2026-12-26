@@ -8,7 +8,7 @@ A harness is what is built around a language model to make an agent work: planni
 
 *Lecture 5, slide 80: The red outline is the harness with its model; only the environment is outside it. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf)*
 
-Harnesses differ in which tools the model gets, how memory and context are managed, how tools are executed, and how results return to the context. A good one balances success on the task, cost, latency and user control, and the right balance depends on the use. User interaction matters a great deal for Claude Code and hardly at all for a harness built only to solve benchmark tasks (slide 81, ≈56:38).
+Harnesses differ in which tools the model gets, how memory and context are managed, how tools are executed, and how results return to the context. A good one balances success on the task, cost, latency and user control, and the right balance depends on the use. User interaction matters quite a bit for Claude Code, and much less for a harness meant only to solve tasks (slide 81, ≈55:51–56:38).
 
 ## Four open harnesses
 
@@ -19,7 +19,7 @@ Harnesses differ in which tools the model gets, how memory and context are manag
 | Execution | each command in a fresh `subprocess.run` | a persistent terminal (tmux) | with the permissions you launched it with | one long-lived process that owns all chat channels |
 | Notable | minimal; no shell state to manage | stops itself after 4 repeats of the same action and result | system prompt under 1,000 tokens; no plan mode, no sub-agents | wakes every 30 minutes; identity and memory in Markdown files; sorts memories every night at 3 AM |
 
-Mini SWE-Agent's fresh terminal for each command means that `cd` or an environment variable does not carry over. In exchange there is no shell state to keep consistent, which simplifies running evaluations in containers (≈57:25). OpenHands makes the opposite choice.
+Mini SWE-Agent's fresh terminal for each command means that `cd` or an environment variable does not carry over. In exchange there is no shell state to keep consistent, which simplifies running evaluations in containers (≈57:25). OpenHands makes the opposite choice (≈58:13).
 
 ## Pi in detail
 
@@ -53,7 +53,7 @@ On Terminal-Bench 2, the same model gives different results in different harness
 
 *Lecture 5, slide 86: Cost per rollout on the left and success rate on the right, for each model in three harnesses. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf)*
 
-No harness wins everywhere, and the differences are largest for the smallest model. Costs differ too: \$0.98 to \$1.55 per run for Fable 5. What these numbers say about tool count is on [context engineering](context-engineering.md#avoid-bloat).
+No harness wins everywhere, and the differences in success rate are largest for Haiku 4.5. Costs differ too: \$0.98 to \$1.55 per run for Fable 5. What these numbers say about tool count is on [context engineering](context-engineering.md#avoid-bloat).
 
 ## A harness that writes itself
 
@@ -67,4 +67,4 @@ On TerminalBench-2 with Claude Haiku 4.5 the result passes 37.6% of tasks, again
 
 ## There is no one way
 
-This is the section's conclusion (slide 89). Homework 1 asks students to build a harness and make these choices themselves (≈1:00:31).
+This is the section's conclusion (slide 89). Homework 1 asks students to build a harness and make these choices themselves, although some tools are required (≈1:00:31).

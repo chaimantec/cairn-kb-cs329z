@@ -5,7 +5,7 @@ only unchecked work. Tick a box the moment its artifact is written, and commit
 this file with it. When a run is committed and pushed, move its section verbatim
 to [`BUILD_LOG.md`](BUILD_LOG.md): nothing ticked stays here.
 
-## Run 3 — quality check of lectures 1–6 (planned 2026-12-26; lectures 1–4 done 2026-12-27)
+## Run 3 — quality check of lectures 1–6 (planned 2026-12-26; lectures 1–5 done 2026-12-27)
 
 **Question to answer:** does each wiki page say what the lecturer said and what the slides show? Links, images,
 formulas, slide numbering and `kb.json` counts already pass `verify_kb.py`, so do not spend the run on those.
@@ -56,16 +56,24 @@ Topic pages that mix lectures are listed under each one: check only that lecture
       to use the question as its query; a use for Recall@k from outside; the prompt-injection line in Yang's name but
       not Yang's words; slide 49's chart given a dataset it does not name; lost hedges on homework 1, frontier models and small LLMs.
       Yang's "much better than BM25" at 1,000 pairs is now flagged: the chart shows a small lead that is gone by 100 passages
-- [ ] Lecture 5: `05-frameworks-and-orchestration`, `dspy`, `langgraph`, `agent-harnesses`,
-      `durable-execution-and-observability` (the Temporal demo was skipped in class: nothing may read as if it was
-      shown), `workflows-vs-agents`, `structured-output`
+- [x] Lecture 5: `05-frameworks-and-orchestration`, `dspy`, `langgraph`, `agent-harnesses`,
+      `durable-execution-and-observability`, `workflows-vs-agents`, `structured-output` (no error in the last one's lecture 5 part)
+      The Temporal demo was not skipped, as this plan first said: Ryan ran it and showed its web interface with the
+      retries (≈1:03:41–1:06:04), and skipped only the code. The pages now say so
+      Wrong: his answer on the main difference between DSPy and LangGraph reported as advice on how to choose; one
+      trained model called "best of all" and said to "replace" workflows and agents; GEPA's reflection model called
+      stronger; the RLM said to have searched the inbox, which Ryan only guesses; harnesses "built only to solve
+      benchmark tasks"; a long run said to be certain to meet a crash; Langfuse said to chart scores over time; the
+      system box called the first pillar under a figure where it is second; lost hedges on observability against
+      reliability, LangGraph's robustness, docstring detail and subscriptions
 - [ ] Lecture 6: `06-agent-design-patterns`, `workflow-patterns`, `code-actions-and-planning`,
       `context-management-patterns`, `reasoning-in-agents`, `workflows-vs-agents`, `agent-harnesses` (Pi)
 - [ ] "Questions from the room", all six lecture pages plus `dspy`, `langgraph` and `workflow-patterns` (48 entries): the
       question is what was asked, the answer is the lecturer's, and uncertain answers still sound uncertain.
       Lecture 2 done: one hedge restored, the longer-documents half of an answer added.
       Lecture 3 done: four questions or answers reworded to what was said, three missing ones added.
-      Lecture 4 done: four reworded, one missing one added
+      Lecture 4 done: four reworded, one missing one added.
+      Lecture 5 done (`dspy` and `langgraph` included): six reworded, two missing ones added
 - [x] Formulas in `attention-and-transformers`, `linear-attention`, `llm-training-pipeline`, `retrievers`,
       `retrieval-metrics`, `learning-to-use-tools` and `evaluating-tool-use`: same symbols and same meaning as the slide.
       Lectures 2, 3 and 4 done (all seven pages): no error
@@ -84,7 +92,8 @@ deck, returning differences as text. Charts and diagrams first.
       Slide 62, checked in run 1, had HotpotQA under the wrong group heading
 - [x] Lecture 4 (9), no wrong word or number, four figure descriptions made exact: 8 (which markers the arrows reach), 19, 21, 63
       (categories and collections are separate branches); also 23, 24, 40, 49, 52. Read at 200 dpi, with close-ups of all nine
-- [ ] Lecture 5 (11): 12, 17, 34, 47, 54, 55, 64, 74, 117, 119, 120; also 41, 61, 68, 71 and 125
+- [x] Lecture 5 (11), no difference found: 12, 17, 34, 47, 54, 55, 64, 74, 117, 119, 120; also 41, 61, 68, 71 and 125.
+      Read at 200 dpi, with close-ups of all sixteen
 - [ ] Lecture 6 (14): 3, 9, 18, 22, 32, 44, 45, 56, 58, 63, 64, 69, 70, 81
 
 ### C. Transcripts
@@ -94,9 +103,10 @@ deck, returning differences as text. Charts and diagrams first.
       Lecture 1 done: 4 more mishearings restored, 2 unjustified edits undone.
       Lecture 2 done: 3 more restored, 2 undone ("theta target" is slide 111's $\theta_{target}$).
       Lecture 3 done: 2 more restored, 3 undone.
-      Lecture 4 done: 1 more restored, none undone
+      Lecture 4 done: 1 more restored, none undone.
+      Lecture 5 done: 3 more restored, none undone
 - [ ] The 21 lines with an `[Ed: …]` note: still justified, and carried over to any wiki page that uses the passage.
-      Lectures 1–4 done (one note added in lecture 3, two in lecture 4)
+      Lectures 1–5 done (one note added in lecture 3, two in lecture 4, two in lecture 5)
 
 ### D. Whole knowledge base
 
@@ -107,9 +117,10 @@ deck, returning differences as text. Charts and diagrams first.
       Lecture 2 done: Terminal-Bench table agrees with lecture 5's, self-consistency with lecture 1's.
       Lecture 3 done: compounding error and prompt injection agree across its pages and `reliability-and-safety`.
       Lecture 4 done: lost in the middle agrees with `context-engineering`, pass^k and citation figures with `reliability-and-safety`,
-      Gorilla with `tool-use`
+      Gorilla with `tool-use`.
+      Lecture 5 done: Terminal-Bench table agrees with `context-engineering`, workflows against agents with lecture 6's page
 - [ ] Captions: no truncated or doubled text (`reasoning-in-agents` has "Du et al.,."), and each says what to look at.
-      Lectures 1–4 done
+      Lectures 1–5 done
 - [ ] No page still calls a covered lecture uncovered, and no page ranks lectures
 - [ ] Ask the chat about 12 questions, two per lecture, one of them about something only said aloud: it finds the right
       page, cites correctly, shows an image that loads, and says so when the topic is in lectures 7–18
@@ -117,6 +128,6 @@ deck, returning differences as text. Charts and diagrams first.
 ### E. Finish
 
 - [ ] Update `figure_audit:` in the slide files and `figureAudit` in `kb.json` with the new counts.
-      Lectures 1–4 done
+      Lectures 1–5 done
 - [ ] `verify_kb.py` clean and its review section read
 - [ ] Commit and push; move this section to `BUILD_LOG.md` with the number of errors found per lecture

@@ -32,7 +32,7 @@ Lectures 5 and 6 draw the same distinction as a spectrum of where the control fl
 | Best fit | clear, repeatable structure | exploration and flexible decisions |
 | Example | classify a support ticket, retrieve the policy, draft a reply | resolve the ticket by investigating with tools |
 
-(Lecture 6, slide 12.) The advice in lecture 5 is to keep it simple. A narrow task, such as putting the events in your email on your calendar, suits a workflow. An open-ended one, such as managing your calendar, may need an agent. With enough data for a fixed task, one trained model can replace both (lecture 5, slide 124, ≈1:07:39–1:09:10). Real systems often combine them.
+(Lecture 6, slide 12.) The advice in lecture 5 is to keep it simple. A narrow task, such as putting the events in your email on your calendar, suits a workflow. An open-ended one, such as managing your calendar, may need an agent. With a lot of data for a task, a single trained model may even be the better fit (lecture 5, slide 124, ≈1:07:39–1:09:10). Real systems often combine them.
 
 The common ways to build a workflow are on [workflow patterns](workflow-patterns.md), and the code is on [DSPy](dspy.md) and [LangGraph](langgraph.md).
 
