@@ -76,7 +76,10 @@ Topic pages that mix lectures are listed under each one: check only that lecture
       timestamps off by a paragraph; lost hedges on resolving a ticket, ReAct today, CRITIC, STORM's maximum, agentic
       compaction, sub-agent workflows and why Pi is good.
       Two remarks of Ryan's are now flagged: Archon passing o1 "for math" (the chart averages three benchmarks), and
-      prompted ReAct getting worse with scale (the chart shows the smallest gap at 540B)
+      prompted ReAct getting worse with scale (the chart shows the smallest gap at 540B).
+      The chart and table readings changed in the six rechecks were then compared with their slides, and lecture 6's slides 29, 35, 49, 58
+      and 68 were measured from pixels. One changed sentence was wrong and is fixed: it had prompted ReAct behind at every
+      size, but at 540B it beats Act. One was incomplete: TriviaQA in lecture 3 (slide 20 prints two scores)
 - [x] "Questions from the room", all six lecture pages plus `dspy`, `langgraph` and `workflow-patterns` (48 entries): the
       question is what was asked, the answer is the lecturer's, and uncertain answers still sound uncertain.
       Lecture 2 done: one hedge restored, the longer-documents half of an answer added.

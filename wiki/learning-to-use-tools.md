@@ -38,7 +38,7 @@ for a threshold $\tau_f$.
 
 Slide 30 shows the score telling good calls from bad ones: 2.11 for looking up the date before "March 10", and −1.23 for a pointless question inserted in a sentence about "the last time" (≈42:06–42:53).
 
-**Results.** Toolformer, built on GPT-J (6B), beats GPT-3 (175B) on fact completion, math and temporal questions, for example 37.7 against 14.7 on math. It stays below GPT-3 on question answering, 31.0 against 39.3, (slide 31, ≈42:53). Yang also counts multilingual questions among its wins, and it does beat GPT-3 there, 11.0 against 4.0. But GPT-J without tools scores the same 11.0, so that lead does not come from the tools. Slide 32 varies the size of the model: with tools disabled the same models do worse on question answering at every size, and on fact completion (LAMA) and math from about 770M parameters up (≈45:12).
+**Results.** Toolformer, built on GPT-J (6B), beats GPT-3 (175B) on fact completion, math and temporal questions, for example 37.7 against 14.7 on math. It stays below GPT-3 on question answering, 31.0 against 39.3 (slide 31, ≈42:53). Yang also counts multilingual questions among its wins, and it does beat GPT-3 there, 11.0 against 4.0. But GPT-J without tools scores the same 11.0, so that lead does not come from the tools. Slide 32 varies the size of the model: with tools disabled the same models do worse on question answering at every size, and on fact completion (LAMA) and math from about 770M parameters up (≈45:12).
 
 ![Slide 31 — Toolformer Result on Diverse Tasks](../raw/images/04-tool-use/slide-31.png)
 

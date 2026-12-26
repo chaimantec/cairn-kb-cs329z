@@ -51,8 +51,7 @@ The original retriever is DPR, two BERT encoders whose inner product is the scor
 receives the question and passage concatenated; any encoder-decoder would do (slide 19). Yang points out that because the passage is just extra text, the same idea
 carries over to modern LLMs as a prompt (≈16:34).
 
-RAG beat the closed-book and earlier open-book systems on three of the four question-answering sets; on TriviaQA, DPR's 57.9 is above RAG's best
-56.8 (slide 20). Yang adds that today's models score much higher on these datasets (≈17:24). In a human comparison
+RAG beat the closed-book and earlier open-book systems on three of the four question-answering sets; on TriviaQA the slide prints two scores without explaining them: on the first, DPR's 57.9 is above RAG's best, 56.8; on the second, RAG's 68.0 is above T5's 60.5 (slide 20). Yang adds that today's models score much higher on these datasets (≈17:24). In a human comparison
 on Jeopardy question generation, RAG was judged more factual than BART in 42.7% of cases and BART more factual in 7.1%.
 
 Later systems add stages (slide 22, ≈18:10). *Advanced RAG* puts query routing, rewriting and expansion before retrieval, and reranking,

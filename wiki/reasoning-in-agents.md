@@ -49,7 +49,7 @@ Yang's reading is that hallucination is a serious problem for chain of thought a
 
 ### Prompting is not enough; training helps
 
-Lecture 6 adds the paper's fine-tuning result (lecture 6, slide 35, ≈35:49–36:36). With prompting, ReAct is behind plain chain of thought at every model size. After fine-tuning on examples, it is the best of the four methods: about 32.5% exact match for the 62B model, against about 25.5% for fine-tuned chain of thought. (Values are read off the chart.) Training models to act as agents is now common practice, so Ryan says we should expect them to be good at this. He also says that prompted ReAct fell behind the baselines as models were scaled up. The chart shows it behind at every size, and by the least at the largest, 540B. He thinks the result is partly an artifact of the dataset.
+Lecture 6 adds the paper's fine-tuning result (lecture 6, slide 35, ≈35:49–36:36). With prompting, ReAct is behind plain chain of thought at every model size. After fine-tuning on examples, it is the best of the four methods: about 32.5% exact match for the 62B model, against about 25.5% for fine-tuned chain of thought. (Values are read off the chart.) Training models to act as agents is now common practice, so Ryan says we should expect them to be good at this. He also says that prompted ReAct did worse than the baselines as models were scaled up, to 540B. The chart does show it below direct answering and chain of thought at 540B, about 27 against 28.5 and 29, but that gap is the smallest of the three sizes, and there ReAct beats acting without reasoning. He thinks the result is partly an artifact of the dataset.
 
 ![Slide 35 — ReAct: Finetuning for Agents](../raw/images/06-agent-design-patterns/slide-35.png)
 
