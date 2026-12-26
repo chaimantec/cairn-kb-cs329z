@@ -60,4 +60,4 @@ where $R_{\mathrm{task}}$ is the reward for solving the task, $N_{\mathrm{tokens
 
 ## Is it worth it?
 
-In lecture 1 Yang connects this to evaluation: with more tokens for thinking, accuracy tends to rise, so results are now reported as accuracy against cost, not accuracy alone (≈20:17–21:05 there).
+In lecture 1 Yang notes that results are now often plotted as accuracy against price, because people have started to pay attention to efficiency (≈17:55–18:43 there). Asked why accuracy rises with cost, she says cost follows the number of tokens, and thinking longer generally improves performance (≈20:17–21:05 there).

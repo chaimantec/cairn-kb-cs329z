@@ -5,4 +5,87 @@ only unchecked work. Tick a box the moment its artifact is written, and commit
 this file with it. When a run is committed and pushed, move its section verbatim
 to [`BUILD_LOG.md`](BUILD_LOG.md): nothing ticked stays here.
 
-_No open work._
+## Run 3 — quality check of lectures 1–6 (planned 2026-12-26; lecture 1 done 2026-12-27)
+
+**Question to answer:** does each wiki page say what the lecturer said and what the slides show? Links, images,
+formulas, slide numbering and `kb.json` counts already pass `verify_kb.py`, so do not spend the run on those.
+
+**Why these checks.** Both builds were compacted twice, at about 355–375k tokens, so some pages may rest partly on a
+summary instead of the source.
+
+- Run 1 (lectures 1–3): the first compaction came just after the three lecture pages were written, before any topic
+  page. Parts of lectures 2 and 3 were reread before their topic pages; the log shows no full reread of lecture 1.
+- Run 2 (lectures 4–6): the first came after the decks were read, before any page was written. All three transcripts
+  and deck 5 were reread afterwards. The second came after every page was written.
+- Checked so far: 152 slides audited against the PDFs; quotations and anchors by script. Lecture 6's main figures were
+  compared with its slide file. **No one has compared the paraphrases of speech with the transcripts.**
+
+**How.** One lecture at a time, in the order below. Read the transcript and slide file in full first, then its pages.
+For every claim with a slide or ≈time, open that place and look for: a wrong or missing hedge ("I think", "I believe"),
+the wrong speaker, a cause or comparison the lecturer did not make, a number without "about" when it was read off a
+chart, outside knowledge, and a citation that points to the wrong place. Fix the page, note what was wrong in one line
+under the box, then tick it and commit. If a page has three or more errors of meaning, recheck all of that lecture's pages.
+
+### A. Pages against their sources
+
+Topic pages that mix lectures are listed under each one: check only that lecture's part.
+
+- [x] Lecture 1, first because its topic pages were written without a full reread: `01-intro-to-agentic-systems`,
+      `agent-architecture`, `agent-memory`, `reasoning-in-agents`, `workflows-vs-agents`, `reliability-and-safety`, `tool-use`
+      Wrong: accuracy-against-cost charts given a cause Yang did not give (also in `test-time-scaling`); ReAct "removes"
+      hallucination; "estimated" on AlphaCode 2 instead of AlphaCode; 87% called "overall"; Gorilla's training data and
+      motive; reasons invented for the arrows and for semantic memory; lost hedges. HAL "no trend" is now flagged: the table mostly has one
+- [ ] Lecture 4, whose numbers had the least checking in run 2: `04-tool-use`, `learning-to-use-tools`,
+      `tool-interfaces-and-mcp`, `evaluating-tool-use`, `tool-use`, `context-engineering`, `reliability-and-safety`
+- [ ] Lecture 2: `02-llms-for-builders`, `attention-and-transformers`, `linear-attention`, `llm-training-pipeline`,
+      `kv-cache-prefill-decode`, `test-time-scaling`, `structured-output`, `context-engineering`, `tool-use`
+- [ ] Lecture 3: `03-retrieval-augmented-generation`, `chunking-and-indexing`, `retrievers`, `retrieval-metrics`,
+      `agentic-rag`, `reliability-and-safety`, `course-logistics` (project advice)
+- [ ] Lecture 5: `05-frameworks-and-orchestration`, `dspy`, `langgraph`, `agent-harnesses`,
+      `durable-execution-and-observability` (the Temporal demo was skipped in class: nothing may read as if it was
+      shown), `workflows-vs-agents`, `structured-output`
+- [ ] Lecture 6: `06-agent-design-patterns`, `workflow-patterns`, `code-actions-and-planning`,
+      `context-management-patterns`, `reasoning-in-agents`, `workflows-vs-agents`, `agent-harnesses` (Pi)
+- [ ] "Questions from the room", all six lecture pages plus `dspy`, `langgraph` and `workflow-patterns` (48 entries): the
+      question is what was asked, the answer is the lecturer's, and uncertain answers still sound uncertain
+- [ ] Formulas in `attention-and-transformers`, `linear-attention`, `llm-training-pipeline`, `retrievers`,
+      `retrieval-metrics`, `learning-to-use-tools` and `evaluating-tool-use`: same symbols and same meaning as the slide
+
+### B. Slides against the PDFs
+
+The 99 rendered slides that no independent reader has checked. Use Sonnet readers with high-resolution crops, one per
+deck, returning differences as text. Charts and diagrams first.
+
+- [x] Lecture 1 (15), no error of meaning: 30, 33, 38, 41, 42, 43, 47, 48, 51, 53, 57, 59, 66, 67, 68; also 62 (approximate values)
+- [ ] Lecture 2 (37): 11, 27, 54, 60, 64, 67, 71, 96, 100, 102, 106, 107, 109, 111, 113, 114, 116, 117, 121, 122,
+      133–136, 139, 144, 145, 147, 150, 152, 153, 157, 161, 163, 167, 169, 172; also 105 and 140
+- [ ] Lecture 3 (13): 12, 14, 25, 28, 31, 33, 36, 38, 39, 44, 45, 51, 53
+- [ ] Lecture 4 (9): 8, 19, 21, 23, 24, 40, 49, 52, 63
+- [ ] Lecture 5 (11): 12, 17, 34, 47, 54, 55, 64, 74, 117, 119, 120; also 41, 61, 68, 71 and 125
+- [ ] Lecture 6 (14): 3, 9, 18, 22, 32, 44, 45, 56, 58, 63, 64, 69, 70, 81
+
+### C. Transcripts
+
+- [ ] Read every change between `raw/transcripts/` and `original/` for all six: each restored term is right in its
+      sentence, and "Student" and lecturer labels are on the right words.
+      Lecture 1 done: 4 more mishearings restored, 2 unjustified edits undone
+- [ ] The 21 lines with an `[Ed: …]` note: still justified, and carried over to any wiki page that uses the passage.
+      Lecture 1 done
+
+### D. Whole knowledge base
+
+- [ ] Script: every ≈time on every wiki page exists in the transcript it cites (done for lectures 1 and 4–6)
+- [ ] The same fact told on two pages agrees, above all ReAct and Reflexion results, Toolformer and Gorilla, context
+      rot, compaction, and workflows against agents
+- [ ] Captions: no truncated or doubled text (`reasoning-in-agents` has "Du et al.,."), and each says what to look at.
+      Lecture 1 done
+- [ ] No page still calls a covered lecture uncovered, and no page ranks lectures
+- [ ] Ask the chat about 12 questions, two per lecture, one of them about something only said aloud: it finds the right
+      page, cites correctly, shows an image that loads, and says so when the topic is in lectures 7–18
+
+### E. Finish
+
+- [ ] Update `figure_audit:` in the slide files and `figureAudit` in `kb.json` with the new counts.
+      Lecture 1 done
+- [ ] `verify_kb.py` clean and its review section read
+- [ ] Commit and push; move this section to `BUILD_LOG.md` with the number of errors found per lecture

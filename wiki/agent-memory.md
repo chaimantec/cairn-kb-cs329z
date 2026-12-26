@@ -8,7 +8,7 @@ There are two reasons (slide 45, ≈42:55). A context window cannot hold every e
 
 ![Slide 45 — The Need for Memory](../raw/images/01-intro-to-agentic-systems/slide-45.jpg)
 
-*Lecture 1, slide 45: The Need for Memory. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+*Lecture 1, slide 45: The generative-agents loop: perceive, store, retrieve, act, with planning and reflection writing back. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 The pattern used by the generative-agents work has a **memory stream** that records everything the agent perceives. At each step a **retrieve** step selects some of it, and the agent acts on the retrieved memories. *Planning* and *reflecting* write new entries back into the stream (slide 45).
 
@@ -33,7 +33,7 @@ The simulated character Isabella has a log of timestamped events, mostly trivial
 
 ### Semantic: summarize upward
 
-Single observations are too small to answer questions about a person. The system periodically summarizes them into *reflections*, and summarizes reflections again (slide 48). Observations that Klaus Mueller is reading about gentrification and about urban design become "Klaus Mueller spends many hours reading", which feeds "Klaus Mueller is engaging in research activities", and finally "Klaus Mueller is highly dedicated to research". The shape is close to [RAPTOR](chunking-and-indexing.md#raptor-a-tree-of-summaries), which builds a tree of summaries over documents.
+Raw logs keep everything, but remembering the meaningful events may be more useful (≈44:29–45:17). The system summarizes observations into *reflections*, and summarizes reflections again (slide 48). Observations that Klaus Mueller is reading about gentrification and about urban design become "Klaus Mueller spends many hours reading", which feeds "Klaus Mueller is engaging in research activities", and finally "Klaus Mueller is highly dedicated to research". The shape is close to [RAPTOR](chunking-and-indexing.md#raptor-a-tree-of-summaries), which builds a tree of summaries over documents.
 
 ![Slide 48 — Semantic Memory](../raw/images/01-intro-to-agentic-systems/slide-48.jpg)
 
@@ -41,7 +41,7 @@ Single observations are too small to answer questions about a person. The system
 
 ### Procedural: keep what worked as code
 
-Voyager plays Minecraft by writing programs (slide 49). A curriculum proposes a task, the model writes code for it, and the environment returns feedback and errors. When self-verification passes, the program is added to a **skill library**. Later tasks retrieve and call earlier skills, so `combatZombie` calls `craftStoneSword` and `craftShield`.
+Voyager plays Minecraft by writing programs (slide 49, ≈46:02). A curriculum proposes a task, the model writes code for it, and the environment returns feedback and errors. When self-verification passes, the program is added to a **skill library**. Later tasks retrieve and call earlier skills, so `combatZombie` calls `craftStoneSword` and `craftShield`.
 
 ![Slide 49 — Procedural Memory Wang et al., 2023](../raw/images/01-intro-to-agentic-systems/slide-49.jpg)
 
@@ -49,4 +49,4 @@ Voyager plays Minecraft by writing programs (slide 49). A curriculum proposes a 
 
 ## What to remember is a design decision
 
-A student asks how an agent knows what to keep (≈51:28). Yang answers that you design it, and that it can fail. The example is a user who told an agent to confirm before deleting emails. When the context was compressed, that instruction was lost and the agent deleted them (≈52:16–53:03). Lecture 2 shows the same incident as a warning about [compaction](context-engineering.md#compaction).
+A student asks, as captioned, "How does anyone know what memory is?", and Yang answers about what an agent should keep (≈50:41–51:28). She says that you design it, and that it can fail. The example is a user who told an agent to confirm before deleting emails. When the context was compressed, that instruction was lost and the agent deleted them (≈52:16–53:03). Lecture 2 shows the same incident as a warning about [compaction](context-engineering.md#compaction).

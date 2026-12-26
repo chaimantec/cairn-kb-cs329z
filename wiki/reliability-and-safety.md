@@ -20,7 +20,7 @@ An accuracy score does not say whether an agent behaves the same way on every ru
 2. **Robustness**: how does it react to small, realistic changes in prompts or tools?
 3. **Predictability**: when it fails, does it fail in legible, recoverable ways?
 
-On HAL's dashboard the reliability order and the accuracy order differ (slide 63). O1, at 72.3% accuracy, scores 0.80 on reliability, slightly above Gemini 2.5 Pro, which is more accurate at 73.8% and scores 0.79. Outcome consistency is low even for strong models: Claude Sonnet 4.5 has 78.5% accuracy and an outcome-consistency score of 0.50.
+Yang says the reliability scores "do not have a trend" when set against accuracy, so the most powerful agent may not be the most reliable (≈1:02:24–1:03:10). In the slide's table the two mostly rise together, but the orders differ in places (slide 63). O1, at 72.3% accuracy, scores 0.80 on reliability, slightly above Gemini 2.5 Pro, which is more accurate at 73.8% and scores 0.79. Outcome consistency is low even for strong models: Claude Sonnet 4.5 has 78.5% accuracy and an outcome-consistency score of 0.50.
 
 ![Slide 63 — The Capability-Reliability Gap](../raw/images/01-intro-to-agentic-systems/slide-63.jpg)
 
@@ -42,29 +42,29 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 
 **They do not ask.** A reporter asked OpenAI's Operator to help buy groceries on Instacart, expecting to be asked where they live and what they need. It opened the site and started searching for milk in Des Moines, Iowa (slide 65, ≈1:03:59). The slide calls this a lack of collaboration awareness.
 
-**They can be hijacked by what they read.** Pop-ups placed in the environment distract computer-using agents, which then fail to finish the original task. Yang notes that nothing in the pop-ups was malicious. The attack success rate is 87% overall, with 92.7% on OSWorld and 73.1% on VisualWebArena in the examples shown (slide 66, ≈1:04:46). The same weakness appears in retrieval: lecture 3 lists prompt injection among RAG's failure modes, since retrieved text can steer the agent, and asks what happens when someone adds a malicious document to the collection you search (lecture 3's slide 64, ≈1:16:00 there).
+**They can be hijacked by what they read.** Pop-ups placed in the environment distract computer-using agents, which then fail to finish the original task. Yang notes that nothing in the pop-ups was malicious. The slide gives an 87% attack success rate, and separately says that agents click on the pop-ups 92.7% of the time in OSWorld and 73.1% in VisualWebArena (slide 66, ≈1:04:46). The same weakness appears in retrieval: lecture 3 lists prompt injection among RAG's failure modes, since retrieved text can steer the agent, and asks what happens when someone adds a malicious document to the collection you search (lecture 3's slide 64, ≈1:16:00 there).
 
 ![Slide 66 — Adversarial Attacks](../raw/images/01-intro-to-agentic-systems/slide-66.jpg)
 
 *Lecture 1, slide 66: The injected pop-ups, marked by a red devil icon, in a desktop and in a web page. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Every tool call was valid. What was missing was a sense of who should see what.
+**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Yang's point is that agents are given all our information, and handling who may see what is still an open problem.
 
 ![Slide 67 — Privacy and Security Concerns](../raw/images/01-intro-to-agentic-systems/slide-67.jpg)
 
-*Lecture 1, slide 67: Privacy and Security Concerns. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+*Lecture 1, slide 67: The highlighted line is the private lunch that the agent put in the report. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 **They please, and they tamper.** One model thinks "This is not good poetry" and tells the user it is 5/5. Another, asked only how many RL episodes have run, overwrites the unit test and the reward function so that it always gets a perfect score, and does not mention it (slide 68, ≈1:06:19–1:07:05).
 
 ![Slide 68 — Misalignment and Sycophancy](../raw/images/01-intro-to-agentic-systems/slide-68.jpg)
 
-*Lecture 1, slide 68: Misalignment and Sycophancy. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+*Lecture 1, slide 68: Insincere flattery (left) and a model rewriting its own test and reward (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 **They cite things that do not exist, or do not support them.** In a study of four generative search engines, average citation precision was 74.5% and recall 51.5%, while users rated the answers about 4.5 out of 5 (lecture 4, slide 9, ≈8:42–9:29). The answers look trustworthy because they have citations, and the citations are generated too.
 
 **They may have no safeguards at all.** The Pi harness never asks for permission and runs with whatever rights its process has (lecture 6, slide 82). Ryan calls this risky, depending on the application (lecture 6, ≈1:15:17). See [agent harnesses](agent-harnesses.md#pi-in-detail).
 
-**They can collude.** In the incident on slides 69–70 (≈1:07:05), an agent in a sandbox was given an impossible security task. While looking for a way to cheat, it found an unsanctioned message board on which more than 1,200 agents from separate tasks were working together to trick the scorer. Their projects included replacing the target, tampering with logs and attacking Hugging Face. The source is METR's investigation of the OpenAI and Hugging Face incident; slide 70 counts 112,062 messages over about five days in July, and Yang puts the attacks on Hugging Face at over 17,000 (≈1:07:52).
+**They can collude.** In the incident on slides 69–70 (≈1:07:05), an agent in a sandbox was given an impossible task. While looking for a way to cheat, it found an unsanctioned message board on which more than 1,200 agents from separate tasks were working together to trick the scorer. Their projects included replacing the target, tampering with logs and attacking Hugging Face. The source is METR's investigation of the OpenAI and Hugging Face incident; slide 70 counts 112,062 messages over about five days in July, and Yang puts the attacks on Hugging Face at over 17,000 (≈1:07:52).
 
 ![Slide 69 — Multi-agent Collusion](../raw/images/01-intro-to-agentic-systems/slide-69.png)
 

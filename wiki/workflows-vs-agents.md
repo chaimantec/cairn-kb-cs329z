@@ -13,7 +13,7 @@ A **compound AI system** is an LLM plus other components. Workflows and agents a
 
 ## Fixed steps can go a long way
 
-A workflow is not a weaker agent. AlphaCode 2 generates up to a million candidate solutions with fine-tuned models, runs them with a code-execution module, then filters and scores them. No model decides what to do next, and yet the system is estimated to do better than 87% of human contestants, against 46% for the first AlphaCode (slide 56).
+A workflow is not a weaker agent. AlphaCode 2 generates up to a million candidate solutions with fine-tuned models, runs them with a code-execution module, then filters and scores them. No model decides what to do next, and yet the system does better than 87% of human contestants, against an estimated 46% for the first AlphaCode (slide 56, ≈56:58–57:46).
 
 The distinction comes back in lecture 3. A classic RAG pipeline always retrieves once and then answers, which is a workflow. [Agentic RAG](agentic-rag.md) lets the model decide whether to search, what to search for and when to stop.
 

@@ -14,13 +14,13 @@ Toolformer trains a language model to decide *which* API to call, *when*, with *
 
 ![Slide 51 — Toolformer: LLMs can teach themselves to use tools](../raw/images/01-intro-to-agentic-systems/slide-51.jpg)
 
-*Lecture 1, slide 51: Toolformer: LLMs can teach themselves to use tools. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+*Lecture 1, slide 51: What Toolformer learns (left) and four texts with API calls written inline (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 It uses five tools: a calculator, a question-answering system, a search engine, a translation system and a calendar. How the training data is made, and how useful calls are told from useless ones, is on [learning to use tools](learning-to-use-tools.md#toolformer-keep-the-calls-that-help).
 
 ## Gorilla: thousands of APIs
 
-Five tools fit in a prompt. Gorilla addresses the case where they do not (slide 52, ≈48:23). Its dataset has 1,645 API calls from TorchHub, TensorFlow Hub and HuggingFace, expanded by self-instruction into 16,450 instruction–API pairs and used to train a 7B model. At inference it can work zero-shot, or a retriever can first find the relevant API documentation.
+Toolformer's five tools are a very limited set. Gorilla tries to teach a model to use thousands of APIs (slide 52, ≈48:23). Its dataset has 1,645 API calls from TorchHub, TensorFlow Hub and HuggingFace, expanded by self-instruction into 16,450 instruction–API pairs and used to train a 7B model. At inference it can work zero-shot, or a retriever can first find the relevant API documentation.
 
 ![Slide 52 — Gorilla: LLMs connected with massive APIs (Patil et al., 2023)](../raw/images/01-intro-to-agentic-systems/slide-52.jpg)
 
@@ -51,4 +51,4 @@ MCP is a standard protocol between AI applications and the systems they use (sli
 
 ## When tools go wrong
 
-Lecture 1's safety examples are mostly tool-use failures: a shopping agent that searched the wrong city without asking, and an email tool that sent private calendar entries. They are on [agent reliability and safety](reliability-and-safety.md). Lecture 4 lists failure modes for single calls, chains of calls and conversations: see [evaluating tool use](evaluating-tool-use.md#failure-modes).
+Lecture 1's safety examples are mostly tool-use failures: a shopping agent that searched stores in Iowa without asking where the user lived, and an assistant that emailed a private calendar entry to a manager. They are on [agent reliability and safety](reliability-and-safety.md). Lecture 4 lists failure modes for single calls, chains of calls and conversations: see [evaluating tool use](evaluating-tool-use.md#failure-modes).

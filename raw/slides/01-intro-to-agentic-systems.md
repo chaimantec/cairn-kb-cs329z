@@ -4,7 +4,7 @@ lecture: 1
 slides: 71
 source_pdf: https://web.stanford.edu/class/cs329z/slides/lecture01.pdf
 note: Slide N is PDF page N throughout. 23 pages print no number; the others print their page number.
-figure_audit: 22 figure- and table-heavy slides (7, 14, 15, 22-27, 29, 31, 37, 39, 40, 45, 49, 52, 56, 63, 64, 69, 70) were checked against high-resolution crops of the PDF by an independent reader. 20 agreed; one correction each on slides 14 and 49 is applied. Values read off charts are approximate.
+figure_audit: 38 figure- and table-heavy slides (7, 14, 15, 22-27, 29-31, 33, 37-43, 45, 47-49, 51-53, 56, 57, 59, 62-64, 66-70) were checked against high-resolution crops of the PDF by an independent reader. 36 agreed; one correction each on slides 14 and 49 is applied. Values read off charts are approximate.
 images: 35 slides have a rendered image, embedded under their heading. The other 36 are the title, agenda and component-diagram repeats, text, quotations, tables and screenshots of text already transcribed exactly, and staff photographs.
 ---
 
@@ -12,7 +12,7 @@ images: 35 slides have a rendered image, embedded under their heading. The other
 
 Text and figures of every slide in [`lecture01.pdf`](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf), transcribed from the deck. Slide N is PDF page N throughout. 23 pages print no number; the others print their page number. Diagrams, charts and screenshots are described in prose, so that they can be searched and quoted.
 
-**Slides that only repeat.** 4, 17, 28, 54 and 60 are the agenda with a different item highlighted; 30, 32, 44, 50 and 53 are the same component diagram with a different box outlined (slide 30 describes it, slide 53 is the version the lecturer calls the skeleton).
+**Slides that only repeat.** 4, 17, 28, 54 and 60 are the agenda with a different item highlighted; 30, 32, 44, 50 and 53 are the same component diagram; 32, 44 and 50 outline one box each, 30 and 53 none, and the Tools box on 30 is worded differently (slide 30 describes it, slide 53 is the version the lecturer calls the skeleton).
 
 **Printed inconsistencies, transcribed as they are.** Slide 45 dates the Generative Agents paper 2025 and slide 46 dates it 2023. Slides 19 and 20 date the word "agent" to the late 15th century, where the lecturer says 14th.
 

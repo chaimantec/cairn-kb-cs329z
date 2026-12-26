@@ -16,7 +16,7 @@ Lecture 1 derives the components from one example instead of listing them (slide
 
 ![Slide 29 — Anatomy of an Agent](../raw/images/01-intro-to-agentic-systems/slide-29.jpg)
 
-*Lecture 1, slide 29: Anatomy of an Agent. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+*Lecture 1, slide 29: Each kind of line in the ReAct trace (left) maps to one component (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 ## The component diagram
 
@@ -26,7 +26,7 @@ Slide 30 arranges these as a block diagram (≈23:25). Planning and memory feed 
 
 *Lecture 1, slide 30: The component diagram the whole lecture is organized around. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-Two cautions come with the diagram. Yang asks students not to over-read the arrows, since real systems connect the boxes in different ways (≈25:46). The decomposition is also not the only one. Slide 31 shows two others:
+Two cautions come with the diagram. Yang asks students not to over-read the arrows, since the diagram is only one way to draw an agent and is meant to illustrate the process (≈25:46). The decomposition is also not the only one. Slide 31 shows two others:
 
 - **Lilian Weng's** version puts the agent in the middle of memory (short-term and long-term), planning (reflection, self-criticism, chain of thought, subgoal decomposition), tools and action.
 - **Cognitive Language Agents** (Sumers and Yao) puts a memory next to the language model, with *retrieval* moving information from memory to the model, *learning* moving it back, and *reasoning* as the model acting on itself.
@@ -39,7 +39,7 @@ After walking through every box, the lecture shows the same diagram again as the
 
 ![Slide 53 — Putting It All Together: Skeleton of an Agent](../raw/images/01-intro-to-agentic-systems/slide-53.png)
 
-*Lecture 1, slide 53: Putting It All Together: Skeleton of an Agent. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+*Lecture 1, slide 53: The full skeleton: the same diagram with every component now explained. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 ## Where each component is explained
 
