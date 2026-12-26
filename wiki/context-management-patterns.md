@@ -2,7 +2,7 @@
 
 **Covered in:** [lecture 6](06-agent-design-patterns.md), 55:12–1:11:29. Slide numbers are lecture 6's. The case for managing context at all, from lectures 2 and 4, is on [context engineering](context-engineering.md).
 
-An agent's history grows with every step, and models get worse at using long contexts. Something has to decide what the model sees at each call. Two principles pull against each other (slide 59, ≈57:33–58:19):
+An agent's history grows with every step, and in a very long context a model can miss a fact placed in the middle (slide 58 shows this for Claude 2.1). Models keep improving, but even the best still do better with a well-chosen context (≈56:46). Something has to decide what the model sees at each call. Two principles guide it (slide 59, ≈57:33–58:19):
 
 - **Focus the context.** Keep only what the task at hand needs. The whole history does not have to be there.
 - **Preserve continuity.** Do not lose requirements, goals, constraints or progress. In practice this also means preserving the [KV cache](kv-cache-prefill-decode.md), which is invalidated when earlier parts of the context change.
@@ -37,11 +37,11 @@ Store facts outside the window so that they can be dropped from it, and give the
 
 ## Compaction
 
-When the context gets too long, a model summarizes the earlier turns and the summary replaces them (slide 65, ≈1:03:01–1:04:32). The simplest version sets the limit below what the model can handle and asks it to summarize. A better one can be agentic, using tools to find what should be kept, but the user is waiting while it runs. For what can go wrong, see the [deleted emails example](context-engineering.md#compaction).
+When the context gets too long, a model summarizes the earlier turns and the summary replaces them (slide 65, ≈1:03:01–1:04:32). The simplest version sets the limit below what the model can handle and asks it to summarize. It might be better to make compaction itself agentic, using tools to find what should be kept, but the user has to wait while it runs. For what can go wrong, see the [deleted emails example](context-engineering.md#compaction).
 
 ## Observation masking
 
-Look at what fills the context. In the paper the lecture uses, tool outputs are 83.9% of the tokens, reasoning 9.6% and actions 6.5% (slide 66, ≈1:04:32–1:05:17). So keep all the reasoning and actions, and cut only the *old observations* down to a few lines or nothing: the agent has already acted on them (slide 67).
+Look at what fills the context. In the paper the lecture uses, which argues that compaction is more complex than necessary, tool outputs are 83.9% of the tokens, reasoning 9.6% and actions 6.5% (slide 66, ≈1:04:32–1:05:17). So keep all the reasoning and actions, and cut only the *old observations* down to a few lines or nothing: the agent has already acted on them (slide 67).
 
 ![Slide 66 — Observation Masking](../raw/images/06-agent-design-patterns/slide-66.jpg)
 
@@ -51,13 +51,13 @@ Look at what fills the context. In the paper the lecture uses, tool outputs are 
 
 *Lecture 6, slide 67: (a) the raw history, (b) old observations masked, (c) old turns summarized. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
 
-Compared with an unmanaged agent, both masking and summarizing cut the cost per task by roughly half (slide 68, ≈1:06:05–1:06:50). For two of the three models the solve rate stays level or rises slightly. For Gemini 2.5 Flash with thinking it falls, from about 40% to about 36% with masking and 31% with summaries. (Values are read off the charts.) Ryan reads masking and summarizing as about equally good, with masking simpler: it is a rule in code, with no extra model call to wait for.
+Compared with an unmanaged agent, both masking and summarizing cut the cost per task by roughly half (slide 68, ≈1:06:05–1:06:50). For two of the three models the solve rate stays level or rises slightly. For Gemini 2.5 Flash with thinking it falls, from about 40% to about 36% with masking and 31% with summaries. (Values are read off the charts.) Ryan reads masking and summarizing as typically very similar, with masking sometimes a bit better and also simpler: it is a rule in code, with no extra model call to wait for.
 
 ![Slide 68 — Observation Masking (solve rate against cost)](../raw/images/06-agent-design-patterns/slide-68.jpg)
 
 *Lecture 6, slide 68: Left and up is better. Black is the raw agent, purple is masking, pink is summarizing. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
 
-Two cautions. Each time you mask, you change the earlier context and lose the cache from there on, so do it every five or ten turns instead of every turn. And a long enough run still reaches the limit, so you may need compaction as well (≈1:06:05).
+Two cautions. Each time you mask, you change the earlier context and lose the cache from there on, so you might do it only every five or ten turns. And a long enough run still reaches the limit, so you may need compaction as well (≈1:06:05).
 
 ## Context isolation
 
@@ -69,11 +69,11 @@ Give a task that would flood the context, such as searching through many documen
 
 ## Progressive disclosure and skills
 
-Do not load every instruction at the start. A **skill file** describes how to do one kind of task, such as processing PDFs. Only its name and description are in the context until it is needed, when the agent loads the rest (slide 70, ≈1:07:36–1:09:10). Skill files can point to further files in turn.
+Do not load every instruction at the start. A **skill file** describes how to do one kind of task, such as processing PDFs. Until it is needed, the context holds only the names of the skills, or where to find the files; then the agent loads the contents (slide 70, ≈1:08:23–1:09:10 and ≈1:10:42). Skill files can point to further files in turn.
 
 ![Slide 70 — Context Isolation: Progressive Disclosure](../raw/images/06-agent-design-patterns/slide-70.jpg)
 
-*Lecture 6, slide 70: The header is always visible to the agent; the body, and the files it mentions, are read when needed. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
+*Lecture 6, slide 70: A skill file: a short header with a name and description, then instructions that point to further files. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
 
 *Skills and tools are different things.* A tool acts on the environment. A skill puts instructions into the context, and the agent then calls tools to follow them (≈1:09:10–1:09:56). The list of available skills is part of the system prompt, so it survives compaction (≈1:10:42).
 
@@ -85,6 +85,8 @@ A LangChain post groups the same ideas into four (slides 73–74, ≈1:10:42–1
 - **Select** context: retrieve what is relevant.
 - **Compress** context: summarize or trim.
 - **Isolate** context: split it across agents, sandboxes or parts of the state.
+
+Ryan matches them to the patterns above: compressing is compaction and observation masking, isolating is sub-agents and progressive disclosure, and writing and selecting have to do with memory and retrieval (≈1:11:29).
 
 ![Slide 74 — Context Management Taxonomy](../raw/images/06-agent-design-patterns/slide-74.jpg)
 

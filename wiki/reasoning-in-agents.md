@@ -49,7 +49,7 @@ Yang's reading is that hallucination is a serious problem for chain of thought a
 
 ### Prompting is not enough; training helps
 
-Lecture 6 adds the paper's fine-tuning result (lecture 6, slide 35, ≈35:49–36:36). With prompting, ReAct is behind plain chain of thought at every model size. After fine-tuning on examples, it is the best of the four methods: about 32.5% exact match for the 62B model, against about 25.5% for fine-tuned chain of thought. (Values are read off the chart.) Training models to act as agents is now common practice, which is one reason the pattern works well today.
+Lecture 6 adds the paper's fine-tuning result (lecture 6, slide 35, ≈35:49–36:36). With prompting, ReAct is behind plain chain of thought at every model size. After fine-tuning on examples, it is the best of the four methods: about 32.5% exact match for the 62B model, against about 25.5% for fine-tuned chain of thought. (Values are read off the chart.) Training models to act as agents is now common practice, so Ryan says we should expect them to be good at this. He also says that prompted ReAct fell behind the baselines as models were scaled up. The chart shows it behind at every size, and by the least at the largest, 540B. He thinks the result is partly an artifact of the dataset.
 
 ![Slide 35 — ReAct: Finetuning for Agents](../raw/images/06-agent-design-patterns/slide-35.png)
 
@@ -87,7 +87,7 @@ Lecture 6 asks which part helps. On HotpotQA, giving the agent its past attempts
 
 ## The limits of self-correction
 
-Asking a model to check its own answer, with no new information, can make it worse. With GPT-4-Turbo, accuracy on the math benchmark GSM8K falls from 91.5% to between 88% and 91%, and on CommonsenseQA from 84.0% to as low as 74.5%, depending on the wording of the request (lecture 6, slide 41, ≈40:30–42:02). Reflexion avoids this by using feedback from the environment, such as unit tests. The finding is also older than reasoning models, which do correct themselves within their reasoning. Ryan's advice is to benchmark a reflection step before adding one, and in general to rely on a reasoning model for it (≈43:35 there).
+Asking a model to check its own answer, with no new information, can make it worse. With GPT-4-Turbo, accuracy on the math benchmark GSM8K falls from 91.5% to between 88% and 91%, and on CommonsenseQA from 84.0% to as low as 74.5%, depending on the wording of the request (lecture 6, slide 41, ≈40:30–42:02). Reflexion avoids this by using feedback from the environment, such as unit tests. The finding is also older than reasoning models, which do correct themselves within their reasoning. Ryan's advice is to benchmark a reflection step to make sure it helps (≈41:16–42:02 there), and in general to rely on a reasoning model for it (≈43:35 there).
 
 **CRITIC** gives the checker tools: search, a code interpreter, a calculator (lecture 6, slide 42, ≈44:21). On AmbigNQ this lifts the score from about 64.5 to about 75 after three rounds, against about 67.5 when the checker has no tools. (Values are read off the chart.)
 

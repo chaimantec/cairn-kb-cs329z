@@ -23,10 +23,10 @@ Mini SWE-Agent's fresh terminal for each command means that `cd` or an environme
 
 ## Pi in detail
 
-Lecture 6 uses Pi as its case study because it is minimal (lecture 6, slides 76–83, ≈1:11:29–1:15:17). Its motto is "Adapt Pi to your workflows, not the other way around": what it leaves out, users add as extensions. It has no sub-agents, permission checks, plan mode, to-do list or background shell.
+Lecture 6 uses Pi, a minimalist harness, as its case study (lecture 6, slides 76–83, ≈1:11:29–1:15:17). Ryan likes it because it is very extensible, and many open-source agents build on it (≈1:36 there). Its motto is "Adapt Pi to your workflows, not the other way around": what it leaves out, users add as extensions. It has no sub-agents, permission checks, plan mode, to-do list or background shell.
 
 - **Tools.** Eight are built in, and only `read`, `bash`, `edit` and `write` are on by default. The slide calls the others "subsets of bash" (lecture 6, slide 79).
-- **Loop.** ReAct style: reason, then act with a JSON tool call.
+- **Loop.** ReAct style: reason, then act with a JSON tool call. Since a bash call can hold a whole script, it can also work a little like [CodeAct](code-actions-and-planning.md) (≈1:13:00 there).
 - **Context.** History is a tree, so you can return to an earlier point and branch. The model's input is rebuilt from an event log. [Skills](context-management-patterns.md#progressive-disclosure-and-skills) are disclosed progressively. Old turns are [compacted](context-management-patterns.md#compaction) into a summary.
 - **Safety.** None. It runs with the permissions of its process and never asks, so "consider it always on auto-mode with no protections" (lecture 6, slide 82).
 

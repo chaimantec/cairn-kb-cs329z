@@ -40,7 +40,7 @@ Across the eight models tested, code has the highest success rate for every one,
 
 *Lecture 6, slide 46: Success rate on the left, where longer is better, and number of turns on the right, where shorter is better. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
 
-An agent with only a bash tool gets some of this, because one bash call can hold a whole script (≈1:13:00).
+[Pi](agent-harnesses.md#pi-in-detail) uses JSON tool calls, but Ryan points out that its bash tool allows something similar, because one bash call can hold a whole script (≈1:13:00).
 
 ## ReWOO: plan everything, then run it
 
@@ -59,7 +59,7 @@ A *worker* runs the steps and fills in the names, and a *solver* writes the answ
 
 *Lecture 6, slide 48: Planner, worker and solver. The planner never sees a result. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
 
-On the slide's two groups of benchmarks ReWOO is more accurate than ReAct with fewer tokens: roughly 1,300 against 3,600 tokens on the public ones, and 1,050 against 1,850 on the curated ones (slide 49, values read off the chart).
+On the slide's two groups of benchmarks ReWOO is more accurate than ReAct with fewer tokens: roughly 1,300 against 3,600 tokens on the public ones, and 1,050 against 1,850 on the curated ones (slide 49, ≈51:22–52:08, values read off the chart).
 
 ![Slide 49 — ReWOO (accuracy against token consumption)](../raw/images/06-agent-design-patterns/slide-49.jpg)
 
@@ -67,7 +67,7 @@ On the slide's two groups of benchmarks ReWOO is more accurate than ReAct with f
 
 ## LLMCompiler: run the plan in parallel
 
-LLMCompiler also plans first, but as a graph of dependencies, so that independent steps run at the same time (slides 50–51, ≈52:08–53:38). To compare two companies' market values, both searches run together and the arithmetic waits for them. If an external check finds that the task failed, it makes a new plan.
+LLMCompiler also plans first, but as a graph of dependencies, so that independent steps run at the same time (slides 50–51, ≈52:08–53:38). To compare two companies' market values, both searches run together and the arithmetic waits for them. If an external check finds that the task failed, it makes a new plan (≈53:38).
 
 ![Slide 50 — LLMCompiler (2024)](../raw/images/06-agent-design-patterns/slide-50.jpg)
 
@@ -81,4 +81,4 @@ With GPT models, accuracy on HotpotQA stays at about 62% while latency falls fro
 
 ## Where this stands today
 
-Ryan's view is that these plan graphs have in many ways been superseded by code generation: instead of a special plan format, the model writes the program it wants to run, which is more flexible (≈52:53–53:38). Modern agents also have parallel tool calling. Planning is still important, and workflows are still generated to direct sub-agents (slide 54, ≈54:25–55:12).
+Ryan's view is that these plan graphs have in many ways been superseded by code generation: instead of a special plan format, the model writes the program it wants to run, which is more flexible (≈52:53–53:38). Modern agents also have parallel tool calling. Planning is still important, and workflows are sometimes still generated for sub-agents to follow (slide 54, ≈54:25–55:12).

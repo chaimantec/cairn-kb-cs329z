@@ -4,7 +4,7 @@ lecture: 6
 slides: 86
 source_pdf: https://web.stanford.edu/class/cs329z/slides/lecture06.pdf
 note: The deck prints no slide numbers. Slide N here is page N of the PDF.
-figure_audit: 33 figure- and table-heavy slides (10, 11, 16, 17, 19, 20, 23-26, 28, 29, 34, 35, 38-42, 46, 48-52, 57, 62, 66-68, 73, 74, 80) were checked against high-resolution crops of the PDF by an independent reader. No value or arrow was wrong; two phrases were corrected, on slides 24 and 49. Values read off charts are approximate.
+figure_audit: 33 figure- and table-heavy slides (10, 11, 16, 17, 19, 20, 23-26, 28, 29, 34, 35, 38-42, 46, 48-52, 57, 62, 66-68, 73, 74, 80) were checked against high-resolution crops of the PDF by an independent reader. No value or arrow was wrong; two phrases were corrected, on slides 24 and 49. The other 14 slides with a rendered image (3, 9, 18, 22, 32, 44, 45, 56, 58, 63, 64, 69, 70, 81) and five more (36, 41, 65, 75, 79) were checked later by an independent reader at 200 dpi, nine of them (3, 22, 41, 44, 45, 58, 64, 70, 81) also in close-up. No word, number or arrow was wrong; the description of the pattern on slide 58 was made exact. Values read off charts are approximate.
 images: 43 slides have a rendered image, embedded under their heading. The other 43 are titles, dividers, recaps, text, and tables already transcribed exactly.
 ---
 
@@ -1023,7 +1023,7 @@ Heatmap titled **Pressure Testing Claude-2.1 200K via "Needle In A HayStack"**, 
 - Y-axis: Placed Fact Document Depth, from 0% (Top Of Document) to 100% (Bottom Of Document).
 - Colour scale: green = 100% accuracy of retrieval, yellow/orange = around 50%, red = 0%.
 
-Pattern: the shortest contexts (1K to 19K) are almost entirely green. Red cells appear from about 24K and dominate the upper right (long contexts, fact in the upper part of the document), a region outlined with a dashed line. The very top row (0% depth) is green throughout, and the bottom rows stay mostly green even at long lengths.
+Pattern: the shortest contexts (1K to 19K) are almost entirely green. Apart from three isolated red cells at 7K, red cells appear from 24K. They dominate a region outlined with a dashed line: it starts at about 83K, reaches from near the top down to roughly 26% depth there, and widens along a diagonal until it reaches the bottom of the document at 200K. The very top row (0% depth) is green throughout, and the bottom rows stay mostly green even at long lengths.
 
 Callout: "Claude 2.1 200K retrieval accuracy progressively decreased as context lengths increased."
 
