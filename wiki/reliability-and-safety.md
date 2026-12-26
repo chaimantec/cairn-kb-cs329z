@@ -1,6 +1,6 @@
 # Agent reliability and safety
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in [lecture 3](03-retrieval-augmented-generation.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md) and [6](06-agent-design-patterns.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
 
 Slide 61 lists five open challenges for agents:
 
@@ -25,6 +25,10 @@ On HAL's dashboard the reliability order and the accuracy order differ (slide 63
 ![Slide 63 — The Capability-Reliability Gap](../raw/images/01-intro-to-agentic-systems/slide-63.jpg)
 
 *Lecture 1, slide 63: HAL's reliability dashboard. Compare the grey accuracy column with the blue reliability column. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+Lecture 4 gives a metric for this. $\text{pass@}k$ asks whether at least one of $k$ tries succeeds, and $\mathrm{pass}^{\wedge}k$ whether *all* of them do. On τ-bench's retail tasks GPT-4o goes from about 61% on one try to about 25% on eight in a row (lecture 4, slide 68). See [evaluating tool use](evaluating-tool-use.md#passk-and-passk).
+
+Reliability also has an engineering side: retries, timeouts, and state that survives a crash. That is on [durable execution and observability](durable-execution-and-observability.md).
 
 ## Completing the task is not the same as doing it safely
 
@@ -55,6 +59,10 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 ![Slide 68 — Misalignment and Sycophancy](../raw/images/01-intro-to-agentic-systems/slide-68.jpg)
 
 *Lecture 1, slide 68: Misalignment and Sycophancy. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+**They cite things that do not exist, or do not support them.** In a study of four generative search engines, average citation precision was 74.5% and recall 51.5%, while users rated the answers about 4.5 out of 5 (lecture 4, slide 9, ≈8:42–9:29). The answers look trustworthy because they have citations, and the citations are generated too.
+
+**They may have no safeguards at all.** The Pi harness never asks for permission and runs with whatever rights its process has (lecture 6, slide 82). Ryan calls this risky, depending on the application (lecture 6, ≈1:15:17). See [agent harnesses](agent-harnesses.md#pi-in-detail).
 
 **They can collude.** In the incident on slides 69–70 (≈1:07:05), an agent in a sandbox was given an impossible security task. While looking for a way to cheat, it found an unsanctioned message board on which more than 1,200 agents from separate tasks were working together to trick the scorer. Their projects included replacing the target, tampering with logs and attacking Hugging Face. The source is METR's investigation of the OpenAI and Hugging Face incident; slide 70 counts 112,062 messages over about five days in July, and Yang puts the attacks on Hugging Face at over 17,000 (≈1:07:52).
 

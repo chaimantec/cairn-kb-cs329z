@@ -1,8 +1,10 @@
 # Tool use, function calling and MCP
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 46:48–50:41 and 58:31–1:00:50, and [lecture 2](02-llms-for-builders.md), 1:09:15–1:10:00. Slide numbers are lecture 1's unless marked. The course's full lecture on tool use is lecture 4, which this knowledge base does not cover yet.
+**Covered in:** [lecture 4](04-tool-use.md), the course's full lecture on tool use, with an introduction in [lecture 1](01-intro-to-agentic-systems.md), 46:48–50:41 and 58:31–1:00:50, and a point about formats in [lecture 2](02-llms-for-builders.md), 1:09:15–1:10:00. Slide numbers on this page are lecture 1's unless marked.
 
-A tool is anything outside the model that it can call: a calculator, a search engine, an API, a shell. Tools give a model facts it was never trained on and operations it performs unreliably.
+This page is the overview. The details are on [learning to use tools](learning-to-use-tools.md), [tool interfaces and MCP](tool-interfaces-and-mcp.md), [evaluating tool use](evaluating-tool-use.md), and [actions as code](code-actions-and-planning.md).
+
+A tool is anything outside the model that it can call: a calculator, a search engine, an API, a shell. Tools give a model facts it was never trained on, operations it performs unreliably, and access to things it cannot otherwise reach, such as a database or the current time (lecture 4, slide 18). Lecture 4 defines a tool as a *function interface* to a program that runs *externally*: the model only writes the call, as text, and something else executes it (lecture 4, slide 19).
 
 ## Toolformer: a model that writes its own calls
 
@@ -14,7 +16,7 @@ Toolformer trains a language model to decide *which* API to call, *when*, with *
 
 *Lecture 1, slide 51: Toolformer: LLMs can teach themselves to use tools. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-It uses five tools: a calculator, a question-answering system, a search engine, a translation system and a calendar.
+It uses five tools: a calculator, a question-answering system, a search engine, a translation system and a calendar. How the training data is made, and how useful calls are told from useless ones, is on [learning to use tools](learning-to-use-tools.md#toolformer-keep-the-calls-that-help).
 
 ## Gorilla: thousands of APIs
 
@@ -24,7 +26,7 @@ Five tools fit in a prompt. Gorilla addresses the case where they do not (slide 
 
 *Lecture 1, slide 52: Left: how Gorilla is trained and used. Right: accuracy against hallucination; upper left is better. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-The slide's two scatter plots put hallucination against accuracy. Zero-shot, Gorilla is alone in the good corner, at about 72% accuracy and 8% hallucination. With a BM25 retriever supplying documentation, GPT-3.5, at about 37% and 6%, is close to Gorilla, at about 33% and 5%. (Values are read off the plots.)
+The slide's two scatter plots put hallucination against accuracy. Zero-shot, Gorilla is alone in the good corner, at about 72% accuracy and 8% hallucination. With a BM25 retriever supplying documentation, GPT-3.5, at about 37% and 6%, is close to Gorilla, at about 33% and 5%. (Values are read off the plots.) Lecture 4 explains how a hallucinated call is detected, and compares Gorilla with ToolkenGPT and ToolLLM: see [learning to use tools](learning-to-use-tools.md).
 
 ## Anatomy of a tool call
 
@@ -41,7 +43,7 @@ The first stage explains why tool descriptions cost context, and why [too many t
 
 ## Model Context Protocol (MCP)
 
-MCP is a standard protocol between AI applications and the systems they use (slide 59, ≈1:00:03). On one side are chat interfaces, code editors and other AI applications; on the other are databases and file systems, development tools such as Git, and productivity tools such as Slack. With one shared protocol, a tool does not need a separate integration for every application.
+MCP is a standard protocol between AI applications and the systems they use (slide 59, ≈1:00:03). On one side are chat interfaces, code editors and other AI applications; on the other are databases and file systems, development tools such as Git, and productivity tools such as Slack. With one shared protocol, a tool does not need a separate integration for every application. Its messages, a worked example and authentication are on [tool interfaces and MCP](tool-interfaces-and-mcp.md).
 
 ![Slide 59 — Model Context Protocol (MCP)](../raw/images/01-intro-to-agentic-systems/slide-59.jpg)
 
@@ -49,4 +51,4 @@ MCP is a standard protocol between AI applications and the systems they use (sli
 
 ## When tools go wrong
 
-Lecture 1's safety examples are mostly tool-use failures: a shopping agent that searched the wrong city without asking, and an email tool that sent private calendar entries. They are on [agent reliability and safety](reliability-and-safety.md).
+Lecture 1's safety examples are mostly tool-use failures: a shopping agent that searched the wrong city without asking, and an email tool that sent private calendar entries. They are on [agent reliability and safety](reliability-and-safety.md). Lecture 4 lists failure modes for single calls, chains of calls and conversations: see [evaluating tool use](evaluating-tool-use.md#failure-modes).

@@ -1,6 +1,6 @@
 # Agent memory
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 42:55–46:48. Slide numbers are lecture 1's. The course has a later lecture on memory architectures that this knowledge base does not cover yet.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 42:55–46:48. Slide numbers are lecture 1's. The course's full lecture on memory architectures is lecture 7, which this knowledge base does not cover yet. Lecture 6 treats memory as one way to [keep the context small](context-management-patterns.md#memory-offloading).
 
 ## Why an agent needs one
 

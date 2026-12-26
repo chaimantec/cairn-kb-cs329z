@@ -1,6 +1,6 @@
 # Context engineering
 
-**Covered so far in:** [lecture 2](02-llms-for-builders.md), 1:10:00–1:16:55. Slide numbers are lecture 2's.
+**Covered in:** [lecture 2](02-llms-for-builders.md), 1:10:00–1:16:55, with further evidence in [lecture 4](04-tool-use.md), 3:15–16:28. Slide numbers are lecture 2's unless marked. Lecture 6's catalogue of techniques, such as event logs, observation masking and sub-agents, is on [context management patterns](context-management-patterns.md).
 
 Prompt engineering asks how to word one request. Context engineering asks what should be in the model's window at every step of a task, given far more candidates than room (slide 161, ≈1:10:00). For an agent the candidates are the system prompt, message history, saved memories, tool results and attached files (slide 162).
 
@@ -21,6 +21,12 @@ The OOLONG benchmark asks questions that need the whole input, for example wheth
 ![Slide 164 — Why not just put everything? Context Rot](../raw/images/02-llms-for-builders/slide-164.jpg)
 
 *Lecture 2, slide 164: Scores on the OOLONG benchmark fall as the context grows. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
+
+Lecture 4 adds two older tests. In *lost in the middle*, accuracy is lowest when the document with the answer sits between others, and highest when it comes first (lecture 4, slide 6, ≈4:48). In *needle in a haystack*, one planted fact is retrieved reliably from short contexts, and less and less reliably as they grow (lecture 4, slides 11–12, ≈11:02–14:10).
+
+![Slide 6 — LM’s can’t pay attention to the entire context (Liu+ 2023)](../raw/images/04-tool-use/slide-6.jpg)
+
+*Lecture 4, slide 6: Accuracy against the position of the answer document, for 10, 20 and 30 documents. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)*
 
 There is "no one way to build the context" (slide 165), and homework 1 asks you to work it out. The lecture gives considerations instead of a recipe.
 

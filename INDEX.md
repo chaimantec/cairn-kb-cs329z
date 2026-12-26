@@ -2,22 +2,41 @@
 
 CS329Z teaches how to build systems around language models, from simple pipelines to autonomous agents: which components an agent has, how to choose and connect them, and how to evaluate the result. It is taught by **Diyi Yang, Michael Ryan and John Yang**. It assumes a background in natural language processing (CS224N or similar).
 
-> **Coverage: lectures 1–3 of 18.** Lectures 1 and 3 are by Diyi Yang and lecture 2 is by Michael Ryan. Later lectures cover tool use, frameworks, design patterns, memory, multi-agent systems, optimization, data, evaluation, safety and coding agents, and are **not** in this knowledge base. If a question belongs to one of them, say so and point to its slides and video in the [schedule](wiki/course-logistics.md#schedule).
+> **Coverage: lectures 1–6 of 18.** Lectures 1, 3 and 4 are by Diyi Yang, and lectures 2, 5 and 6 are by Michael Ryan. Later lectures cover memory architectures, multi-agent systems, optimization, data, evaluation, safety and coding agents, and are **not** in this knowledge base. If a question belongs to one of them, say so and point to its slides and video in the [schedule](wiki/course-logistics.md#schedule).
 
 ## Lecture pages
 
 - [Lecture 1 — What are agentic systems?](wiki/01-intro-to-agentic-systems.md) — A history of agents from 1973 to ReAct, ChatGPT and AutoGPT; what an agent is made of (LLM core, reasoning, memory, tools, environment); workflows against agents; compound AI systems and MCP; the main challenges, with examples of agents failing; the course's view on using AI to learn; questions from the room.
 - [Lecture 2 — LLMs for builders](wiki/02-llms-for-builders.md) — What a builder should know about language models: sampling and temperature, the transformer, linear attention, the training pipeline, prefill and decode, reasoning models, structured output, and context engineering; questions from the room.
 - [Lecture 3 — Retrieval-augmented generation](wiki/03-retrieval-augmented-generation.md) — Why retrieve; the RAG model and its variants; chunking and indexing; BM25, dense, hybrid and late-interaction retrieval; agentic RAG; how RAG fails; questions from the room.
+- [Lecture 4 — Tool use](wiki/04-tool-use.md) — Lost in the middle, needle in a haystack and hallucinated citations; why models need tools and what a tool is; training a model to call tools; REST, function calling and MCP; evaluating tool use; questions from the room.
+- [Lecture 5 — Frameworks and orchestration](wiki/05-frameworks-and-orchestration.md) — The three pillars of an AI system; the framework landscape; DSPy and LangGraph on the same program; agent harnesses; Temporal and observability; best practices; questions from the room.
+- [Lecture 6 — Agent design patterns](wiki/06-agent-design-patterns.md) — Five workflow patterns; how agents reason and act, from ReAct to CodeAct and planning; managing context; the Pi harness as a case study; questions from the room.
 
 ## Topic pages: agents
 
 - [Agent architecture](wiki/agent-architecture.md) — The component diagram, how to read an agent's parts off a ReAct trace, and other ways to divide an agent.
-- [Reasoning in agents](wiki/reasoning-in-agents.md) — Chain of thought, ReAct, self-consistency, Reflexion, multi-agent debate and orchestrators, with examples and results.
+- [Agent harnesses](wiki/agent-harnesses.md) — What a harness is; Mini SWE-Agent, OpenHands, Pi and OpenClaw compared; how much the harness changes results; Meta-Harness.
+- [Reasoning in agents](wiki/reasoning-in-agents.md) — Chain of thought, ReAct, self-consistency, Reflexion, why self-correction can hurt, CRITIC, multi-agent debate and orchestrators, with examples and results.
+- [Actions as code, and planning](wiki/code-actions-and-planning.md) — CodeAct against JSON tool calls, and planning first with ReWOO and LLMCompiler.
 - [Agent memory](wiki/agent-memory.md) — Episodic, semantic and procedural memory: scoring by recency, importance and relevance; reflection trees; Voyager's skill library; what to remember.
-- [Tool use](wiki/tool-use.md) — Toolformer, Gorilla, the anatomy of a tool call, the Model Context Protocol, and how tools fail.
-- [Workflows and agents](wiki/workflows-vs-agents.md) — Who decides the steps, AlphaCode as a fixed pipeline, and the three layers of agent engineering.
+- [Context management patterns](wiki/context-management-patterns.md) — Event logs, memory offloading, compaction, observation masking, sub-agents, and skill files, with skills and tools told apart.
+- [Workflows and agents](wiki/workflows-vs-agents.md) — Who decides the steps, how to choose between them, AlphaCode as a fixed pipeline, and the three layers of agent engineering.
+- [Workflow patterns](wiki/workflow-patterns.md) — Prompt chaining, routing, parallelization, orchestrator-workers and evaluator-optimizer, with STORM and Archon as examples.
 - [Reliability and safety](wiki/reliability-and-safety.md) — Reliability apart from accuracy, safety apart from completion, pop-up attacks, privacy leaks, sycophancy, reward tampering, and the July 2026 message-board incident.
+
+## Topic pages: tools
+
+- [Tool use: overview](wiki/tool-use.md) — What a tool is, Toolformer and Gorilla in brief, the anatomy of a tool call, and how tools fail. Start here.
+- [Learning to use tools](wiki/learning-to-use-tools.md) — How Toolformer, ToolkenGPT, ToolLLM and Gorilla are trained, with formulas and results, and how a hallucinated call is detected.
+- [Tool interfaces and MCP](wiki/tool-interfaces-and-mcp.md) — REST, function calling and the Model Context Protocol, with the messages, a FastMCP example and authentication.
+- [Evaluating tool use](wiki/evaluating-tool-use.md) — BFCL, ToolBench and τ-bench, the pass@k and pass^k formulas, and failure modes.
+
+## Topic pages: frameworks
+
+- [DSPy](wiki/dspy.md) — Signatures, modules and optimizers, with code; improving a small model's prompt from 55% to 100% with GEPA; agents in DSPy; many questions from the room.
+- [LangGraph](wiki/langgraph.md) — State, nodes and conditional edges, with code; agents; when to prefer it to DSPy.
+- [Durable execution and observability](wiki/durable-execution-and-observability.md) — Temporal's activities, workflows, retries and crash recovery; MLflow, LangSmith and Langfuse.
 
 ## Topic pages: language models
 
@@ -27,7 +46,7 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 - [KV cache, prefill and decode](wiki/kv-cache-prefill-decode.md) — What is cached, compute-bound against memory-bound, time to first token, and speculative decoding.
 - [Test-time scaling and reasoning models](wiki/test-time-scaling.md) — Chain of thought, reasoning effort and how it is trained, repeated sampling with a verifier, and voting.
 - [Structured output](wiki/structured-output.md) — Constrained decoding with state machines (SGLang), DSPy signatures, classifiers and "System One" models.
-- [Context engineering](wiki/context-engineering.md) — Context rot, avoiding bloat, retrieving, appending to keep the cache, compaction and what it can lose, and recursive language models.
+- [Context engineering](wiki/context-engineering.md) — Context rot and lost in the middle, avoiding bloat, retrieving, appending to keep the cache, compaction and what it can lose, and recursive language models.
 
 ## Topic pages: retrieval
 
@@ -38,16 +57,16 @@ CS329Z teaches how to build systems around language models, from simple pipeline
 
 ## The course
 
-- [Logistics, project and schedule](wiki/course-logistics.md) — Grading, homework, AI policy, project advice, the full schedule with links to all slides and videos, and the readings for lectures 1–3.
+- [Logistics, project and schedule](wiki/course-logistics.md) — Grading, homework, AI policy, project advice, the full schedule with links to all slides and videos, and the readings for lectures 1–6.
 
 ## Source material
 
-- [`raw/transcripts/`](raw/transcripts/) — One transcript per lecture with `[MM:SS]` marks: [1](raw/transcripts/01-intro-to-agentic-systems.md), [2](raw/transcripts/02-llms-for-builders.md), [3](raw/transcripts/03-retrieval-augmented-generation.md). Read these. The unedited captions in `raw/transcripts/original/` are only for checking exact wording.
-- [`raw/slides/`](raw/slides/) — Every slide of the three decks, with figures described in words: [1](raw/slides/01-intro-to-agentic-systems.md), [2](raw/slides/02-llms-for-builders.md), [3](raw/slides/03-retrieval-augmented-generation.md). Each starts with a table of contents by slide range.
+- [`raw/transcripts/`](raw/transcripts/) — One transcript per lecture with `[MM:SS]` marks: [1](raw/transcripts/01-intro-to-agentic-systems.md), [2](raw/transcripts/02-llms-for-builders.md), [3](raw/transcripts/03-retrieval-augmented-generation.md), [4](raw/transcripts/04-tool-use.md), [5](raw/transcripts/05-frameworks-and-orchestration.md), [6](raw/transcripts/06-agent-design-patterns.md). Read these. The unedited captions in `raw/transcripts/original/` are only for checking exact wording.
+- [`raw/slides/`](raw/slides/) — Every slide of the six decks, with figures described in words: [1](raw/slides/01-intro-to-agentic-systems.md), [2](raw/slides/02-llms-for-builders.md), [3](raw/slides/03-retrieval-augmented-generation.md), [4](raw/slides/04-tool-use.md), [5](raw/slides/05-frameworks-and-orchestration.md), [6](raw/slides/06-agent-design-patterns.md). Each starts with a table of contents by slide range.
 - [`sources.md`](sources.md) — The documents linked by the course site, with their URLs.
 - [`SEE_ALSO.md`](SEE_ALSO.md) — Related courses' knowledge bases, for more depth on language models or self-improving agents.
 - [`LICENSE.md`](LICENSE.md) — Who owns what.
 
-**Slide numbers.** For lectures 1 and 2, slide N is page N of the PDF. Lecture 3's PDF has no slide 21, so from slide 22 on the PDF page is one lower than the slide number.
+**Slide numbers.** For lectures 1, 2, 5 and 6, slide N is page N of the PDF. Lecture 3's PDF has no slide 21, so from slide 22 on the PDF page is one lower than the slide number. Lecture 4's has no slides 14, 66 or 67: the PDF page is one lower for slides 15–65 and three lower for 68–71.
 
-**Images.** Lectures 1, 2 and 3 have images of their figure slides, inside the wiki and slide pages. Not every slide has one. **Use an image path you have read in a page, copied whole (some end in `.jpg`, some in `.png`), and never construct one from the pattern.** Read the path to get a URL to show. Show one image, not a gallery; take numbers and formulas from the text; and keep the slide citation.
+**Images.** Lectures 1 to 6 have images of their figure slides, inside the wiki and slide pages. Not every slide has one. **Use an image path you have read in a page, copied whole (some end in `.jpg`, some in `.png`), and never construct one from the pattern.** Read the path to get a URL to show. Show one image, not a gallery; take numbers and formulas from the text; and keep the slide citation.

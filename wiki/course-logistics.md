@@ -1,6 +1,6 @@
 # Course logistics, project and schedule
 
-**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27) and [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32). The site says that dates may change, so check it for anything current.
+**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–6. The site says that dates may change, so check it for anything current.
 
 CS329Z, *Engineering AI Agents*, is a 3-unit Stanford course, taught in Autumn 2026 by Diyi Yang, Michael Ryan and John Yang, with teaching assistants Owen Queen, Anusheh Chaudry, Shreyas Sharma and Houjun Liu. It met Mondays and Wednesdays, 1:30–2:50 p.m. The prerequisite is any of CS224N, CS224U, CS224V or CS336, or an equivalent background in natural language processing.
 
@@ -18,7 +18,7 @@ The description is worth quoting for what the course is about: students learn "h
 
 ## Homework
 
-- **HW1, Build an Agentic Harness** ([code](https://github.com/cs329z/assignment1-harness), released October 5, due October 30). Build a company's internal AI assistant with no agent framework: a chat-completion call and your own code. It starts with pipelines that retrieve and reason over an email archive and grows into a harness with tools, a terminal, memory and a human in the loop. Lecture 2's [context engineering](context-engineering.md) and lecture 3's retrieval material lead into it.
+- **HW1, Build an Agentic Harness** ([code](https://github.com/cs329z/assignment1-harness), released October 5, due October 30). Build a company's internal AI assistant with no agent framework: a chat-completion call and your own code. It starts with pipelines that retrieve and reason over an email archive and grows into a harness with tools, a terminal, memory and a human in the loop. Lecture 2's [context engineering](context-engineering.md), lecture 3's retrieval material, and lecture 5's comparison of [agent harnesses](agent-harnesses.md) lead into it.
 - **HW2, Evaluate an Agent** ([code](https://github.com/cs329z/assignment2-harness), released November 1). Design an evaluation suite for a given agent, with code-based graders, at least one LLM judge, tasks described by request, environment, stopping criteria and scorer, and an error analysis.
 
 Each homework is followed by a closed-book quiz on your own design decisions. This knowledge base does not contain the assignments or solutions to them.
@@ -40,20 +40,20 @@ Lecture 3 opens with advice on it (≈0:05–5:32, that lecture's slides 4–8):
 
 Suggested ideas include a syllabus reader that fills your calendar, a course-schedule optimizer, a research-paper agent, a campus-event recommender, a coding agent for one codebase, and a careful evaluation of an existing agent.
 
-The proposal was due October 9, the midpoint demo and midway report November 6, the demo day was December 9 and the final report was due December 11.
+The proposal was due October 9, the midpoint demo and midway report November 6 (lecture 6's slide 2 gives November 4 for the demo and November 6 for the report), the demo day was December 9 and the final report was due December 11.
 
 ## Schedule
 
-Lectures 1–3 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
+Lectures 1–6 are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
 | Sep 23 | [Introduction: what are agentic systems?](01-intro-to-agentic-systems.md) | [01](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | [video](https://youtu.be/DGI4vucR71w) |
 | Sep 28 | [LLMs for builders](02-llms-for-builders.md) | [02](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) | [video](https://youtu.be/Vr1NzH8bT44) |
 | Sep 30 | [Retrieval-augmented generation](03-retrieval-augmented-generation.md) | [03](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) | [video](https://youtu.be/psLc-46GqY0) |
-| Oct 5 | Tool use and function calling | [04](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | [video](https://youtu.be/s0S38lz6O7M) |
-| Oct 7 | Frameworks and orchestration | [05](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | [video](https://youtu.be/q0Q-Hy8TTps) |
-| Oct 12 | Agent design patterns and scaffolds | [06](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | [video](https://youtu.be/JC_pLC5EX_w) |
+| Oct 5 | [Tool use and function calling](04-tool-use.md) | [04](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | [video](https://youtu.be/s0S38lz6O7M) |
+| Oct 7 | [Frameworks and orchestration](05-frameworks-and-orchestration.md) | [05](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | [video](https://youtu.be/q0Q-Hy8TTps) |
+| Oct 12 | [Agent design patterns and scaffolds](06-agent-design-patterns.md) | [06](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | [video](https://youtu.be/JC_pLC5EX_w) |
 | Oct 14 | Agent memory architectures | [07](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | [video](https://youtu.be/qh5tP6PBZ6U) |
 | Oct 19 | Multi-agent systems | [08](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | [video](https://youtu.be/TlX_ft_PQIM) |
 | Oct 21 | Optimization | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
@@ -73,3 +73,6 @@ Lectures 1–3 are covered in this knowledge base. The others are listed so that
 - **Lecture 1:** Zaharia et al., [The Shift from Models to Compound AI Systems](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/); Weng, [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/); Kapoor et al., [AI Agents That Matter](https://arxiv.org/abs/2407.01502).
 - **Lecture 2:** Vaswani et al., [Attention Is All You Need](https://arxiv.org/abs/1706.03762); Katharopoulos et al., [Transformers are RNNs](https://arxiv.org/abs/2006.16236); Anthropic, [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents).
 - **Lecture 3:** Lewis et al., [Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401); Karpukhin et al., [Dense Passage Retrieval](https://arxiv.org/abs/2004.04906); Khattab and Zaharia, [ColBERT](https://arxiv.org/abs/2004.12832).
+- **Lecture 4:** Schick et al., [Toolformer](https://arxiv.org/abs/2302.04761); Patil et al., [Gorilla](https://arxiv.org/abs/2305.15334); [Model Context Protocol specification](https://modelcontextprotocol.io/specification/2025-06-18), revision 2025-06-18.
+- **Lecture 5:** Khattab et al., [DSPy](https://arxiv.org/abs/2310.03714); LangChain, [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview); Arena.ai, [HarnessTax](https://arena.ai/blog/coding-agents-harness-tax). Code: [lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks).
+- **Lecture 6:** Yao et al., [ReAct](https://arxiv.org/abs/2210.03629); Schluntz and Zhang, [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents); LangChain, [Context Engineering](https://www.langchain.com/blog/context-engineering-for-agents). Additional: Shinn et al., [Reflexion](https://arxiv.org/abs/2303.11366); Wang et al., [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030).

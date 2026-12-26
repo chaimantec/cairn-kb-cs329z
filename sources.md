@@ -11,9 +11,9 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 | [lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | Introduction: what are agentic systems? | [yes](raw/slides/01-intro-to-agentic-systems.md) |
 | [lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) | LLMs for builders | [yes](raw/slides/02-llms-for-builders.md) |
 | [lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) | Retrieval-augmented generation | [yes](raw/slides/03-retrieval-augmented-generation.md) |
-| [lecture04.pdf](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | Tool use and function calling | no |
-| [lecture05.pdf](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | Frameworks and orchestration | no |
-| [lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | Agent design patterns and scaffolds | no |
+| [lecture04.pdf](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | Tool use and function calling | [yes](raw/slides/04-tool-use.md) |
+| [lecture05.pdf](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | Frameworks and orchestration | [yes](raw/slides/05-frameworks-and-orchestration.md) |
+| [lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | Agent design patterns and scaffolds | [yes](raw/slides/06-agent-design-patterns.md) |
 | [lecture07.pdf](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | Agent memory architectures | no |
 | [lecture08.pdf](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | Multi-agent systems | no |
 | [lecture09.pdf](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | Optimization | no |
@@ -40,3 +40,6 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 - Lecture 1: <https://www.youtube.com/watch?v=DGI4vucR71w>
 - Lecture 2: <https://www.youtube.com/watch?v=Vr1NzH8bT44>
 - Lecture 3: <https://www.youtube.com/watch?v=psLc-46GqY0>
+- Lecture 4: <https://www.youtube.com/watch?v=s0S38lz6O7M>
+- Lecture 5: <https://www.youtube.com/watch?v=q0Q-Hy8TTps>
+- Lecture 6: <https://www.youtube.com/watch?v=JC_pLC5EX_w>

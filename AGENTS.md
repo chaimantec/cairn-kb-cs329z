@@ -77,6 +77,9 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 1 | `raw/images/01-intro-to-agentic-systems/` | 35 of 71 pages of `lecture01.pdf` |
 | 2 | `raw/images/02-llms-for-builders/` | 63 of 176 pages of `lecture02.pdf` |
 | 3 | `raw/images/03-retrieval-augmented-generation/` | 26 of 63 pages of `lecture03.pdf` |
+| 4 | `raw/images/04-tool-use/` | 30 of 68 pages of `lecture04.pdf` |
+| 5 | `raw/images/05-frameworks-and-orchestration/` | 27 of 132 pages of `lecture05.pdf` |
+| 6 | `raw/images/06-agent-design-patterns/` | 43 of 86 pages of `lecture06.pdf` |
 
 ## Rebuilding
 

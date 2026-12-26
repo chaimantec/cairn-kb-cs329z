@@ -9,11 +9,14 @@ This repository is a study aid compiled from **CS329Z — Engineering AI Agents*
 ## Course material
 
 - `raw/transcripts/`: the published captions of the lecture videos on YouTube, regrouped into timestamped paragraphs. The files directly in the folder are lightly edited; `original/` is unedited.
-- `raw/slides/`: a slide-by-slide transcription of three lecture decks, with figures described in prose.
-- `raw/images/`: renders of 124 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
+- `raw/slides/`: a slide-by-slide transcription of six lecture decks, with figures described in prose.
+- `raw/images/`: renders of 224 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
   - `01-intro-to-agentic-systems/`: 35 slides of [lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)
   - `02-llms-for-builders/`: 63 slides of [lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)
   - `03-retrieval-augmented-generation/`: 26 slides of [lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)
+  - `04-tool-use/`: 30 slides of [lecture04.pdf](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)
+  - `05-frameworks-and-orchestration/`: 27 slides of [lecture05.pdf](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf)
+  - `06-agent-design-patterns/`: 43 slides of [lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)
 
 The decks are publicly available on the course site and **state no licence**. They are the work of the course's instructors, and nothing here grants rights to them. The PDFs themselves are linked, not copied.
 

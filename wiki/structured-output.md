@@ -1,6 +1,6 @@
 # Structured output and constrained decoding
 
-**Covered so far in:** [lecture 2](02-llms-for-builders.md), 1:04:41–1:10:00. Slide numbers are lecture 2's.
+**Covered in:** [lecture 2](02-llms-for-builders.md), 1:04:41–1:10:00, with DSPy's side of it in [lecture 5](05-frameworks-and-orchestration.md), 10:59–20:14. Slide numbers are lecture 2's.
 
 When a model is one part of a larger program, its output is read by code and not by a person. The parts need "a shared contract" for how they communicate (slide 152, ≈1:05:27). The lecture shows three ways to enforce one.
 
@@ -26,7 +26,7 @@ So a guarantee about format also makes generation faster (≈1:06:12). On eleven
 
 A DSPy signature declares typed inputs and outputs as a Python class (slide 155, ≈1:06:57). The example takes a `message` and returns a `name`, an optional `email` and an `intent` that must be `meeting`, `intro` or `follow-up`. Given "I'm Sarah (sarah@acme.co). Meet Thursday?" it returns those three fields.
 
-Slide 156 shows what is behind it: a generated system prompt that lists the fields, their types and the exact markers to write between them. It can work together with libraries such as SGLang, which enforce the format (≈1:07:42). The course's lecture on frameworks covers DSPy properly; this knowledge base does not include it yet.
+Slide 156 shows what is behind it: a generated system prompt that lists the fields, their types and the exact markers to write between them. It can work together with libraries such as SGLang, which enforce the format (≈1:07:42). Lecture 5 covers DSPy properly, including what happens when the model does not follow the format: see [DSPy](dspy.md#signatures-what-goes-in-and-out). LangGraph programs use a Pydantic class for the same purpose: see [LangGraph](langgraph.md#a-workflow).
 
 ## Classifiers: do not generate at all
 

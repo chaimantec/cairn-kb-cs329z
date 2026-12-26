@@ -1,6 +1,6 @@
 # Agent architecture: the components of an agent
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md) (the anatomy) and [lecture 2](02-llms-for-builders.md) (the LLM core). Slide numbers on this page are lecture 1's unless it says otherwise.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md) (the anatomy) and [lecture 2](02-llms-for-builders.md) (the LLM core). Slide numbers on this page are lecture 1's unless it says otherwise. How real systems put these parts together is on [agent harnesses](agent-harnesses.md).
 
 An LLM agent is a language model run in a loop with an environment. The model reads what has happened so far, decides on an action, the action changes something outside the model, and the result comes back as new text. Everything else in the design supports that loop.
 

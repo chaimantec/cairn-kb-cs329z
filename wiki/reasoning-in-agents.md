@@ -1,6 +1,6 @@
 # Reasoning in agents: ReAct, Reflexion, debate and orchestration
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 28:07–42:55. Slide numbers are lecture 1's.
+**Covered in:** [lecture 1](01-intro-to-agentic-systems.md), 28:07–42:55, and [lecture 6](06-agent-design-patterns.md), 33:28–45:10. Slide numbers are lecture 1's unless marked. Patterns that change the *form* of the actions are on [actions as code, and planning](code-actions-and-planning.md).
 
 For an agent, reasoning is a set of "internal actions that update the agent's own state" (slide 33). It does not touch the environment. It changes what the agent will do next.
 
@@ -47,6 +47,14 @@ ReAct beats acting alone on both. It does *not* beat chain of thought on HotpotQ
 
 Grounding each step in a search removes hallucination and introduces new ways to go wrong: getting stuck, and depending on what the search returns (≈33:33).
 
+### Prompting is not enough; training helps
+
+Lecture 6 adds the paper's fine-tuning result (lecture 6, slide 35, ≈35:49–36:36). With prompting, ReAct is behind plain chain of thought at every model size. After fine-tuning on examples, it is the best of the four methods: about 32.5% exact match for the 62B model, against about 25.5% for fine-tuned chain of thought. (Values are read off the chart.) Training models to act as agents is now common practice, which is one reason the pattern works well today.
+
+![Slide 35 — ReAct: Finetuning for Agents](../raw/images/06-agent-design-patterns/slide-35.png)
+
+*Lecture 6, slide 35: ReAct in red: lowest at the two smaller sizes when prompted, best after fine-tuning. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
+
 ## Self-consistency: sample several times and vote
 
 Instead of one greedy chain of thought, sample several and take the most common final answer (slide 38, ≈34:18). In the example a greedy decode answers $14, while three samples give $18, $26 and $18, so the vote is $18. It needs no verifier. Lecture 2 returns to it as a form of [test-time scaling](test-time-scaling.md).
@@ -70,6 +78,22 @@ On ALFWorld, ReAct with Reflexion climbs from about 63% of environments solved t
 *Lecture 1, slide 40: Left: success rate over repeated trials, with and without Reflexion. Right: how often each kind of failure occurs. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
 Nothing is trained. In answer to a student, Yang says it is all prompting, with no fine-tuning and no gradient update, even though the paper borrows the word "reinforcement" (≈36:39).
+
+Lecture 6 asks which part helps. On HotpotQA, giving the agent its past attempts raises accuracy a little, and adding written reflections on them raises it further (lecture 6, slide 40, ≈39:44–40:30).
+
+![Slide 40 — Reflexion (results over trials)](../raw/images/06-agent-design-patterns/slide-40.jpg)
+
+*Lecture 6, slide 40: Right: past attempts alone (light purple) against past attempts with reflections (dark purple). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
+
+## The limits of self-correction
+
+Asking a model to check its own answer, with no new information, can make it worse. With GPT-4-Turbo, accuracy on the math benchmark GSM8K falls from 91.5% to between 88% and 91%, and on CommonsenseQA from 84.0% to as low as 74.5%, depending on the wording of the request (lecture 6, slide 41, ≈40:30–42:02). Reflexion avoids this by using feedback from the environment, such as unit tests. The finding is also older than reasoning models, which do correct themselves within their reasoning. Ryan's advice is to benchmark a reflection step before adding one, and in general to rely on a reasoning model for it (≈43:35 there).
+
+**CRITIC** gives the checker tools: search, a code interpreter, a calculator (lecture 6, slide 42, ≈44:21). On AmbigNQ this lifts the score from about 64.5 to about 75 after three rounds, against about 67.5 when the checker has no tools. (Values are read off the chart.)
+
+![Slide 42 — CRITIC (2024)](../raw/images/06-agent-design-patterns/slide-42.jpg)
+
+*Lecture 6, slide 42: Left: the check step can call external tools. Right: the effect of each round of correction. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)*
 
 ## Multi-agent debate
 
