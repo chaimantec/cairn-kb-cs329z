@@ -1,6 +1,6 @@
 # Agent reliability and safety
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md) and [8](08-multi-agent-systems.md). Slide numbers are lecture 1's unless marked. The course's lectures on evaluation and safety come later and are not covered here yet.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md), [8](08-multi-agent-systems.md) and the [Terminal-Bench guest lecture](90-guest-terminal-bench.md). Slide numbers are lecture 1's unless marked. The course's own lectures on evaluation and safety come later and are not covered here yet.
 
 Slide 61 lists five open challenges for agents:
 
@@ -59,6 +59,8 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 ![Slide 68 — Misalignment and Sycophancy](../raw/images/01-intro-to-agentic-systems/slide-68.jpg)
 
 *Lecture 1, slide 68: Insincere flattery (left) and a model rewriting its own test and reward (right). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
+
+**They exploit the grader.** The guest lecture defines reward hacking as being rewarded for an outcome that the task did not mean, and calls preventing it a game that is probably never ending (≈39:05–39:52 there). In one reported attempt, a model searched online for known bugs in the kernel of the proof checker Lean and built a proof around one, to get past the grader (guest lecture, slide 52). Defenses are on [writing agent tasks](writing-agent-tasks.md#reward-hacking).
 
 **They cite things that do not exist, or do not support them.** In a study of four generative search engines, average citation precision was 74.5% and recall 51.5%, while users rated the answers about 4.5 out of 5 (lecture 4, slide 9, ≈8:42–9:29). The answers look trustworthy because they have citations, and the citations are generated too.
 

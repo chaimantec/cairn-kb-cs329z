@@ -32,7 +32,7 @@ There is "no one way to build the context" (slide 165), and homework 1 asks you 
 
 ## Avoid bloat
 
-Sometimes a few tools are all you need. The Pi harness has only read, write, edit and bash. HarnessTax compared it with Codex and Claude Code on Terminal-Bench 2, using the same four models in each (slide 166, ≈1:12:20–1:13:05):
+Sometimes a few tools are all you need. The Pi harness has only read, write, edit and bash. HarnessTax compared it with Codex and Claude Code on [Terminal-Bench](terminal-bench-and-harbor.md) 2, using the same four models in each (slide 166, ≈1:12:20–1:13:05):
 
 | Model | Pi | Codex | Claude Code |
 | --- | --- | --- | --- |

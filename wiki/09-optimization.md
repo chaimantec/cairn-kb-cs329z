@@ -30,6 +30,8 @@ You need all [three pillars](05-frameworks-and-orchestration.md) of an AI system
 
 **Is prompt optimization still needed?** Models get better with scale, and fiddling with wording matters less (slide 9, ≈4:42–6:59). What stays is **last-mile adaptation**: model makers aim at every general task, and your system has one specific purpose. You can cover that last stretch by specifying every detail yourself, or by building an evaluation that captures it and optimizing against it.
 
+How to build such an evaluation is the subject of [evaluating agents](agent-evaluation.md) and [writing agent tasks](writing-agent-tasks.md).
+
 The benefits are reliability, adaptation to a domain, lower cost and latency (a small model can match a larger one on your task), learning from experience, and adaptability (slide 11, ≈8:34–10:07). When a new model comes out, you run the optimization again.
 
 ## Optimizing the context

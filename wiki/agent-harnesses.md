@@ -40,7 +40,7 @@ Lecture 6 uses Pi, a minimalist harness, as its case study (lecture 6, slides 76
 
 ## How much the harness matters
 
-On Terminal-Bench 2, the same model gives different results in different harnesses (slide 86, ≈59:00):
+On [Terminal-Bench](terminal-bench-and-harbor.md) 2, the same model gives different results in different harnesses (slide 86, ≈59:00):
 
 | Model | Pi | Codex | Claude Code |
 | --- | --- | --- | --- |

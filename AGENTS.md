@@ -53,6 +53,8 @@ printed slips, which slides were rendered and why) goes in
 - **Two numbering systems.** The site's deck files count guest sessions and the video
   titles do not, so the two differ from the first guest lecture on. Files here use the
   catalog's lecture number. Take a deck from the schedule row, not from its filename.
+  A session without a lecture number (guests, the fireside chat) takes the prefix 90, 91, … in date order, so that it never
+  collides with a numbered lecture. The prefix is only a file name: in prose call the session by its name.
 - **Slide numbers are the printed ones** where a deck prints them, else the PDF page.
   Run `slide_number_map.py` before reading a deck and state the mapping in the slide
   file's front matter.
@@ -86,6 +88,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 7 | `raw/images/07-agent-memory-architectures/` | 53 of 103 pages of `lecture07.pdf` |
 | 8 | `raw/images/08-multi-agent-systems/` | 43 of 92 pages of `lecture08.pdf` |
 | 9 | `raw/images/09-optimization/` | 48 of 125 pages of `lecture09.pdf` |
+| 90, guest: Terminal-Bench | `raw/images/90-guest-terminal-bench/` | 18 of 64 pages of `lecture10.pdf` |
 
 ## Rebuilding
 

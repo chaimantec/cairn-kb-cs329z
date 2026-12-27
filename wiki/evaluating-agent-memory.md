@@ -1,6 +1,6 @@
 # Evaluating agent memory
 
-**Covered in:** [lecture 7](07-agent-memory-architectures.md), 1:06:45–1:13:36. Slide numbers are lecture 7's. Ryan went through this section quickly and skipped LongMemEval-V2, so that part rests on the slides alone.
+**Covered in:** [lecture 7](07-agent-memory-architectures.md), 1:06:45–1:13:36. Slide numbers are lecture 7's. Ryan went through this section quickly and skipped LongMemEval-V2, so that part rests on the slides alone. For evaluation in general, see [evaluating agents](agent-evaluation.md).
 
 ## What a good benchmark needs
 

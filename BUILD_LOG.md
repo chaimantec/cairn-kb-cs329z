@@ -22,6 +22,7 @@ every build follows, and each lesson in general form, are in
 | 7 | [Run 4](#run-4--lecture-7-agent-memory-architectures-started-2026-12-27) |
 | 8 | [Run 5](#run-5--lecture-8-multi-agent-systems-started-2026-12-27) |
 | 9 | [Run 6](#run-6--lecture-9-optimization-started-2026-12-27) |
+| Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
 
@@ -169,3 +170,32 @@ Video `e_m99aR7_3Q`, deck `lecture09.pdf` (125 pages).
       slide 22 on the trainset. Other printed slips are listed at the top of the slide file
 - [x] verify_kb.py clean, review section read; anchors, quotations and timestamps checked by script
 - [x] Commit and push; section moved to BUILD_LOG.md
+
+## Run 7 — guest lecture, Terminal-Bench (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–6: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `7GW-9ug2nvw`, deck `lecture10.pdf` (64 pages). The session has no lecture number in the catalog, and the video called
+"Lecture 10" is the next one, so its files take the prefix 90; the rule is in AGENTS.md.
+
+- [x] raw/slides/90-guest-terminal-bench.md — 64 pages, transcribed by the main session: text slides from the text layer and contact
+      sheets, the figure slides from page images. No printed numbers, slide = page. No licence stated
+- [x] Figure audit by one independent Sonnet reader, 31 slides, close-ups of 32, 46, 50 and 62. One difference, the spelling
+      of a company name on slide 33. The grid on slide 32 was counted by script (56 of 62 squares filled for Terminal-Bench)
+- [x] raw/transcripts/90-guest-terminal-bench.md — 73 passages changed, many of them speaker labels; checked against `original/`: 94
+      marks identical; the number "55" became Opus 5.5, and the other numbers added are in editor's notes; paragraph word ratios inside the band except
+      24:18 (1.14) and 56:56 (1.17), which gained notes. Restored: Marten, Laude, Claude Code ("Cloud Code"), Terminal-Bench-Science
+      ("terminal then shines"), OpenThoughts-Agent ("open source agent"), CAD ("cat"), agent container ("engine"), task.toml ("task
+      automile"), backtracking, evals ("valves", "avowals"), number ("member"). Seven editor's notes: two on a Hoare quotation credited to
+      Fortran's creator (11:48, 13:21), "inference code" (22:45), the change of speaker (25:05), the garbled bench name and "human cells"
+      (56:56, 57:45), "humans and" (59:18). The captions do not separate the two speakers; six answers in the discussion are labeled `Speaker`
+- [x] raw/images/90-guest-terminal-bench/ — 18 slides rendered, 1.4 MB. Left out: titles, single sentences, quotations and posts (14, 21,
+      52), code and tables transcribed exactly (24, 39, 40, 42, 50, 54, 63), a repeat (58 on 55), and 33–35 and 37 (names, profile
+      pictures, chat channels, a group photograph)
+- [x] wiki/90-guest-terminal-bench.md
+- [x] Topic pages: three new (agent evaluation, writing agent tasks, Terminal-Bench and Harbor); `reliability-and-safety` got a paragraph
+      on reward hacking; six other pages got links
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Claims flagged on the pages because the slide does not bear them out: "7M+ benchmark runs" (the chart counts reported
+      downloads); "64 model cards" (the visible grid has 62 columns, 56 with Terminal-Bench). Other printed slips are at the top of the slide file
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script
+- [x] Commit and push; section written to BUILD_LOG.md

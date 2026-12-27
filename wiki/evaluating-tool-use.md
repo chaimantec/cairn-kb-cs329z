@@ -2,7 +2,7 @@
 
 **Covered in:** [lecture 4](04-tool-use.md), 59:22–1:01:44 and 1:15:12–1:18:20. Slide numbers are lecture 4's.
 
-The lecture covers these benchmarks quickly, so most detail here comes from the slides. They widen step by step: one function call, a chain of real APIs, and a conversation with a customer.
+The lecture covers these benchmarks quickly, so most detail here comes from the slides. They widen step by step: one function call, a chain of real APIs, and a conversation with a customer. For the general terms and the kinds of grader, see [evaluating agents](agent-evaluation.md).
 
 ## Ways to check a call
 
