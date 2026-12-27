@@ -22,7 +22,7 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 | [lecture12.pdf](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | Data selection and quality | [yes](raw/slides/11-data-selection-and-quality.md) |
 | [lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | Evaluation fundamentals and benchmark design | [yes](raw/slides/12-evaluation-and-benchmark-design.md) |
 | [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | LLM-as-judge and evaluation infrastructure | [yes](raw/slides/13-llm-as-judge.md) |
-| [lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | Agent safety and guardrails | no |
+| [lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | Agent safety and guardrails | [yes](raw/slides/14-agent-safety.md) |
 | [lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | Coding and software agents | no |
 | [lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | Proactive agents | no |
 
@@ -50,4 +50,5 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 - Lecture 11: <https://www.youtube.com/watch?v=y2cwbmOy12U>
 - Lecture 12: <https://www.youtube.com/watch?v=_iVIugwpiUI>
 - Lecture 13: <https://www.youtube.com/watch?v=J61-q-mk9y0>
+- Lecture 14: <https://www.youtube.com/watch?v=svGRZtwuUs4>
 - Terminal-Bench guest lecture: <https://www.youtube.com/watch?v=7GW-9ug2nvw>

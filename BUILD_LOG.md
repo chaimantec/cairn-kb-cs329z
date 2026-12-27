@@ -26,6 +26,7 @@ every build follows, and each lesson in general form, are in
 | 11 | [Run 9](#run-9--lecture-11-data-selection-and-quality-started-2026-12-27) |
 | 12 | [Run 10](#run-10--lecture-12-evaluation-and-benchmark-design-started-2026-12-27) |
 | 13 | [Run 11](#run-11--lecture-13-language-models-as-judges-started-2026-12-27) |
+| 14 | [Run 12](#run-12--lecture-14-agent-safety-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -323,4 +324,39 @@ this lecture by date but has no lecture number, and is not done yet.
       top of the slide file. The site's description lists harness design and an 8-step roadmap, which neither deck nor recording has
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. Lesson: give each parallel shard of
       `check_math.mjs --github` a list of files only. With `.` added, every shard checks the whole repository and GitHub's rate limit cuts in
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 12 — lecture 14, agent safety (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–11: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `svGRZtwuUs4`, deck `lecture17.pdf` (64 pages; the site counts guest sessions and the fireside chat). Lecturer Diyi Yang, "Yang" on
+the pages.
+
+- [x] raw/slides/14-agent-safety.md — 64 pages transcribed from page images by three Sonnet readers in parallel. Half of the pages print a
+      number, always the page number. No licence stated. Each section compared with its own page and its neighbours by script. The injected
+      commands on slide 4 are described, not quoted, because the chat that reads the file is itself an agent; the image shows them
+- [x] Figure audit by three independent Sonnet readers, 51 slides, close-ups of the charts, diagrams and dense tables. Four slides corrected: 26 (three
+      models paired with the wrong multi-turn point; also slide 16, the same plot; the main session followed the arrows and agreed with the
+      auditor), 9 (three times), 23 (bold marks inside a code block). Slides 19–22, 25, 29, 34, 47, 48, 54, 57 and 62 also looked at by the main
+      session
+- [x] raw/transcripts/14-agent-safety.md — 68 changes, 16 of them only adding speaker labels; checked against `original/`: 99 marks identical, same
+      numbers, paragraph word ratios within 4% of 1 except 3:15, which gained an editor's note. Restored, among others: "turn" ("term"), aptitude
+      ("amplitude"), CodeClash ("code clash/class"), admission ("automation", "animation"), guarding and guard model ("gardening", "garden model"),
+      raw log ("wrong log"), communication length ("lens"), Llama Guard ("landmark guard"), METR ("meta"), CaMeL ("system kernel"), ToolEmu,
+      chain of thought ("train"), "brittle" ("brutal"), "violate" ("validate"), boat race ("board"). Notes: a garbled sentence (3:15), and green
+      for grey (36:01)
+- [x] raw/images/14-agent-safety/ — 42 slides rendered, 5.5 MB. Left out: title, dividers and text slides (1, 2, 13–15, 30, 38, 49, 50, 63), headlines and
+      quoted text transcribed exactly (3, 6, 18, 22, 42, 44), a table (46), a book cover and stock pictures (12, 39, 64), slide 16 (its pictures
+      return on 17, 21 and 26), and slide 54 (a text box covers the diagram)
+- [x] wiki/14-agent-safety.md
+- [x] Topic pages: five new (threat modeling, how agents fail on their own, prompt injection, misuse/misalignment/collusion, defending agents);
+      five older pages got links, and `reliability-and-safety` now says that it collects what the other lectures say
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Flagged on the pages because slide and speech differ, or the slide does not bear them out: shorter memory as a cure for collusion (the last
+      three episodes barely help one model); CaMeL keeping "most task utility" (not in travel); probing "always better" (two of nine points
+      say otherwise); the privacy headline (the chart shows weaker models losing accuracy as context grows); an empty pop-up (those on the
+      slide carry an instruction); "simple jailbreaks make agents comply" (not Llama 3.1 405B). Other printed slips are at the top of the slide
+      file. The site's description lists permission models, liability and human-in-the-loop patterns, which neither deck nor recording treats
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. GitHub math check in six parallel shards; it
+      found dollar signs (prices, variable names) on slides 35 and 55 pairing up as formulas, now in code spans
 - [x] Commit and push; section written to BUILD_LOG.md

@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–13 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–14 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Lectures 1–13 and the Terminal-Bench guest lecture are covered in this knowled
 | Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
 | Nov 11 | [LLM-as-judge and evaluation infrastructure](13-llm-as-judge.md) | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
 | Nov 16 | Guest: Carlos Jimenez and Alexander Wettig on SWE-bench | – | [video](https://youtu.be/heiGKFgvJvk) |
-| Nov 18 | Agent safety and guardrails | [17](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [video](https://youtu.be/svGRZtwuUs4) |
+| Nov 18 | [Agent safety and guardrails](14-agent-safety.md) | [17](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [video](https://youtu.be/svGRZtwuUs4) |
 | Nov 30 | Coding and software agents | [18](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | [video](https://youtu.be/kx6314HoVPI) |
 | Dec 2 | Proactive agents | [19](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | [video](https://youtu.be/qGPH0rxoBwE) |
 
@@ -83,4 +83,5 @@ Lectures 1–13 and the Terminal-Bench guest lecture are covered in this knowled
 - **Lecture 11:** Yang et al., [SWE-smith](https://arxiv.org/abs/2504.21798); Shankar et al., [Who Validates the Validators?](https://arxiv.org/abs/2404.12272) Additional: Zhou et al., [LIMA](https://arxiv.org/abs/2305.11206).
 - **Lecture 12:** Zhu et al., [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825). Additional: Press, [How to Build Good Language Modeling Benchmarks](https://ofir.io/How-to-Build-Good-Language-Modeling-Benchmarks/); Polo et al., [tinyBenchmarks](https://arxiv.org/abs/2402.14992).
 - **Lecture 13:** Grace et al., [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents); Zheng et al., [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685); Ryan et al., [AutoMetrics](https://arxiv.org/abs/2512.17267). Additional: Zhu et al., [AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn).
+- **Lecture 14:** Shao et al., [PrivacyLens](https://arxiv.org/abs/2409.00138); Zhang and Yang, [Searching for Privacy Risks in LLM Agents via Simulation](https://arxiv.org/abs/2508.10880); Li, [Agentic LLMs as Powerful Deanonymizers](https://arxiv.org/abs/2601.05918). Additional: Wen et al., [Contextualized Privacy Defense for LLM Agents](https://arxiv.org/abs/2603.02983); OpenAI, [Understanding Prompt Injections](https://openai.com/index/prompt-injections/); Anthropic, [Responsible Scaling Policy](https://www.anthropic.com/news/anthropics-responsible-scaling-policy).
 - **Terminal-Bench guest lecture:** the [Terminal-Bench project site](https://www.tbench.ai/); Merrill et al., [Terminal-Bench](https://arxiv.org/abs/2601.11868).

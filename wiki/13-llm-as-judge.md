@@ -78,4 +78,4 @@ If an agent passes two runs out of five, you can report the average (40%), that 
 
 Agent-as-a-Judge, order bias, AutoMetrics and the last section were covered quickly, so those passages rest more on the slides. The title also promises evaluation infrastructure, and the course site's description lists harness design and Anthropic's 8-step roadmap. Neither the slides nor the recording treat these. The [Terminal-Bench guest lecture](agent-evaluation.md#infrastructure-that-runs-evaluations) covers infrastructure and draws on the same Anthropic post.
 
-The next sessions are a guest lecture on SWE-bench and a lecture on agent safety (≈1:19:22). Neither is in this knowledge base yet.
+The next sessions are a guest lecture on SWE-bench, which is not in this knowledge base, and [lecture 14 on agent safety](14-agent-safety.md) (≈1:19:22).

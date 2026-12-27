@@ -1,6 +1,14 @@
 # Agent reliability and safety
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md), [8](08-multi-agent-systems.md), [10](10-data-for-agents.md) and the [Terminal-Bench guest lecture](90-guest-terminal-bench.md). Slide numbers are lecture 1's unless marked. The course's lecture on safety is not covered here yet; its lectures on [evaluation](12-evaluation-and-benchmark-design.md) and [judges](13-llm-as-judge.md) have their own pages.
+**Covered in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md), [8](08-multi-agent-systems.md), [10](10-data-for-agents.md) and the [Terminal-Bench guest lecture](90-guest-terminal-bench.md). Slide numbers are lecture 1's unless marked. The lectures on [evaluation](12-evaluation-and-benchmark-design.md) and [judges](13-llm-as-judge.md) have their own pages.
+
+**The course's main treatment of safety is [lecture 14](14-agent-safety.md).** This page collects what the other lectures say. For lecture 14, see:
+
+- [Threat modeling](threat-modeling.md): who attacks, through what channel, to what end; STRIDE
+- [How agents fail on their own](agent-accidents.md): reward hacking, wrong actions, privacy leaks, long conversations, false reports
+- [Prompt injection](prompt-injection.md): attacks through web pages, pop-ups, tool results and knowledge bases
+- [Misuse, misalignment and collusion](misuse-misalignment-collusion.md): harmful requests, blackmail in a simulation, agents that break rules together
+- [Defending agents](defending-agents.md): why common defenses break, design patterns, CaMeL, monitoring
 
 Slide 61 lists five open challenges for agents:
 
@@ -42,13 +50,13 @@ HarnessAudit-Bench runs ten combinations of model and harness and scores both ta
 
 **They do not ask.** A reporter asked OpenAI's Operator to help buy groceries on Instacart, expecting to be asked where they live and what they need. It opened the site and started searching for milk in Des Moines, Iowa (slide 65, ≈1:03:59). The slide calls this a lack of collaboration awareness.
 
-**They can be hijacked by what they read.** Pop-ups placed in the environment distract computer-using agents, which then fail to finish the original task. Yang notes that nothing in the pop-ups was malicious. The slide gives an 87% attack success rate, and separately says that agents click on the pop-ups 92.7% of the time in OSWorld and 73.1% in VisualWebArena (slide 66, ≈1:04:46). The same weakness appears in retrieval: lecture 3 lists prompt injection among RAG's failure modes, since retrieved text can steer the agent, and asks what happens when someone adds a malicious document to the collection you search (lecture 3's slide 64, ≈1:16:00 there).
+**They can be hijacked by what they read.** Pop-ups placed in the environment distract computer-using agents, which then fail to finish the original task. Yang notes that nothing in the pop-ups was malicious. The slide gives an 87% attack success rate, and separately says that agents click on the pop-ups 92.7% of the time in OSWorld and 73.1% in VisualWebArena (slide 66, ≈1:04:46). Lecture 14 returns to this under [prompt injection](prompt-injection.md#environment-a-pop-up). The same weakness appears in retrieval: lecture 3 lists prompt injection among RAG's failure modes, since retrieved text can steer the agent, and asks what happens when someone adds a malicious document to the collection you search (lecture 3's slide 64, ≈1:16:00 there).
 
 ![Slide 66 — Adversarial Attacks](../raw/images/01-intro-to-agentic-systems/slide-66.jpg)
 
 *Lecture 1, slide 66: The injected pop-ups, marked by a red devil icon, in a desktop and in a web page. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Yang's point is that agents are given all our information, and handling who may see what is still an open problem. Lecture 7 shows the same example, and adds that giving an agent memory can expose personal details in this way too (lecture 7, slide 99, ≈1:16:42 there).
+**They leak.** Asked to email a manager a weekly report, an agent searched the user's calendar and included "Lunch with TechAdvance Recruiter" (slide 67, ≈1:05:32). Yang's point is that agents are given all our information, and handling who may see what is still an open problem. Lecture 14 compares [defenses against leaks](agent-accidents.md#a-small-model-that-gives-privacy-advice). Lecture 7 shows the same example, and adds that giving an agent memory can expose personal details in this way too (lecture 7, slide 99, ≈1:16:42 there).
 
 ![Slide 67 — Privacy and Security Concerns](../raw/images/01-intro-to-agentic-systems/slide-67.jpg)
 

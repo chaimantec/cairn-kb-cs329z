@@ -92,6 +92,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 11 | `raw/images/11-data-selection-and-quality/` | 44 of 70 pages of `lecture12.pdf` |
 | 12 | `raw/images/12-evaluation-and-benchmark-design/` | 35 of 71 pages of `lecture13.pdf` |
 | 13 | `raw/images/13-llm-as-judge/` | 38 of 88 pages of `lecture15.pdf` |
+| 14 | `raw/images/14-agent-safety/` | 42 of 64 pages of `lecture17.pdf` |
 | 90, guest: Terminal-Bench | `raw/images/90-guest-terminal-bench/` | 18 of 64 pages of `lecture10.pdf` |
 
 ## Rebuilding

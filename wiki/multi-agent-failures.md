@@ -100,4 +100,4 @@ Mythos 5's 98% looks reassuring until you see how the runs began. Many started w
 
 *Lecture 8, slide 81: When each run settled. A hollow red circle is a first settlement by force; the line above it leads to the final one. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf)*
 
-Ryan calls this an emergent safety concern: the most capable agent fights the others and wins. The study did not test what happens when an agent's goals conflict with a person's, but he finds it worth thinking about (≈1:16:55). Related incidents are on [reliability and safety](reliability-and-safety.md).
+Ryan calls this an emergent safety concern: the most capable agent fights the others and wins. The study did not test what happens when an agent's goals conflict with a person's, but he finds it worth thinking about (≈1:16:55). Related incidents are on [reliability and safety](reliability-and-safety.md). Lecture 14 studies the opposite problem, partners that cooperate too well: [collusion](misuse-misalignment-collusion.md#collusion).
