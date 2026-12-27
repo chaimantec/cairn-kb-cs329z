@@ -75,4 +75,4 @@ John Yang ends "on a more optimistic note". People worry about what is left for 
 - **Passed over quickly:** SWE-agent's search tool (slide 59) and the benchmarks in the last five minutes, so those passages rest more on the slides. CodeMonkeys and the simplicity of Claude Code's loop are only spoken about.
 - **Announced but not treated.** The course site's description and the video title promise the architecture of Claude Code. The lecture says only that its loop is simple (≈1:10:14–1:11:01).
 
-The guest lecture on SWE-bench by its authors, referred to several times, is not in this knowledge base. Its video is in the [schedule](course-logistics.md#schedule). The next and last lecture is on proactive agents.
+The guest lecture on SWE-bench by its authors, referred to several times, is not in this knowledge base. Its video is in the [schedule](course-logistics.md#schedule). The next and last lecture is on [proactive agents](16-proactive-agents.md).

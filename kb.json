@@ -9,12 +9,12 @@
     "courseUrl": "https://web.stanford.edu/class/cs329z/"
   },
   "coverage": {
-    "lecturesCovered": 16,
+    "lecturesCovered": 17,
     "lecturesTotal": 18,
-    "transcripts": 16,
-    "wikiLecturePages": 16,
-    "wikiTopicPages": 66,
-    "note": "Lectures 1-15 and the Terminal-Bench guest lecture (files prefixed 90-). lecturesTotal counts the catalog's recordings, guests included; the course site also links a SWE-bench guest lecture that is not in that playlist."
+    "transcripts": 17,
+    "wikiLecturePages": 17,
+    "wikiTopicPages": 70,
+    "note": "Lectures 1-16 and the Terminal-Bench guest lecture (files prefixed 90-). lecturesTotal counts the catalog's recordings, guests included; the course site also links a SWE-bench guest lecture that is not in that playlist."
   },
   "license": {
     "file": "LICENSE.md",
@@ -22,20 +22,20 @@
   },
   "materials": {
     "primary": "slides",
-    "slideDecks": { "available": 17, "transcribed": 16 },
+    "slideDecks": { "available": 17, "transcribed": 17 },
     "method": "page-images",
     "figuresAudited": true,
     "figureAudit": {
-      "decksAudited": 16,
-      "decksTotal": 16,
-      "slidesChecked": 837,
-      "slidesCorrected": 40,
-      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 35, 42, 52, 64, 59, 80, 58, 57, 48, 61, 51, 64 and 31 slides. Not every slide was checked."
+      "decksAudited": 17,
+      "decksTotal": 17,
+      "slidesChecked": 885,
+      "slidesCorrected": 43,
+      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 35, 42, 52, 64, 59, 80, 58, 57, 48, 61, 51, 64, 48 and 31 slides. Not every slide was checked."
     },
     "images": {
-      "lecturesWithImages": 16,
-      "files": 633,
-      "byLecture": { "1": 35, "2": 63, "3": 26, "4": 30, "5": 27, "6": 43, "7": 53, "8": 43, "9": 48, "10": 45, "11": 44, "12": 35, "13": 38, "14": 42, "15": 43, "90": 18 },
+      "lecturesWithImages": 17,
+      "files": 665,
+      "byLecture": { "1": 35, "2": 63, "3": 26, "4": 30, "5": 27, "6": 43, "7": 53, "8": 43, "9": 48, "10": 45, "11": 44, "12": 35, "13": 38, "14": 42, "15": 43, "16": 32, "90": 18 },
       "format": "1400px whole-slide renders",
       "discovery": "inline in wiki/ and raw/slides/; no index file",
       "note": "Slides carrying a figure. Repeated build steps, dividers, text, and tables or formulas already transcribed exactly are not rendered. Key 90 is the Terminal-Bench guest lecture, which has no lecture number."
@@ -44,7 +44,7 @@
   "provenance": {
     "builtBy": ["claude-opus-5-6", "claude-sonnet-5-6"],
     "caveats": [
-      "Covers 16 of 18 recordings: lectures 1-15 and the Terminal-Bench guest lecture. The lecture on proactive agents and the fireside chat with Andrew Ng are not included.",
+      "Covers 17 of 18 recordings: lectures 1-16 and the Terminal-Bench guest lecture. The fireside chat with Andrew Ng is not included.",
       "Values read off charts are approximate and marked as such.",
       "Printed slide numbers differ from PDF pages in two decks: lecture 3 (one ahead from slide 22) and lecture 4 (one ahead for slides 15-65, three ahead from 68). Citations use the printed number.",
       "Lecture 5's Temporal code was not walked through in class; its explanation rests on the slides and the code comments.",
@@ -57,6 +57,7 @@
       "Lecture 13 rushed Agent-as-a-Judge, order bias, AutoMetrics and pass@k; those passages rest more on the slides. Slides 72-74 carry text left over from another paper, and the pages follow their figures.",
       "Lecture 14 covered its last slides on finding and monitoring risks in under three minutes; those passages rest more on the slides. Slide 4's injected text is described, not quoted, in its slide file.",
       "Lecture 15 covered its recent benchmarks (slides 75-82) in about eight minutes and skipped SWE-agent's search example (slide 59); those passages rest more on the slides.",
+      "Lecture 16 covered running the observer on a local GPU (slides 55-56) in about two minutes; that passage rests more on the slides.",
       "The Terminal-Bench guest lecture has two speakers whom the captions do not tell apart; answers that could be by either are credited to both.",
       "Transcripts are YouTube captions with misheard terms restored; the unedited captions are in raw/transcripts/original/."
     ]

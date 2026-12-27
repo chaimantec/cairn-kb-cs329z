@@ -1,6 +1,6 @@
 # Course logistics, project and schedule
 
-**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–8 and 11. The site says that dates may change, so check it for anything current.
+**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–8, 11 and 16. The site says that dates may change, so check it for anything current.
 
 CS329Z, *Engineering AI Agents*, is a 3-unit Stanford course, taught in Autumn 2026 by Diyi Yang, Michael Ryan and John Yang, with teaching assistants Owen Queen, Anusheh Chaudry, Shreyas Sharma and Houjun Liu. It met Mondays and Wednesdays, 1:30–2:50 p.m. The prerequisite is any of CS224N, CS224U, CS224V or CS336, or an equivalent background in natural language processing.
 
@@ -40,11 +40,11 @@ Lecture 3 opens with advice on it (≈0:05–5:32, that lecture's slides 4–8):
 
 Suggested ideas include a syllabus reader that fills your calendar, a course-schedule optimizer, a research-paper agent, a campus-event recommender, a coding agent for one codebase, and a careful evaluation of an existing agent.
 
-The proposal was due October 9, the midpoint demo and midway report November 6 (lecture 6's slide 2 gives November 4 for the demo and November 6 for the report), the demo day was December 9 and the final report was due December 11.
+The proposal was due October 9, the midpoint demo and midway report November 6 (lecture 6's slide 2 gives November 4 for the demo and November 6 for the report), the demo day was December 9 (3:30–6:30 p.m., with at most 7 minutes to present and 3 for questions, says lecture 16's slide 2) and the final report was due December 11.
 
 ## Schedule
 
-Lectures 1–15 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–16 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Lectures 1–15 and the Terminal-Bench guest lecture are covered in this knowled
 | Nov 16 | Guest: Carlos Jimenez and Alexander Wettig on SWE-bench | – | [video](https://youtu.be/heiGKFgvJvk) |
 | Nov 18 | [Agent safety and guardrails](14-agent-safety.md) | [17](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [video](https://youtu.be/svGRZtwuUs4) |
 | Nov 30 | [Coding and software agents](15-coding-agents.md) | [18](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | [video](https://youtu.be/kx6314HoVPI) |
-| Dec 2 | Proactive agents | [19](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | [video](https://youtu.be/qGPH0rxoBwE) |
+| Dec 2 | [Proactive agents](16-proactive-agents.md) | [19](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | [video](https://youtu.be/qGPH0rxoBwE) |
 
 ## Readings for the covered lectures
 
@@ -85,4 +85,5 @@ Lectures 1–15 and the Terminal-Bench guest lecture are covered in this knowled
 - **Lecture 13:** Grace et al., [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents); Zheng et al., [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685); Ryan et al., [AutoMetrics](https://arxiv.org/abs/2512.17267). Additional: Zhu et al., [AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn).
 - **Lecture 14:** Shao et al., [PrivacyLens](https://arxiv.org/abs/2409.00138); Zhang and Yang, [Searching for Privacy Risks in LLM Agents via Simulation](https://arxiv.org/abs/2508.10880); Li, [Agentic LLMs as Powerful Deanonymizers](https://arxiv.org/abs/2601.05918). Additional: Wen et al., [Contextualized Privacy Defense for LLM Agents](https://arxiv.org/abs/2603.02983); OpenAI, [Understanding Prompt Injections](https://openai.com/index/prompt-injections/); Anthropic, [Responsible Scaling Policy](https://www.anthropic.com/news/anthropics-responsible-scaling-policy).
 - **Lecture 15:** Yang et al., [SWE-agent](https://arxiv.org/abs/2405.15793); Wang et al., [OpenHands](https://arxiv.org/abs/2407.16741). Additional: Anthropic, [Claude Code: Best Practices for Agentic Coding](https://www.anthropic.com/engineering/claude-code-best-practices); Young, [Effective Harnesses for Long-Running Agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents).
+- **Lecture 16:** Shaikh et al., [Creating General User Models from Computer Use](https://arxiv.org/abs/2505.10831). Additional: Shaikh et al., [Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923); Steinberger, [OpenClaw](https://github.com/openclaw/openclaw).
 - **Terminal-Bench guest lecture:** the [Terminal-Bench project site](https://www.tbench.ai/); Merrill et al., [Terminal-Bench](https://arxiv.org/abs/2601.11868).

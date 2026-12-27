@@ -1,6 +1,6 @@
 # Agent memory
 
-**Covered in:** [lecture 7](07-agent-memory-architectures.md), 0:05–31:02, and [lecture 1](01-intro-to-agentic-systems.md), 42:55–46:48. Slide numbers are lecture 7's unless marked. This page covers what memory is and how to store it. Systems built from it are on [memory architectures](memory-architectures.md), and benchmarks on [evaluating agent memory](evaluating-agent-memory.md).
+**Covered in:** [lecture 7](07-agent-memory-architectures.md), 0:05–31:02, and [lecture 1](01-intro-to-agentic-systems.md), 42:55–46:48. Slide numbers are lecture 7's unless marked. This page covers what memory is and how to store it. Systems built from it are on [memory architectures](memory-architectures.md), and benchmarks on [evaluating agent memory](evaluating-agent-memory.md). For an agent that builds a model of its user by watching the screen, see [learning the user](user-models.md) from lecture 16.
 
 ## Why an agent needs one
 

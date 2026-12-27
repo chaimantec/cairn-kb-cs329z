@@ -48,5 +48,6 @@ After walking through every box, the lecture shows the same diagram again as the
 - Memory: [agent memory](agent-memory.md) and [memory architectures](memory-architectures.md).
 - Tools: [tool use](tool-use.md), with retrieval as its own subject in [lecture 3](03-retrieval-augmented-generation.md).
 - What enters the model at each step: [context engineering](context-engineering.md).
+- What an agent needs in order to start on its own (a trigger, an interrupt gate and feedback): [proactive agents](proactive-agents.md#the-parts-of-a-proactive-agent), from lecture 16.
 
 Whether something deserves to be called an agent at all, as opposed to a fixed pipeline containing an LLM, is the subject of [workflows and agents](workflows-vs-agents.md).

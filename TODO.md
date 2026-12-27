@@ -152,4 +152,3 @@ deck, returning differences as text. Charts and diagrams first.
 ## Not started
 
 - [ ] Fireside chat with Andrew Ng (November 9, video `aDHf1r6ZZRA`, no slides; prefix 91)
-- [ ] Lecture 16, proactive agents (video `qGPH0rxoBwE`, deck `lecture19.pdf`)

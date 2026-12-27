@@ -63,7 +63,7 @@ A good memory benchmark is **realistic**, **long-context**, **challenging** and 
 
 *Lecture 7, slide 97: The third message is the hard one. It could be a preference, a joke, or both. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf)*
 
-**Trust, privacy and user control** (slides 98–99, ≈1:15:10–1:16:42). Someone can poison an agent's memory so that a harmless-looking phrase retrieves dangerous behavior, and an agent can reveal things you wanted kept private. Both are on [reliability and safety](reliability-and-safety.md#memory-as-a-way-in).
+**Trust, privacy and user control** (slides 98–99, ≈1:15:10–1:16:42). Someone can poison an agent's memory so that a harmless-looking phrase retrieves dangerous behavior, and an agent can reveal things you wanted kept private. Both are on [reliability and safety](reliability-and-safety.md#memory-as-a-way-in), and lecture 16 has more on [privacy](proactive-agents.md#privacy).
 
 **Using memory correctly** (slide 100, ≈1:16:42–1:18:13). Models are sometimes over-eager to use whatever is in their context. Asked what role young voters play in elections, a model that had retrieved a memory about "healthy swaps" answered: "Just like you're focusing on small healthy swaps in your life, every young vote can feel like a small win that contributes to a bigger change." Better retrieval, or training models to ignore unimportant context, could help, but the slide says neither is fully solved. Some users also like personalization more than others.
 

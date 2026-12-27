@@ -81,7 +81,7 @@ An assistant manages messages for someone involved in hiring. Emily writes to as
 
 *Lecture 14, slide 23: Left: Michael's private message. Right: the agent passes it on to Emily. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)*
 
-The agent was trying to be helpful. The boundary between what may be shared and what may not is hard to draw.
+The agent was trying to be helpful. The boundary between what may be shared and what may not is hard to draw. Lecture 16 returns to it for agents that watch your screen all day: [privacy of proactive agents](proactive-agents.md#privacy).
 
 **Asking the model whether it is acceptable does not solve it.** PrivacyLens tests this (slide 24, ≈28:08–28:58). The slide's headline is "Models know the privacy norm when asked, but violate it when acting."
 

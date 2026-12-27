@@ -94,6 +94,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 13 | `raw/images/13-llm-as-judge/` | 38 of 88 pages of `lecture15.pdf` |
 | 14 | `raw/images/14-agent-safety/` | 42 of 64 pages of `lecture17.pdf` |
 | 15 | `raw/images/15-coding-agents/` | 43 of 84 pages of `lecture18.pdf` |
+| 16 | `raw/images/16-proactive-agents/` | 32 of 59 pages of `lecture19.pdf` |
 | 90, guest: Terminal-Bench | `raw/images/90-guest-terminal-bench/` | 18 of 64 pages of `lecture10.pdf` |
 
 ## Rebuilding

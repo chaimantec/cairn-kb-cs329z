@@ -28,6 +28,7 @@ every build follows, and each lesson in general form, are in
 | 13 | [Run 11](#run-11--lecture-13-language-models-as-judges-started-2026-12-27) |
 | 14 | [Run 12](#run-12--lecture-14-agent-safety-started-2026-12-27) |
 | 15 | [Run 13](#run-13--lecture-15-coding-agents-started-2026-12-27) |
+| 16 | [Run 14](#run-14--lecture-16-proactive-agents-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -392,4 +393,37 @@ written in full in the wiki.
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. GitHub math check in six parallel shards; it
       found nine formulas in the slide file (`$` straight after `@`, `[MASK]_w`, an operator with a subscript), and does not accept a formula
       directly after `[` in a link
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 14 — lecture 16, proactive agents (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–13: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `qGPH0rxoBwE`, deck `lecture19.pdf` (59 pages; the site counts guest sessions and the fireside chat). Lecturer Diyi Yang, "Yang" on
+the pages. This is the last numbered lecture.
+
+- [x] raw/slides/16-proactive-agents.md — 59 pages transcribed from page images by four Sonnet readers in parallel. Half of the pages print a
+      number, always the page number. No licence stated. Each section compared with its own page and its neighbours by script (slides 23, 28
+      and 31 have no text layer). Slide 32's event list is a formula on the slide and a table in the file, because its file names do not
+      survive GitHub's math
+- [x] Figure audit by four independent Sonnet readers, 48 slides, close-ups of nearly all the charts, diagrams and tables; each started as soon as its
+      part was transcribed. Three slides corrected: 4 (number of icons, seen by the main session and missed by the auditor), 11 (an unreadable
+      calendar entry given as read), 12 (small $p^{\ast}$); wording made more exact on 24, 28, 46 and 53. Slides 4, 8, 12, 28, 36, 37, 48, 50
+      and 55 also looked at by the main session
+- [x] raw/transcripts/16-proactive-agents.md — 49 changes, 6 of them only adding speaker labels; checked against `original/`: 80 marks identical, same
+      numbers, paragraph word ratios within 3% of 1 except 36:45, which gained an editor's note. Restored, among others: GOMS, GUM ("GM"), RAG, Diyi,
+      propositions ("prepositions", three times), calibration ("collaboration"), proactivity ("productivity"), outbox ("odd box", "outer box"),
+      wake ("weaken", "recap"), perception ("perceptron"), "side by side" ("set by set"), "run writes back" ("red spec"), scope ("score"), consent
+      ("constant"), agentic ("genetic"), "letting it" ("lighting to"). Note: "scoring trick", probably "trace" (36:45). Left as captioned: "more
+      than color" (7:58), "[? CTR ?]" (36:45), "[? banker ?]" (26:40), "Triggers and standing" (30:30)
+- [x] raw/images/16-proactive-agents/ — 32 slides rendered, 3.6 MB. Left out: title, dividers and text slides (1–3, 5, 6, 14, 15, 21, 29, 30, 39, 40, 44,
+      51, 57, 59), tables transcribed exactly (13, 22, 32, 43, 45, 54), screenshots of a recipe page and a video (23, 31), a quoted message (53),
+      and product icons and an illustration (4, 58)
+- [x] wiki/16-proactive-agents.md
+- [x] Topic pages: four new (proactive agents, always-on agents, learning the user, when to interrupt); six older pages got links
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Flagged on the pages because slide and speech differ, or the slide does not bear them out: the "green baseline" (grey on slide 8); a
+      calibration curve that "stays" under-confident (not at 0.9); LongNAP's 39.4% (about 37% from the rounded bars); several hundred or more than
+      1,000 people recorded; two times to first token on slide 55. The person in slide 53's screenshot is not named on the wiki page
+- [x] verify_kb.py clean, review section read; links, anchors, quotations and timestamps checked by script. GitHub math check over all files in six
+      parallel shards beside verify_kb.py: 8 seconds in all
 - [x] Commit and push; section written to BUILD_LOG.md
