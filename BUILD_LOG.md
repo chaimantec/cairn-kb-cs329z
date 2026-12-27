@@ -22,6 +22,7 @@ every build follows, and each lesson in general form, are in
 | 7 | [Run 4](#run-4--lecture-7-agent-memory-architectures-started-2026-12-27) |
 | 8 | [Run 5](#run-5--lecture-8-multi-agent-systems-started-2026-12-27) |
 | 9 | [Run 6](#run-6--lecture-9-optimization-started-2026-12-27) |
+| 10 | [Run 8](#run-8--lecture-10-what-data-do-agents-need-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -197,5 +198,35 @@ Video `7GW-9ug2nvw`, deck `lecture10.pdf` (64 pages). The session has no lecture
 - [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
 - [x] Claims flagged on the pages because the slide does not bear them out: "7M+ benchmark runs" (the chart counts reported
       downloads); "64 model cards" (the visible grid has 62 columns, 56 with Terminal-Bench). Other printed slips are at the top of the slide file
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 8 — lecture 10, what data do agents need (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–7: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `HbgZFwWj4vY`, deck `lecture11.pdf` (75 pages; the site counts the guest session). Lecturer John Yang, always written in full in
+the wiki because earlier pages call Diyi Yang "Yang".
+
+- [x] raw/slides/10-data-for-agents.md — 75 pages transcribed from page images by three Sonnet readers in parallel. No printed
+      numbers, slide = page. No licence stated. Each section compared with its own page and its neighbours by script
+- [x] Figure audit by three independent Sonnet readers, 58 slides, close-ups of dense charts, tables and diagrams: no wrong number, series,
+      arrow or table cell. Three small wording differences corrected (35, 44, 63). Slides 45, 64 and 73 also compared by the main session
+- [x] raw/transcripts/10-data-for-agents.md — 66 changes, about half of them speaker labels; checked against `original/`: 109 marks identical;
+      "one-on-one" became ML 101, and the other numbers added are in editor's notes; paragraph word ratios inside the band except 13:23
+      (1.16), which gained a label and a note. Restored: Diyi, GDPval, Common Crawl ("crumb and crawl"), WebShop, Chris Manning ("banning"),
+      WallStreetBets, reward hacking ("what we're hacking"), "in two lectures", buggy commit ("comet"), VLM, 32B ("32-bit"), FAIR, Claude
+      Opus 4.6 ("Cloud"), mini-swe-agent ("mini suite agent"). ProgramBench and Muse Code were confirmed in lecture 18's deck. Three
+      editor's notes: "cartridges and models" (13:23), "TAU-bench tree" (1:13:04), "open agent paper" (1:23:02)
+- [x] raw/images/10-data-for-agents/ — 45 slides rendered, 5.4 MB. Left out: title, roadmap, plan and list slides (1–3, 11, 20, 59, 75), dividers
+      (4, 12, 19, 21, 29, 38, 46, 52, 58), and tables, code and article text transcribed exactly (9, 27, 28, 34, 41, 42, 47, 60, 63, 67, 69,
+      71, 72, 74)
+- [x] wiki/10-data-for-agents.md
+- [x] Topic pages: four new (trajectories and environments, collecting agent trajectories, building training environments, what agent data
+      teaches by accident); eight older pages got links, and `reliability-and-safety` a paragraph on reward hacking learned in training
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Claims flagged on the pages because slide and speech differ: AgentTrek's filtering (speech, unsure, says little; slides 33 and 42 show a
+      judge); its website coverage (praised, but third in slide 34's table); "up to 53%" outside SWE-bench (slide 66's chart has 56 and 55);
+      five out-of-domain gains for SWE-RL (slide 72 shows a tie on library use); the rise and fall of SFT with more data (not on slide 72);
+      slide 68's source line. Slides 64, 66, 68 and 74 were not discussed, and the pages say so. Other printed slips are at the top of the slide file
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script
 - [x] Commit and push; section written to BUILD_LOG.md

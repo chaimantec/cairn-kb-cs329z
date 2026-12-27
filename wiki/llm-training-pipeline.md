@@ -1,6 +1,6 @@
 # The LLM training pipeline
 
-**Covered in:** [lecture 2](02-llms-for-builders.md), 35:57–52:07. Slide numbers are lecture 2's. Fine-tuning, reinforcement learning and distillation *for agents* are in lecture 9: see [weight optimization](weight-optimization.md).
+**Covered in:** [lecture 2](02-llms-for-builders.md), 35:57–52:07. Slide numbers are lecture 2's. Fine-tuning, reinforcement learning and distillation *for agents* are in lecture 9: see [weight optimization](weight-optimization.md). What data agents are trained on is lecture 10's subject: see [trajectories and environments](trajectories-and-environments.md).
 
 A model is trained in stages. From pretraining to midtraining, what changes is mostly the mix of data; post-training also brings in other methods, such as reinforcement learning. Asked where the line falls, Ryan calls it a matter of "vibes" and passes on how people have described it to him: in pretraining you do not really know what is in your data, in midtraining you have some sense of it, and in post-training you know exactly what you are training on (≈52:07).
 
@@ -84,7 +84,7 @@ The evidence shown is a comparison between a model with domain data mixed into p
 
 ## Training for agents: SWE-smith
 
-Agents need environments, not just text. SWE-smith makes them from GitHub repositories (slide 117, ≈47:24). An agent tries to install the repository and run its tests; a developer writes a Dockerfile from that; then bugs are introduced automatically, for instance by editing functions or having an LLM undo a pull request. Each bug comes with a generated issue description and failing tests, so success can be verified.
+Agents need environments, not just text. SWE-smith makes them from GitHub repositories (slide 117, ≈47:24). An agent tries to install the repository and run its tests; a developer writes a Dockerfile from that; then bugs are introduced automatically, for instance by editing functions or having an LLM undo a pull request. Each bug comes with a generated issue description and failing tests, so success can be verified. Lecture 10, by one of its authors, explains how the bugs are made and what they cost: see [building environments](building-training-environments.md#breaking-working-code-swe-smith).
 
 ![Slide 117 — Agent-Specific Training (E.g. SWE-Smith)](../raw/images/02-llms-for-builders/slide-117.jpg)
 

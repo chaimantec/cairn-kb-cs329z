@@ -1,6 +1,6 @@
 # Weight optimization: fine-tuning, reinforcement learning and distillation
 
-**Covered in:** [lecture 9](09-optimization.md), 51:21–1:15:24. Slide numbers are lecture 9's. How PPO and GRPO compute their updates is on [PPO and GRPO](ppo-and-grpo.md). For the whole training pipeline of a language model, see [lecture 2's page](llm-training-pipeline.md). For the alternative that leaves the weights alone, see [prompt optimization](prompt-optimization.md).
+**Covered in:** [lecture 9](09-optimization.md), 51:21–1:15:24. Slide numbers are lecture 9's. How PPO and GRPO compute their updates is on [PPO and GRPO](ppo-and-grpo.md). For the whole training pipeline of a language model, see [lecture 2's page](llm-training-pipeline.md). For the alternative that leaves the weights alone, see [prompt optimization](prompt-optimization.md). Where the training data comes from is on [collecting trajectories](collecting-agent-trajectories.md) and [building environments](building-training-environments.md), and what can go wrong with it on [what agent data teaches by accident](what-agent-data-teaches.md).
 
 Weight optimization changes the model itself. The lecture covers three ways to do it for agents. They differ in who produces the attempts the model learns from, and in how much it is told about each attempt (slides 99 and 104, ≈1:11:32–1:14:37):
 
@@ -23,7 +23,7 @@ One recorded run shows what such data looks like (slide 75, ≈52:54–53:41). T
 **OpenThoughts-Agent** (Raoof et al., 2026) builds its training set in six stages: collect tasks, mix them, filter them, generate runs with a chosen teacher, filter the runs, and arrive at a final recipe (slide 76, ≈54:28–55:14). Two of its findings stand out:
 
 - The authors do not always check that the teacher was right. They rely on very capable teachers (≈53:41).
-- The best model is not always the best teacher. If the teacher is far more capable than the student, the student may not be able to learn from it, so choose one closer to the student's level (≈54:28–55:14).
+- The best model is not always the best teacher. If the teacher is far more capable than the student, the student may not be able to learn from it, so choose one closer to the student's level (≈54:28–55:14). Lecture 10 has the [scores for five teachers](what-agent-data-teaches.md#too-much-of-a-good-thing).
 
 ![Slide 76 — OpenThoughts-Agent](../raw/images/09-optimization/slide-76.jpg)
 

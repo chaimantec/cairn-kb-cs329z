@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–9 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–10 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Lectures 1–9 and the Terminal-Bench guest lecture are covered in this knowledg
 | Oct 19 | [Multi-agent systems](08-multi-agent-systems.md) | [08](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | [video](https://youtu.be/TlX_ft_PQIM) |
 | Oct 21 | [Optimization](09-optimization.md) | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
 | Oct 26 | [Guest: Ryan Marten and Alex Shaw on Terminal-Bench](90-guest-terminal-bench.md) | [10](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [video](https://youtu.be/7GW-9ug2nvw) |
-| Oct 28 | What data do agents need? | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
+| Oct 28 | [What data do agents need?](10-data-for-agents.md) | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
 | Nov 2 | Data selection and quality | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
 | Nov 4 | Evaluation fundamentals and benchmark design | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
 | Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
@@ -79,4 +79,5 @@ Lectures 1–9 and the Terminal-Bench guest lecture are covered in this knowledg
 - **Lecture 7:** Sumers et al., [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427); Packer et al., [MemGPT](https://arxiv.org/abs/2310.08560); Park et al., [Generative Agents](https://arxiv.org/abs/2304.03442).
 - **Lecture 8:** Wu et al., [AutoGen](https://arxiv.org/abs/2308.08155); Cemri et al., [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657); Kim et al., [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296).
 - **Lecture 9:** Agrawal et al., [GEPA](https://arxiv.org/abs/2507.19457); Opsahl-Ong et al., [Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs](https://arxiv.org/abs/2406.11695) (MIPRO); Shao et al., [DeepSeekMath](https://arxiv.org/abs/2402.03300) (GRPO).
+- **Lecture 10:** Shankar, [Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/). Additional: Tan et al., [Large Language Models for Data Annotation and Synthesis: A Survey](https://aclanthology.org/2024.emnlp-main.54/).
 - **Terminal-Bench guest lecture:** the [Terminal-Bench project site](https://www.tbench.ai/); Merrill et al., [Terminal-Bench](https://arxiv.org/abs/2601.11868).

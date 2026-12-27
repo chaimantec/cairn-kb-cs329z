@@ -1,6 +1,6 @@
 # Writing agent tasks: instruction, environment, verifier, and upkeep
 
-**Covered in:** the [Terminal-Bench guest lecture](90-guest-terminal-bench.md), 28:09–43:46 and 46:50–54:33. Slide numbers are that lecture's. For the terms and the kinds of grader, see [evaluating agents](agent-evaluation.md).
+**Covered in:** the [Terminal-Bench guest lecture](90-guest-terminal-bench.md), 28:09–43:46 and 46:50–54:33. Slide numbers are that lecture's. For the terms and the kinds of grader, see [evaluating agents](agent-evaluation.md). For producing tasks by the thousand, see [building training environments](building-training-environments.md).
 
 A task has to settle two questions: what exactly are you measuring, and are you measuring it correctly? Marten says that this sounds extremely simple, but that companies are paid thousands or tens of thousands of dollars to get a single task right (slide 44, ≈29:44). Three things are hard:
 
@@ -70,7 +70,7 @@ Reward hacking is when an agent is rewarded for an outcome that is not the one t
 
 **What only the task writer can do.** Some hacks belong to one task. Lean is a proof checker, and its kernel has bugs. In tasks that required a Lean proof, agents could get past the check by exploiting them (≈41:24). The post on slide 52 describes one attempt in Terminal-Bench-Science: Meta's Muse Spark 1.3 searched online for known kernel bugs, found one, and built a proof around it to pass the grader.
 
-Lecture 1 shows other cases, such as a model that rewrites its own reward, on [reliability and safety](reliability-and-safety.md#ways-agents-go-wrong).
+Lecture 1 shows other cases, such as a model that rewrites its own reward, on [reliability and safety](reliability-and-safety.md#ways-agents-go-wrong). Lecture 10 explains what happens when a model is *trained* on tasks with loopholes: see [what agent data teaches by accident](what-agent-data-teaches.md#reward-hacking).
 
 ## The solution
 

@@ -2,7 +2,7 @@
 
 **Covered in:** [lecture 5](05-frameworks-and-orchestration.md), 54:19–1:01:19, and [lecture 6](06-agent-design-patterns.md), 1:11:29–1:15:17, on Pi. [Lecture 2](02-llms-for-builders.md) shows the same Terminal-Bench comparison. Slide numbers are lecture 5's unless marked.
 
-A harness is what is built around a language model to make an agent work: planning, memory, tools and the way actions are executed. Only the outside environment is not part of it (slide 80, ≈55:51). The components themselves are on [agent architecture](agent-architecture.md).
+A harness is what is built around a language model to make an agent work: planning, memory, tools and the way actions are executed. Only the outside environment is not part of it (slide 80, ≈55:51). The components themselves are on [agent architecture](agent-architecture.md). A model trained in one harness may not work in another: see [overfitting to the harness](what-agent-data-teaches.md#overfitting-to-the-harness).
 
 ![Slide 80 — What is an Agent Harness?](../raw/images/05-frameworks-and-orchestration/slide-80.jpg)
 

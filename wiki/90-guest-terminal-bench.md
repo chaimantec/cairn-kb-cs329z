@@ -8,7 +8,7 @@
 
 Two creators of Terminal-Bench explain why evaluation is becoming the main work of building software, and how to do it well for agents. Shaw gives the argument: programs used to be written as rules that you could read, and now they are increasingly learned or generated, so you find out what they do by testing them. Marten then turns this into practice, with Terminal-Bench as the example benchmark and Harbor as the framework for building others.
 
-The recording has no lecture number, because the course numbers only its own lectures. The site's file for it is `lecture10.pdf`, but the video called "Lecture 10" is another one. Slide N here is page N of that PDF. The captions do not say which of the two is talking, so a few answers below are credited to "the speakers".
+The recording has no lecture number, because the course numbers only its own lectures. The site's file for it is `lecture10.pdf`, but the video called "Lecture 10" is [another one](10-data-for-agents.md). Slide N here is page N of that PDF. The captions do not say which of the two is talking, so a few answers below are credited to "the speakers".
 
 ## From writing rules to checking outputs
 
