@@ -2,6 +2,8 @@
 
 **Covered in:** [lecture 10](10-data-for-agents.md), 13:23–14:11 and 1:15:23–1:23:50. Slide numbers are lecture 10's. For how to prevent reward hacking when writing a task, see [writing agent tasks](writing-agent-tasks.md#reward-hacking). For more ways in which agents misbehave, see [reliability and safety](reliability-and-safety.md).
 
+Lecture 11 returns to reward hacking with a list of [seven shortcuts and a remedy](selecting-trajectories.md#successes-that-are-cheats-the-verification-horizon).
+
 A model learns whatever its training data rewards, not what you meant. This section of the lecture was rushed. Passages marked "slides only" were not discussed in the recording.
 
 ## Reward hacking

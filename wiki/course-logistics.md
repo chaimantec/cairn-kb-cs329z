@@ -1,6 +1,6 @@
 # Course logistics, project and schedule
 
-**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–8. The site says that dates may change, so check it for anything current.
+**Sources:** the course site's [home](https://cs329z.stanford.edu/), [logistics](https://web.stanford.edu/class/cs329z/logistics.html) and [project](https://web.stanford.edu/class/cs329z/project.html) pages as fetched on December 26, 2026, [lecture 1](01-intro-to-agentic-systems.md) (0:05–5:27), [lecture 3](03-retrieval-augmented-generation.md) (0:05–5:32), and the announcement slides of lectures 4–8 and 11. The site says that dates may change, so check it for anything current.
 
 CS329Z, *Engineering AI Agents*, is a 3-unit Stanford course, taught in Autumn 2026 by Diyi Yang, Michael Ryan and John Yang, with teaching assistants Owen Queen, Anusheh Chaudry, Shreyas Sharma and Houjun Liu. It met Mondays and Wednesdays, 1:30–2:50 p.m. The prerequisite is any of CS224N, CS224U, CS224V or CS336, or an equivalent background in natural language processing.
 
@@ -19,7 +19,7 @@ The description is worth quoting for what the course is about: students learn "h
 ## Homework
 
 - **HW1, Build an Agentic Harness** ([code](https://github.com/cs329z/assignment1-harness), released October 5, due October 30). Build a company's internal AI assistant with no agent framework: a chat-completion call and your own code. It starts with pipelines that retrieve and reason over an email archive and grows into a harness with tools, a terminal, memory and a human in the loop. Lecture 2's [context engineering](context-engineering.md), lecture 3's retrieval material, and lecture 5's comparison of [agent harnesses](agent-harnesses.md) lead into it.
-- **HW2, Evaluate an Agent** ([code](https://github.com/cs329z/assignment2-harness), released November 1). Design an evaluation suite for a given agent, with code-based graders, at least one LLM judge, tasks described by request, environment, stopping criteria and scorer, and an error analysis. The [Terminal-Bench guest lecture](90-guest-terminal-bench.md) was meant to lead into it, and it builds on parts of [Harbor](terminal-bench-and-harbor.md#harbor).
+- **HW2, Evaluate an Agent** ([code](https://github.com/cs329z/assignment2-harness), released November 1; lecture 11's slide 2 gives November 23 for the task and December 2 for the peer reviews). Design an evaluation suite for a given agent, with code-based graders, at least one LLM judge, tasks described by request, environment, stopping criteria and scorer, and an error analysis. The [Terminal-Bench guest lecture](90-guest-terminal-bench.md) was meant to lead into it, and it builds on parts of [Harbor](terminal-bench-and-harbor.md#harbor).
 
 Each homework is followed by a closed-book quiz on your own design decisions. This knowledge base does not contain the assignments or solutions to them.
 
@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–10 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–11 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Lectures 1–10 and the Terminal-Bench guest lecture are covered in this knowled
 | Oct 21 | [Optimization](09-optimization.md) | [09](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [video](https://youtu.be/e_m99aR7_3Q) |
 | Oct 26 | [Guest: Ryan Marten and Alex Shaw on Terminal-Bench](90-guest-terminal-bench.md) | [10](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [video](https://youtu.be/7GW-9ug2nvw) |
 | Oct 28 | [What data do agents need?](10-data-for-agents.md) | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
-| Nov 2 | Data selection and quality | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
+| Nov 2 | [Data selection and quality](11-data-selection-and-quality.md) | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
 | Nov 4 | Evaluation fundamentals and benchmark design | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
 | Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
 | Nov 11 | LLM-as-judge and evaluation infrastructure | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
@@ -80,4 +80,5 @@ Lectures 1–10 and the Terminal-Bench guest lecture are covered in this knowled
 - **Lecture 8:** Wu et al., [AutoGen](https://arxiv.org/abs/2308.08155); Cemri et al., [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657); Kim et al., [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296).
 - **Lecture 9:** Agrawal et al., [GEPA](https://arxiv.org/abs/2507.19457); Opsahl-Ong et al., [Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs](https://arxiv.org/abs/2406.11695) (MIPRO); Shao et al., [DeepSeekMath](https://arxiv.org/abs/2402.03300) (GRPO).
 - **Lecture 10:** Shankar, [Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/). Additional: Tan et al., [Large Language Models for Data Annotation and Synthesis: A Survey](https://aclanthology.org/2024.emnlp-main.54/).
+- **Lecture 11:** Yang et al., [SWE-smith](https://arxiv.org/abs/2504.21798); Shankar et al., [Who Validates the Validators?](https://arxiv.org/abs/2404.12272) Additional: Zhou et al., [LIMA](https://arxiv.org/abs/2305.11206).
 - **Terminal-Bench guest lecture:** the [Terminal-Bench project site](https://www.tbench.ai/); Merrill et al., [Terminal-Bench](https://arxiv.org/abs/2601.11868).

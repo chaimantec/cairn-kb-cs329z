@@ -83,5 +83,6 @@ Marten's reason for working on the first is that automated offline evaluations g
 - [Evaluating tool use](evaluating-tool-use.md): BFCL, ToolBench and τ-bench, and the difference between passing once and passing every time.
 - [Evaluating agent memory](evaluating-agent-memory.md): what a memory benchmark needs, with four examples.
 - [Reliability and safety](reliability-and-safety.md): what an accuracy score leaves out.
+- [Broken tasks in SWE-bench](selecting-training-tasks.md#broken-tasks-swe-bench-verified): how a survey of tasks led to SWE-bench Verified.
 - [What agent data teaches by accident](what-agent-data-teaches.md#remembering-the-answers): benchmarks that models have memorized or recognized.
 - [Optimization](09-optimization.md#when-to-optimize): using an evaluation to improve prompts or weights.

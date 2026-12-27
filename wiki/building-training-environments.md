@@ -1,6 +1,6 @@
 # Building training environments: mined, synthesized and simulated
 
-**Covered in:** [lecture 10](10-data-for-agents.md), 38:05–41:09, 47:20–48:08 and 1:04:29–1:15:23. Slide numbers are lecture 10's. What an environment consists of is on [trajectories and environments](trajectories-and-environments.md). How to write a single good task by hand is on [writing agent tasks](writing-agent-tasks.md).
+**Covered in:** [lecture 10](10-data-for-agents.md), 38:05–41:09, 47:20–48:08 and 1:04:29–1:15:23. Slide numbers are lecture 10's. What an environment consists of is on [trajectories and environments](trajectories-and-environments.md). How to write a single good task by hand is on [writing agent tasks](writing-agent-tasks.md), and which tasks to keep on [selecting training tasks](selecting-training-tasks.md).
 
 Training by reinforcement learning needs many tasks, each with a place to work and a check that can be trusted. The lecture covers four ways to get them at scale: mine them, break working software, simulate the systems and users involved, or let a model play the environment.
 

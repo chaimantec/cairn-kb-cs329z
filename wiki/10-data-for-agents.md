@@ -6,7 +6,7 @@
 [slide text](../raw/slides/10-data-for-agents.md) ·
 [transcript](../raw/transcripts/10-data-for-agents.md)
 
-The first half of the course treated the language model as fixed and improved the system around it. This lecture turns to the model itself, with data as the main lever. It explains what "agent data" is, goes through more than a dozen projects that produce it at scale, and ends with what such data can teach a model by accident. The next lecture is about choosing which data to train on.
+The first half of the course treated the language model as fixed and improved the system around it. This lecture turns to the model itself, with data as the main lever. It explains what "agent data" is, goes through more than a dozen projects that produce it at scale, and ends with what such data can teach a model by accident. [Lecture 11](11-data-selection-and-quality.md) is about choosing which data to train on.
 
 The site's file for this lecture is `lecture11.pdf`, because the site counts guest sessions. Slide N here is page N of that PDF. "John Yang" is written out on these pages, since lectures 1, 3 and 4 are by Diyi Yang.
 

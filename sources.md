@@ -19,7 +19,7 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 | [lecture09.pdf](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | Optimization | [yes](raw/slides/09-optimization.md) |
 | [lecture10.pdf](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | Guest: Terminal-Bench | [yes](raw/slides/90-guest-terminal-bench.md) |
 | [lecture11.pdf](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | What data do agents need? | [yes](raw/slides/10-data-for-agents.md) |
-| [lecture12.pdf](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | Data selection and quality | no |
+| [lecture12.pdf](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | Data selection and quality | [yes](raw/slides/11-data-selection-and-quality.md) |
 | [lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | Evaluation fundamentals and benchmark design | no |
 | [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | LLM-as-judge and evaluation infrastructure | no |
 | [lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | Agent safety and guardrails | no |
@@ -47,4 +47,5 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 - Lecture 8: <https://www.youtube.com/watch?v=TlX_ft_PQIM>
 - Lecture 9: <https://www.youtube.com/watch?v=e_m99aR7_3Q>
 - Lecture 10: <https://www.youtube.com/watch?v=HbgZFwWj4vY>
+- Lecture 11: <https://www.youtube.com/watch?v=y2cwbmOy12U>
 - Terminal-Bench guest lecture: <https://www.youtube.com/watch?v=7GW-9ug2nvw>

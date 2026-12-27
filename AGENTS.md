@@ -89,6 +89,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 8 | `raw/images/08-multi-agent-systems/` | 43 of 92 pages of `lecture08.pdf` |
 | 9 | `raw/images/09-optimization/` | 48 of 125 pages of `lecture09.pdf` |
 | 10 | `raw/images/10-data-for-agents/` | 45 of 75 pages of `lecture11.pdf` |
+| 11 | `raw/images/11-data-selection-and-quality/` | 44 of 70 pages of `lecture12.pdf` |
 | 90, guest: Terminal-Bench | `raw/images/90-guest-terminal-bench/` | 18 of 64 pages of `lecture10.pdf` |
 
 ## Rebuilding

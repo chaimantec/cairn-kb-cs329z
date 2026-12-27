@@ -12,7 +12,7 @@ Weight optimization changes the model itself. The lecture covers three ways to d
 
 ## Supervised fine-tuning: learn from a teacher's runs
 
-SFT uses the [cross-entropy loss](llm-training-pipeline.md#the-loss) from lecture 2: raise the probability of each token in a target output (slides 72–73, ≈51:21–52:54). For agents, the target is everything a teacher model did to complete a task (slide 74, ≈52:08–53:41). Run the teacher on many tasks in varied environments, keep the successful runs, and fine-tune the student on them.
+SFT uses the [cross-entropy loss](llm-training-pipeline.md#the-loss) from lecture 2: raise the probability of each token in a target output (slides 72–73, ≈51:21–52:54). For agents, the target is everything a teacher model did to complete a task (slide 74, ≈52:08–53:41). Run the teacher on many tasks in varied environments, keep the successful runs, and fine-tune the student on them. Lecture 11 asks whether success is the right rule: see [selecting trajectories](selecting-trajectories.md).
 
 ![Slide 74 — SFT For Agents](../raw/images/09-optimization/slide-74.jpg)
 

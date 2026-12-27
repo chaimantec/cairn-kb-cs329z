@@ -23,6 +23,7 @@ every build follows, and each lesson in general form, are in
 | 8 | [Run 5](#run-5--lecture-8-multi-agent-systems-started-2026-12-27) |
 | 9 | [Run 6](#run-6--lecture-9-optimization-started-2026-12-27) |
 | 10 | [Run 8](#run-8--lecture-10-what-data-do-agents-need-started-2026-12-27) |
+| 11 | [Run 9](#run-9--lecture-11-data-selection-and-quality-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -228,5 +229,33 @@ the wiki because earlier pages call Diyi Yang "Yang".
       judge); its website coverage (praised, but third in slide 34's table); "up to 53%" outside SWE-bench (slide 66's chart has 56 and 55);
       five out-of-domain gains for SWE-RL (slide 72 shows a tie on library use); the rise and fall of SFT with more data (not on slide 72);
       slide 68's source line. Slides 64, 66, 68 and 74 were not discussed, and the pages say so. Other printed slips are at the top of the slide file
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 9 — lecture 11, data selection and quality (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–8: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `y2cwbmOy12U`, deck `lecture12.pdf` (70 pages; the site counts the guest session). Lecturer John Yang, always written in full in
+the wiki because earlier pages call Diyi Yang "Yang".
+
+- [x] raw/slides/11-data-selection-and-quality.md — 70 pages transcribed from page images by three Sonnet readers in parallel. No printed
+      numbers, slide = page. No licence stated. Each section compared with its own page and its neighbours by script
+- [x] Figure audit by three independent Sonnet readers, 57 slides, close-ups of 26: no wrong number, series, arrow or table cell. The
+      descriptions of two curves were corrected (37: when the model falls back below the verifier; 40: when the clean score starts to fall)
+- [x] raw/transcripts/11-data-selection-and-quality.md — 29 changes, 8 of them speaker labels; checked against `original/`: 97 marks
+      identical, same numbers, all paragraph word ratios inside the band. Restored: LIMA (captioned "LIMI" at 13:09, where the dialogue paper
+      is meant), "bias by" ("buy a spy"), Git history ("get history"), Fleiss' kappa, MiMo, HumanEval ("human eval"), Terminal-Bench 1, reward
+      hacking ("work hacking"), cheats ("sheets"), CLIP, agentic ("aging"), confirmation ("conformation"). At 41:05 a sentence break was moved:
+      "coding benchmarks today. WebArena is". No editor's notes
+- [x] raw/images/11-data-selection-and-quality/ — 44 slides rendered, 3.8 MB. Left out: title, announcements, recap and plan (1–4), dividers
+      (5, 13, 35, 51), and tables, code and boxes of text transcribed exactly (7, 10, 12, 15, 16, 18, 21, 32, 38, 39, 41, 47, 57, 58, 60, 62, 64, 69)
+- [x] wiki/11-data-selection-and-quality.md
+- [x] Topic pages: three new (selecting training tasks, selecting trajectories, more data or better data); nine older pages got links
+- [x] course-logistics.md (also HW2's due dates from slide 2), sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Claims flagged on the pages because slide and speech differ, or the slide does not bear them out: DAPO (speech: rewriting prompts; slide
+      27: dynamic sampling); "performance goes down" once cheating is removed (true of the raw pass rate only, slide 41); "Shortcuts pay off"
+      (five of seven go with a lower pass rate, slide 39); LIMI as a case for specialized models (not on the slides); WebRL's 4.8% start
+      (slide 33's curve starts at about 20%); 4 or 5 repositories (slides 66, 67). AgentRefine and slide 68 were not discussed, Orchard only
+      summarized, and the pages say so. Other printed slips are at the top of the slide file
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script
 - [x] Commit and push; section written to BUILD_LOG.md

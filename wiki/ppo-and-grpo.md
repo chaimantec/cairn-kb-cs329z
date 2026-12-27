@@ -49,7 +49,7 @@ The advantage is a z-score (slide 92, ≈1:03:45–1:04:32):
 
 $$\hat{A}_{i,t} = \frac{R_i - \mathrm{mean}(\lbrace R_1, \ldots, R_G \rbrace)}{\mathrm{std}(\lbrace R_1, \ldots, R_G \rbrace)}$$
 
-Here $G$ is the number of outputs in the group and $R_i$ is the reward of output $i$. The value is the same for every token $t$ of that output. For example, take a coding task with ten unit tests, where the group passes four on average. An output that passes seven gets a positive advantage: how many standard deviations it is above the mean.
+Here $G$ is the number of outputs in the group and $R_i$ is the reward of output $i$. The value is the same for every token $t$ of that output. For example, take a coding task with ten unit tests, where the group passes four on average. An output that passes seven gets a positive advantage: how many standard deviations it is above the mean. If all outputs get the same reward, the advantage is zero and nothing is learned, which is why the [choice of tasks](selecting-training-tasks.md#learnable-the-model-must-sometimes-succeed) matters (lecture 11).
 
 ![Slide 92 — GRPO: Advantage Calculation](../raw/images/09-optimization/slide-92.jpg)
 

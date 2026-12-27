@@ -90,4 +90,4 @@ Agents need environments, not just text. SWE-smith makes them from GitHub reposi
 
 *Lecture 2, slide 117: From a real repository to coding tasks with tests that can verify the fix. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
-Training on solutions to these tasks brought SWE-agent-LM-32B to 40.2% on SWE-bench Verified with about 5,000 training examples (slide 118). Ryan thinks that the underlying Qwen 2.5 32B model started at "around like 9% or something like that" (≈48:13).
+Training on solutions to these tasks brought SWE-agent-LM-32B to 40.2% on SWE-bench Verified with about 5,000 training examples (slide 118). Ryan thinks that the underlying Qwen 2.5 32B model started at "around like 9% or something like that" (≈48:13). Lecture 11 shows how the result depends on the [number of repositories](more-or-better-data.md#swe-smith-many-repositories-or-one).

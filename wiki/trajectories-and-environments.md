@@ -1,6 +1,6 @@
 # Trajectories and environments: the two kinds of agent data
 
-**Covered in:** [lecture 10](10-data-for-agents.md), 7:10–10:15 and 14:11–23:27. Slide numbers are lecture 10's. How such data is made is on [collecting trajectories](collecting-agent-trajectories.md) and [building environments](building-training-environments.md).
+**Covered in:** [lecture 10](10-data-for-agents.md), 7:10–10:15 and 14:11–23:27. Slide numbers are lecture 10's. How such data is made is on [collecting trajectories](collecting-agent-trajectories.md) and [building environments](building-training-environments.md), and which of it to keep on [selecting tasks](selecting-training-tasks.md) and [selecting trajectories](selecting-trajectories.md).
 
 ## Where agent data fits in training
 

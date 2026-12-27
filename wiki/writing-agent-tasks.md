@@ -93,6 +93,8 @@ Tasks are complex pieces of software, so expect bugs (≈46:50–47:36). Before 
 - **Cheat agents** try to break it.
 - **An agent judge on the trajectories** reads those runs for signs that the task is broken.
 
+Lecture 11 shows similar checks run automatically on tens of thousands of training tasks: see [checking without people](selecting-training-tasks.md#checking-without-people).
+
 ## Fixing tasks after release
 
 Use turns up problems that checks miss: flaky tasks, infrastructure noise, and new behavior from new models (slide 60, ≈50:40–52:12). Two of these grow as models improve. They find new reward hacks, and they reach correct solutions that the verifier does not accept, where earlier models had failed long before that point.
