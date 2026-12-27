@@ -31,6 +31,8 @@ learn how to learn."
 
 *Lecture 1, slide 15: Left: task time, where the error bars overlap. Right: quiz score, clearly lower with AI. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
+[Learning with AI](learning-with-ai.md) sets these studies beside Andrew Ng's view that chatbots are "terrible for learning".
+
 ## A short history of agents
 
 **Before 1990.** "Agent" comes from the Latin *agens*, "one who acts". (Slides 19–20 date it to the late 15th century;

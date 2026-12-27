@@ -10,7 +10,7 @@ This repository is a study aid compiled from **CS329Z — Engineering AI Agents*
 
 - `raw/transcripts/`: the published captions of the lecture videos on YouTube, regrouped into timestamped paragraphs. The files directly in the folder are lightly edited; `original/` is unedited.
 - `raw/slides/`: a slide-by-slide transcription of seventeen lecture decks, with figures described in prose.
-- `raw/images/`: renders of 633 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
+- `raw/images/`: renders of 665 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
   - `01-intro-to-agentic-systems/`: 35 slides of [lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)
   - `02-llms-for-builders/`: 63 slides of [lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)
   - `03-retrieval-augmented-generation/`: 26 slides of [lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)

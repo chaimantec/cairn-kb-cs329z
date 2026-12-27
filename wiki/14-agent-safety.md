@@ -109,7 +109,7 @@ Slide 64 lists four (≈1:15:53–1:16:40):
 - **Scalable oversight.** How can people review what agents do, without only rubber-stamping it? How can AI help to monitor AI?
 - **Multi-agent and systemic risks,** such as collusion and long autonomous runs.
 - **Reliability and evaluation gaps.** Errors compound, and behavior on a benchmark may differ from behavior in use, for example when a model notices that it is being tested.
-- **Human agency and skill atrophy.** If agents do all the work, do we lose the ability to check it?
+- **Human agency and skill atrophy.** If agents do all the work, do we lose the ability to check it? [Learning with AI](learning-with-ai.md) and [reviewing AI-written code](reviewing-ai-code.md) take this up.
 
 ## Questions from the room
 

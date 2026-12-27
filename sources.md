@@ -54,3 +54,4 @@ The deck filenames count guest sessions and the video titles do not, so the two 
 - Lecture 15: <https://www.youtube.com/watch?v=kx6314HoVPI>
 - Lecture 16: <https://www.youtube.com/watch?v=qGPH0rxoBwE>
 - Terminal-Bench guest lecture: <https://www.youtube.com/watch?v=7GW-9ug2nvw>
+- Fireside chat with Andrew Ng: <https://www.youtube.com/watch?v=aDHf1r6ZZRA>

@@ -25,7 +25,7 @@ Each homework is followed by a closed-book quiz on your own design decisions. Th
 
 ## AI policy
 
-AI-generated code is allowed in homework and the project, provided you can validate and explain all of it, which oral examinations check. AI may not write the project reports, though it may help with brainstorming and feedback. Submitting work you do not understand is an Honor Code violation. Lecture 1 gives the reasoning: [use AI to learn, not to skip learning](01-intro-to-agentic-systems.md#use-ai-to-learn-not-to-skip-learning).
+AI-generated code is allowed in homework and the project, provided you can validate and explain all of it, which oral examinations check. AI may not write the project reports, though it may help with brainstorming and feedback. Submitting work you do not understand is an Honor Code violation. Lecture 1 gives the reasoning: [use AI to learn, not to skip learning](01-intro-to-agentic-systems.md#use-ai-to-learn-not-to-skip-learning). [Learning with AI](learning-with-ai.md) adds Andrew Ng's view.
 
 ## The project
 
@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–16 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–16, the Terminal-Bench guest lecture and the fireside chat are covered in this knowledge base. The SWE-bench guest lecture is not, and is listed so that you can find its video. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Lectures 1–16 and the Terminal-Bench guest lecture are covered in this knowled
 | Oct 28 | [What data do agents need?](10-data-for-agents.md) | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
 | Nov 2 | [Data selection and quality](11-data-selection-and-quality.md) | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
 | Nov 4 | [Evaluation fundamentals and benchmark design](12-evaluation-and-benchmark-design.md) | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
-| Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
+| Nov 9 | [Fireside chat with Andrew Ng](91-fireside-chat-andrew-ng.md) | – | [video](https://youtu.be/aDHf1r6ZZRA) |
 | Nov 11 | [LLM-as-judge and evaluation infrastructure](13-llm-as-judge.md) | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
 | Nov 16 | Guest: Carlos Jimenez and Alexander Wettig on SWE-bench | – | [video](https://youtu.be/heiGKFgvJvk) |
 | Nov 18 | [Agent safety and guardrails](14-agent-safety.md) | [17](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [video](https://youtu.be/svGRZtwuUs4) |

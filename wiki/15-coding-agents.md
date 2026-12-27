@@ -60,7 +60,7 @@ Many systems followed, some letting the model decide and some fixing the steps i
 
 A harder benchmark leads to better agents and models, and these call for a harder benchmark (slides 75 and 84). With basic GitHub issues nearly solved, new benchmarks ask for large artifacts, machine learning research, whole code bases, security, and agents that find the problems themselves. They are on [benchmarks for coding](coding-benchmarks.md#what-comes-after-swe-bench).
 
-John Yang ends "on a more optimistic note". People worry about what is left for them to do. In evaluations, agents and building models, he says, "there's still things to do in the near term" (≈1:21:57).
+John Yang ends "on a more optimistic note". People worry about what is left for them to do. In evaluations, agents and building models, he says, "there's still things to do in the near term" (≈1:21:57). Andrew Ng gives a different answer to the same worry: [verifiable tasks and judgment tasks](judgment-and-verifiable-tasks.md). Whether people should still review agents' code is [debated here](reviewing-ai-code.md).
 
 ## Questions from the room
 

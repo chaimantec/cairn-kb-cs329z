@@ -54,7 +54,7 @@ printed slips, which slides were rendered and why) goes in
   titles do not, so the two differ from the first guest lecture on. Files here use the
   catalog's lecture number. Take a deck from the schedule row, not from its filename.
   A session without a lecture number (guests, the fireside chat) takes the prefix 90, 91, … in date order, so that it never
-  collides with a numbered lecture. The prefix is only a file name: in prose call the session by its name.
+  collides with a numbered lecture. A session without a deck gets no slide file or image row; label its speakers in the transcript. The prefix is only a file name: in prose call the session by its name.
 - **Slide numbers are the printed ones** where a deck prints them, else the PDF page.
   Run `slide_number_map.py` before reading a deck and state the mapping in the slide
   file's front matter.

@@ -9,12 +9,12 @@
     "courseUrl": "https://web.stanford.edu/class/cs329z/"
   },
   "coverage": {
-    "lecturesCovered": 17,
+    "lecturesCovered": 18,
     "lecturesTotal": 18,
-    "transcripts": 17,
-    "wikiLecturePages": 17,
-    "wikiTopicPages": 70,
-    "note": "Lectures 1-16 and the Terminal-Bench guest lecture (files prefixed 90-). lecturesTotal counts the catalog's recordings, guests included; the course site also links a SWE-bench guest lecture that is not in that playlist."
+    "transcripts": 18,
+    "wikiLecturePages": 18,
+    "wikiTopicPages": 74,
+    "note": "Lectures 1-16, the Terminal-Bench guest lecture (files prefixed 90-) and the fireside chat with Andrew Ng (prefixed 91-, no slides). lecturesTotal counts the catalog's recordings, guests included; the course site also links a SWE-bench guest lecture that is not in that playlist."
   },
   "license": {
     "file": "LICENSE.md",
@@ -44,7 +44,7 @@
   "provenance": {
     "builtBy": ["claude-opus-5-6", "claude-sonnet-5-6"],
     "caveats": [
-      "Covers 17 of 18 recordings: lectures 1-16 and the Terminal-Bench guest lecture. The fireside chat with Andrew Ng is not included.",
+      "Covers all 18 recordings of the playlist. The SWE-bench guest lecture linked from the course site is not included.",
       "Values read off charts are approximate and marked as such.",
       "Printed slide numbers differ from PDF pages in two decks: lecture 3 (one ahead from slide 22) and lecture 4 (one ahead for slides 15-65, three ahead from 68). Citations use the printed number.",
       "Lecture 5's Temporal code was not walked through in class; its explanation rests on the slides and the code comments.",
@@ -59,6 +59,7 @@
       "Lecture 15 covered its recent benchmarks (slides 75-82) in about eight minutes and skipped SWE-agent's search example (slide 59); those passages rest more on the slides.",
       "Lecture 16 covered running the observer on a local GPU (slides 55-56) in about two minutes; that passage rests more on the slides.",
       "The Terminal-Bench guest lecture has two speakers whom the captions do not tell apart; answers that could be by either are credited to both.",
+      "The fireside chat had no slides; its pages rest on the captions alone, which do not mark the speakers. They report opinions, and some words are inaudible.",
       "Transcripts are YouTube captions with misheard terms restored; the unedited captions are in raw/transcripts/original/."
     ]
   },

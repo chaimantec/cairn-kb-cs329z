@@ -12,7 +12,7 @@ The site's file for this lecture is `lecture15.pdf`, because the site counts gue
 
 ## Why verification needs care
 
-Many benchmarks check an answer with code: does it match, do the tests pass, is the order in the database (slide 6)? That is cheap and always gives the same result. But many tasks have no single right answer (slide 7, ≈6:17–7:06).
+Many benchmarks check an answer with code: does it match, do the tests pass, is the order in the database (slide 6)? That is cheap and always gives the same result. But many tasks have no single right answer (slide 7, ≈6:17–7:06). Why models improve more slowly on those is on [verifiable tasks and judgment tasks](judgment-and-verifiable-tasks.md).
 
 ![Slide 7 — Motivation: tasks without deterministic, singular solutions](../raw/images/13-llm-as-judge/slide-7.png)
 

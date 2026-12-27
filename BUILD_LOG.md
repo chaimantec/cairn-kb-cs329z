@@ -30,6 +30,7 @@ every build follows, and each lesson in general form, are in
 | 15 | [Run 13](#run-13--lecture-15-coding-agents-started-2026-12-27) |
 | 16 | [Run 14](#run-14--lecture-16-proactive-agents-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
+| Fireside chat with Andrew Ng (91) | [Run 15](#run-15--fireside-chat-with-andrew-ng-started-2026-12-27) |
 
 ## Runs
 
@@ -426,4 +427,27 @@ the pages. This is the last numbered lecture.
       1,000 people recorded; two times to first token on slide 55. The person in slide 53's screenshot is not named on the wiki page
 - [x] verify_kb.py clean, review section read; links, anchors, quotations and timestamps checked by script. GitHub math check over all files in six
       parallel shards beside verify_kb.py: 8 seconds in all
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 15 — fireside chat with Andrew Ng (started 2026-12-27)
+
+Settings as in the earlier runs: same repo and author. Video `aDHf1r6ZZRA`, November 9, no lecture number, prefix 91. The course site links no
+slides for it, so there is no slide file, figure audit or image. This is the last recording in the catalog. The SWE-bench guest lecture
+(video `heiGKFgvJvk`) is linked from the course site but is not in the catalog's playlist, so it stays out.
+
+- [x] raw/transcripts/91-fireside-chat-andrew-ng.md — 73 speaker labels and 21 words or phrases restored; checked against `original/`: 92 marks
+      identical, same numbers, paragraph word ratios within 2% of 1. Labels follow the sense and the caption breaks; `Host` marks three turns
+      that could be Yang or the moderator. Restored: fiddling ("filling"), LLM ("OM"), tool ("two"), hone ("hold"), "in supervised"
+      ("unsupervised"), "many open math" ("MyOpenMath"), AI ("I", twice), "don't know if any" ("don't have any"), get ("jet"), "grounds for
+      optimism" ("drowns the optimism"), Diyi ("Dee"), "support it" ("supporter"), agentic ("generic"), "to help people" ("the whole people"),
+      LearnVector, Pangram, and four small ones. Six editor's notes: the inaudible word at 3:09 (from the video's description), the UPenn sentence (23:22), the
+      harness advice (42:48), the model compared with Mythos (50:39), "persistence" (52:59), "neural algorithms" (56:52). Left as captioned:
+      "input your code to spec" (5:26), "something else is working over the weekend" (7:47)
+- [x] wiki/91-fireside-chat-andrew-ng.md
+- [x] Topic pages: four new (developing an agent, verifiable and judgment tasks, learning with AI, writing and reviewing code with AI); six older pages
+      got links
+- [x] course-logistics.md, sources.md, INDEX.md, LICENSE.md, kb.json. LICENSE.md still counted 633 images from before lecture 16; now 665
+- [x] Names and details left off the wiki pages: the name of the student who introduced themself in the last question
+- [x] verify_kb.py clean, review section read; links, anchors, quotations and timestamps checked by script. GitHub math check over all files in six
+      parallel shards beside verify_kb.py
 - [x] Commit and push; section written to BUILD_LOG.md

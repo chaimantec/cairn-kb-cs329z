@@ -148,7 +148,3 @@ deck, returning differences as text. Charts and diagrams first.
       Lectures 1–6 done
 - [ ] `verify_kb.py` clean and its review section read (clean after lecture 6; rerun if the chat test changes a page)
 - [ ] Commit and push; move this section to `BUILD_LOG.md` with the number of errors found per lecture
-
-## Not started
-
-- [ ] Fireside chat with Andrew Ng (November 9, video `aDHf1r6ZZRA`, no slides; prefix 91)

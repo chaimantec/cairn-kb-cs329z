@@ -89,6 +89,8 @@ Models are taking on longer tasks, so the machinery under them has to keep runni
 
 **Know what frameworks cost you** (slide 129, ≈1:13:52–1:15:22). They move you away from the details, so make sure you understand what happens underneath. Failures are hard to locate in long chains, so look at the traces. And your system now depends on someone else maintaining a library.
 
+[Developing an agent](developing-agents.md) compares this advice with Andrew Ng's.
+
 ## Questions from the room
 
 Questions about DSPy and LangGraph themselves are answered on [their](dspy.md#questions-from-the-room) [pages](langgraph.md#questions-from-the-room).

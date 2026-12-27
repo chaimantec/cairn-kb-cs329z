@@ -91,4 +91,5 @@ Marten's reason for working on the first is that automated offline evaluations g
 - [Reliability and safety](reliability-and-safety.md): what an accuracy score leaves out.
 - [Broken tasks in SWE-bench](selecting-training-tasks.md#broken-tasks-swe-bench-verified): how a survey of tasks led to SWE-bench Verified.
 - [What agent data teaches by accident](what-agent-data-teaches.md#remembering-the-answers): benchmarks that models have memorized or recognized.
+- [Developing an agent](developing-agents.md): when in a project to prototype and when to build rigorous evals, and error analysis.
 - [Optimization](09-optimization.md#when-to-optimize): using an evaluation to improve prompts or weights.
