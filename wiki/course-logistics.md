@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–11 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–12 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Lectures 1–11 and the Terminal-Bench guest lecture are covered in this knowled
 | Oct 26 | [Guest: Ryan Marten and Alex Shaw on Terminal-Bench](90-guest-terminal-bench.md) | [10](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [video](https://youtu.be/7GW-9ug2nvw) |
 | Oct 28 | [What data do agents need?](10-data-for-agents.md) | [11](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [video](https://youtu.be/HbgZFwWj4vY) |
 | Nov 2 | [Data selection and quality](11-data-selection-and-quality.md) | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
-| Nov 4 | Evaluation fundamentals and benchmark design | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
+| Nov 4 | [Evaluation fundamentals and benchmark design](12-evaluation-and-benchmark-design.md) | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
 | Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
 | Nov 11 | LLM-as-judge and evaluation infrastructure | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
 | Nov 16 | Guest: Carlos Jimenez and Alexander Wettig on SWE-bench | – | [video](https://youtu.be/heiGKFgvJvk) |
@@ -81,4 +81,5 @@ Lectures 1–11 and the Terminal-Bench guest lecture are covered in this knowled
 - **Lecture 9:** Agrawal et al., [GEPA](https://arxiv.org/abs/2507.19457); Opsahl-Ong et al., [Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs](https://arxiv.org/abs/2406.11695) (MIPRO); Shao et al., [DeepSeekMath](https://arxiv.org/abs/2402.03300) (GRPO).
 - **Lecture 10:** Shankar, [Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/). Additional: Tan et al., [Large Language Models for Data Annotation and Synthesis: A Survey](https://aclanthology.org/2024.emnlp-main.54/).
 - **Lecture 11:** Yang et al., [SWE-smith](https://arxiv.org/abs/2504.21798); Shankar et al., [Who Validates the Validators?](https://arxiv.org/abs/2404.12272) Additional: Zhou et al., [LIMA](https://arxiv.org/abs/2305.11206).
+- **Lecture 12:** Zhu et al., [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825). Additional: Press, [How to Build Good Language Modeling Benchmarks](https://ofir.io/How-to-Build-Good-Language-Modeling-Benchmarks/); Polo et al., [tinyBenchmarks](https://arxiv.org/abs/2402.14992).
 - **Terminal-Bench guest lecture:** the [Terminal-Bench project site](https://www.tbench.ai/); Merrill et al., [Terminal-Bench](https://arxiv.org/abs/2601.11868).

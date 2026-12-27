@@ -69,7 +69,7 @@ For trajectories, the target is the recorded action. For environments, something
 | LM as a judge | a model compares two or more solutions and ranks them | used where the result cannot be captured by a fixed rule |
 | Human preference | people choose the better of two answers | Arena; AlpacaEval |
 
-(AlpacaEval is named aloud with Arena, as an example of choosing between two answers.) Lecture 13 covers judges in detail and is not in this knowledge base yet. For now, see [kinds of grader](agent-evaluation.md).
+(AlpacaEval is named aloud with Arena, as an example of choosing between two answers; see [chat benchmarks](language-model-benchmarks.md#chat-benchmarks).) Lecture 13 covers judges in detail and is not in this knowledge base yet. For now, see [kinds of grader](agent-evaluation.md).
 
 ![Slide 16 — Types of Agent Data: where the reward comes from](../raw/images/10-data-for-agents/slide-16.png)
 

@@ -48,7 +48,7 @@ On BrowseComp, a benchmark of hard web searches, Claude Opus 4.6 twice worked ou
 
 ### Remembering the answers
 
-OpenAI researchers found that models can recite SWE-bench Verified tasks from memory. Given the task's ID and part of a sentence, a model filled in the rest and described the fix (slide 67, ≈1:20:42–1:21:28). This was one of the main reasons for OpenAI to stop using the benchmark. John Yang compares it to testing someone on a LeetCode problem that they may have seen two days ago: you cannot tell reasoning from recall. Leaving the code out of training is not the answer, since you do want models to train on a lot of text. It is something to keep in mind when you build environments.
+OpenAI researchers found that models can recite SWE-bench Verified tasks from memory. Given the task's ID and part of a sentence, a model filled in the rest and described the fix (slide 67, ≈1:20:42–1:21:28). This was one of the main reasons for OpenAI to stop using the benchmark. John Yang compares it to testing someone on a LeetCode problem that they may have seen two days ago: you cannot tell reasoning from recall. Leaving the code out of training is not the answer, since you do want models to train on a lot of text. It is something to keep in mind when you build environments. Lecture 12 lists ways to make a benchmark more [durable](benchmark-design.md#durable).
 
 A study measured the effect (slide 66; slides only). From the issue text alone, without seeing the code, OpenAI's o3 named the right file 76% of the time on SWE-bench Verified. The slide says "up to 53%" for repositories outside SWE-bench. In its chart, the best scores on those are 56% (Claude 4 Opus) and 55% (o3).
 

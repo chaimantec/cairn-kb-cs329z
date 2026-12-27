@@ -90,6 +90,7 @@ Lecture pages carry a selection, topic pages carry more, and the slide files car
 | 9 | `raw/images/09-optimization/` | 48 of 125 pages of `lecture09.pdf` |
 | 10 | `raw/images/10-data-for-agents/` | 45 of 75 pages of `lecture11.pdf` |
 | 11 | `raw/images/11-data-selection-and-quality/` | 44 of 70 pages of `lecture12.pdf` |
+| 12 | `raw/images/12-evaluation-and-benchmark-design/` | 35 of 71 pages of `lecture13.pdf` |
 | 90, guest: Terminal-Bench | `raw/images/90-guest-terminal-bench/` | 18 of 64 pages of `lecture10.pdf` |
 
 ## Rebuilding

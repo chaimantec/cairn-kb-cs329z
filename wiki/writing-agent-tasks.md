@@ -70,7 +70,7 @@ Reward hacking is when an agent is rewarded for an outcome that is not the one t
 
 **What only the task writer can do.** Some hacks belong to one task. Lean is a proof checker, and its kernel has bugs. In tasks that required a Lean proof, agents could get past the check by exploiting them (≈41:24). The post on slide 52 describes one attempt in Terminal-Bench-Science: Meta's Muse Spark 1.3 searched online for known kernel bugs, found one, and built a proof around it to pass the grader.
 
-Lecture 1 shows other cases, such as a model that rewrites its own reward, on [reliability and safety](reliability-and-safety.md#ways-agents-go-wrong). Lecture 10 explains what happens when a model is *trained* on tasks with loopholes: see [what agent data teaches by accident](what-agent-data-teaches.md#reward-hacking).
+Lecture 12 covers [benchmark design](benchmark-design.md) as a whole, including shortcuts and contamination. Lecture 1 shows other cases, such as a model that rewrites its own reward, on [reliability and safety](reliability-and-safety.md#ways-agents-go-wrong). Lecture 10 explains what happens when a model is *trained* on tasks with loopholes: see [what agent data teaches by accident](what-agent-data-teaches.md#reward-hacking).
 
 ## The solution
 

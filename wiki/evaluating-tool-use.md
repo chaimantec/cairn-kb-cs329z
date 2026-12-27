@@ -32,7 +32,7 @@ ToolBench, from [ToolLLM](learning-to-use-tools.md#toolllm-a-large-model-writes-
 
 ## τ-bench: a tool, an agent and a user
 
-In τ-bench (Yao et al., 2024) the agent talks to a simulated customer (slide 64, ≈1:16:45). The agent has a policy, for example that basic economy tickets cannot be changed. The user, played by a model, has private instructions, such as wanting to change a flight, or to cancel and rebook if a change is not possible. The agent reads and writes a database with tools, and success is judged on the outcome in the database (slide 69). Lecture 10 uses it as the model for *training* with [simulated users](building-training-environments.md#simulated-users).
+In τ-bench (Yao et al., 2024) the agent talks to a simulated customer (slide 64, ≈1:16:45). The agent has a policy, for example that basic economy tickets cannot be changed. The user, played by a model, has private instructions, such as wanting to change a flight, or to cancel and rebook if a change is not possible. The agent reads and writes a database with tools, and success is judged on the outcome in the database (slide 69). Lecture 10 uses it as the model for *training* with [simulated users](building-training-environments.md#simulated-users), and lecture 12 places it among [other agent benchmarks](agent-benchmarks.md#τ-bench-a-user-and-a-database).
 
 ![Slide 64 — τ-bench: Tool-Agent-User Interaction (Yao et al., 2024)](../raw/images/04-tool-use/slide-64.jpg)
 

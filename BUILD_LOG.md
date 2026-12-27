@@ -24,6 +24,7 @@ every build follows, and each lesson in general form, are in
 | 9 | [Run 6](#run-6--lecture-9-optimization-started-2026-12-27) |
 | 10 | [Run 8](#run-8--lecture-10-what-data-do-agents-need-started-2026-12-27) |
 | 11 | [Run 9](#run-9--lecture-11-data-selection-and-quality-started-2026-12-27) |
+| 12 | [Run 10](#run-10--lecture-12-evaluation-and-benchmark-design-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -258,4 +259,34 @@ the wiki because earlier pages call Diyi Yang "Yang".
       (slide 33's curve starts at about 20%); 4 or 5 repositories (slides 66, 67). AgentRefine and slide 68 were not discussed, Orchard only
       summarized, and the pages say so. Other printed slips are at the top of the slide file
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 10 — lecture 12, evaluation and benchmark design (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–9: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `_iVIugwpiUI`, deck `lecture13.pdf` (71 pages; the site counts the guest session). Lecturer John Yang, always written in full in
+the wiki because earlier pages call Diyi Yang "Yang".
+
+- [x] raw/slides/12-evaluation-and-benchmark-design.md — 71 pages transcribed from page images by three Sonnet readers in parallel. No
+      printed numbers, slide = page. No licence stated. Each section compared with its own page and its neighbours by script
+- [x] Figure audit by three independent Sonnet readers, 48 slides, close-ups of 26: no difference. Slides 15, 28, 36, 47 and 52 also
+      compared by the main session
+- [x] raw/transcripts/12-evaluation-and-benchmark-design.md — 33 changes, 7 of them adding speaker labels; checked against `original/`: 105 marks
+      identical, same numbers, all paragraph word ratios within 2% of 1. Restored: ReAct ("React"), GEPA ("JEPA"), AIME ("AMIE"), LMArena,
+      AIR-Bench ("error bench"), safety evals ("valves"), hill-climb ("he'll climb"), coding ("coating"), SWE-agent and Cognition ("this
+      reagent paper and cognition"), "a parenthesis saying OpenHands" ("a privacy"; slide 36 prints it), Kilian Lieret, mini-SWE-agent
+      ("minisuite agent"), PostTrainBench, "git pushing", "AI researchers" ("I researchers"), BattleSnake, "accessible way" ("rate"). No
+      editor's notes
+- [x] raw/images/12-evaluation-and-benchmark-design/ — 35 slides rendered, 4.6 MB. Left out: titles, dividers and text slides (1–4, 11–13,
+      18, 21, 24, 25, 27, 29, 30, 32, 37, 38, 51, 61–63, 68–71), a repeat of slide 52 (53), and formulas, cards, code and tables transcribed
+      exactly (5–8, 22, 57, 58, 60, 66, 67)
+- [x] wiki/12-evaluation-and-benchmark-design.md
+- [x] Topic pages: three new (benchmark design, agent benchmarks, benchmarks for language models); seven older pages got links, and
+      `terminal-bench-and-harbor` the newer leaderboard on slide 36
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Flagged on the pages: slides 63–71 were not presented, so "What makes a score trustworthy" rests on the slides; Vending-Bench and
+      AIRS-bench were only mentioned; WebShop's score (speech: 1 if the purchase fits; slide 36: partial credit). Printed slips are at the
+      top of the slide file
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. The GitHub math check now runs as
+      parallel shards of `check_math.mjs --github <files>`, which is much faster than letting verify_kb.py do all files in one pass
 - [x] Commit and push; section written to BUILD_LOG.md

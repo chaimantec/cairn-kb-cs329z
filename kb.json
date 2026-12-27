@@ -9,12 +9,12 @@
     "courseUrl": "https://web.stanford.edu/class/cs329z/"
   },
   "coverage": {
-    "lecturesCovered": 12,
+    "lecturesCovered": 13,
     "lecturesTotal": 18,
-    "transcripts": 12,
-    "wikiLecturePages": 12,
-    "wikiTopicPages": 48,
-    "note": "Lectures 1-11 and the Terminal-Bench guest lecture (files prefixed 90-). lecturesTotal counts the catalog's recordings, guests included; the course site also links a SWE-bench guest lecture that is not in that playlist."
+    "transcripts": 13,
+    "wikiLecturePages": 13,
+    "wikiTopicPages": 51,
+    "note": "Lectures 1-12 and the Terminal-Bench guest lecture (files prefixed 90-). lecturesTotal counts the catalog's recordings, guests included; the course site also links a SWE-bench guest lecture that is not in that playlist."
   },
   "license": {
     "file": "LICENSE.md",
@@ -22,20 +22,20 @@
   },
   "materials": {
     "primary": "slides",
-    "slideDecks": { "available": 17, "transcribed": 12 },
+    "slideDecks": { "available": 17, "transcribed": 13 },
     "method": "page-images",
     "figuresAudited": true,
     "figureAudit": {
-      "decksAudited": 12,
-      "decksTotal": 12,
-      "slidesChecked": 613,
+      "decksAudited": 13,
+      "decksTotal": 13,
+      "slidesChecked": 661,
       "slidesCorrected": 35,
-      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 35, 42, 52, 64, 59, 80, 58, 57 and 31 slides. Not every slide was checked."
+      "note": "A selection of figure- and table-heavy slides in each transcribed deck was checked by an independent reader: 38, 68, 29, 35, 42, 52, 64, 59, 80, 58, 57, 48 and 31 slides. Not every slide was checked."
     },
     "images": {
-      "lecturesWithImages": 12,
-      "files": 475,
-      "byLecture": { "1": 35, "2": 63, "3": 26, "4": 30, "5": 27, "6": 43, "7": 53, "8": 43, "9": 48, "10": 45, "11": 44, "90": 18 },
+      "lecturesWithImages": 13,
+      "files": 510,
+      "byLecture": { "1": 35, "2": 63, "3": 26, "4": 30, "5": 27, "6": 43, "7": 53, "8": 43, "9": 48, "10": 45, "11": 44, "12": 35, "90": 18 },
       "format": "1400px whole-slide renders",
       "discovery": "inline in wiki/ and raw/slides/; no index file",
       "note": "Slides carrying a figure. Repeated build steps, dividers, text, and tables or formulas already transcribed exactly are not rendered. Key 90 is the Terminal-Bench guest lecture, which has no lecture number."
@@ -44,7 +44,7 @@
   "provenance": {
     "builtBy": ["claude-opus-5-6", "claude-sonnet-5-6"],
     "caveats": [
-      "Covers 12 of 18 recordings: lectures 1-11 and the Terminal-Bench guest lecture. The course's own lectures on evaluation, safety and coding agents are not included.",
+      "Covers 13 of 18 recordings: lectures 1-12 and the Terminal-Bench guest lecture. The course's lectures on language models as judges, safety, coding agents and proactive agents are not included.",
       "Values read off charts are approximate and marked as such.",
       "Printed slide numbers differ from PDF pages in two decks: lecture 3 (one ahead from slide 22) and lecture 4 (one ahead for slides 15-65, three ahead from 68). Citations use the printed number.",
       "Lecture 5's Temporal code was not walked through in class; its explanation rests on the slides and the code comments.",
@@ -53,6 +53,7 @@
       "Lecture 9 rushed on-policy distillation, optimization with agents and the choice between prompts and weights; those sections rest more on the slides.",
       "Lecture 10 ran short of time in its last section (reward hacking, harness overfitting, training trends); passages that rest on the slides alone are marked.",
       "Lecture 11 summarized Orchard briefly and skipped AgentRefine and its last experiment on filtering; those passages rest on the slides.",
+      "Lecture 12 ended before its section on trustworthy scores (slides 63-71); that section rests on the slides alone. Vending-Bench and AIRS-bench were only mentioned.",
       "The Terminal-Bench guest lecture has two speakers whom the captions do not tell apart; answers that could be by either are credited to both.",
       "Transcripts are YouTube captions with misheard terms restored; the unedited captions are in raw/transcripts/original/."
     ]

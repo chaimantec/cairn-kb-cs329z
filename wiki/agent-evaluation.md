@@ -1,6 +1,6 @@
 # Evaluating agents: terms, graders and infrastructure
 
-**Covered so far in:** the [Terminal-Bench guest lecture](90-guest-terminal-bench.md), 25:05–29:44, 36:46–39:52, 43:46–46:50 and 56:10–56:56. Slide numbers are that lecture's. The course's own lectures on evaluation (12 and 13) are not covered here yet.
+**Covered so far in:** the [Terminal-Bench guest lecture](90-guest-terminal-bench.md), 25:05–29:44, 36:46–39:52, 43:46–46:50 and 56:10–56:56. Slide numbers are that lecture's. Lecture 12 goes further on two sides: [benchmark design](benchmark-design.md) and a tour of [agent benchmarks](agent-benchmarks.md). Lecture 13, on language models as judges, is not covered here yet.
 
 Much of this section of the lecture follows Anthropic's post [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), which Marten says everyone in the class should read (≈25:05–25:51).
 
@@ -80,6 +80,9 @@ Marten's reason for working on the first is that automated offline evaluations g
 
 ## Evaluation elsewhere in the course
 
+- [Benchmark design](benchmark-design.md): the parts of an agent benchmark, what makes it good, and what makes a score trustworthy.
+- [Agent benchmarks](agent-benchmarks.md): twelve of them, from TextWorld to AIRS-bench, compared.
+- [Benchmarks for language models](language-model-benchmarks.md): exams, chat and safety, without actions.
 - [Evaluating tool use](evaluating-tool-use.md): BFCL, ToolBench and τ-bench, and the difference between passing once and passing every time.
 - [Evaluating agent memory](evaluating-agent-memory.md): what a memory benchmark needs, with four examples.
 - [Reliability and safety](reliability-and-safety.md): what an accuracy score leaves out.

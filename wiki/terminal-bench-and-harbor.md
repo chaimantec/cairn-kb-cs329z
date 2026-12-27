@@ -54,6 +54,8 @@ The deck shows the leaderboard of Terminal-Bench 4.0 (slide 62). It is a snapsho
 
 Each row is a model together with an agent harness. The top two differ by less than their margins of error. Compare scores only within one version of the benchmark: Opus 4.8 in Claude Code scores 23.6% here and 68.9% on Terminal-Bench 2 in [lecture 5's table](agent-harnesses.md#how-much-the-harness-matters).
 
+Lecture 12, nine days later, shows a newer snapshot (that lecture's slide 36): Opus 5.5 (max) in Claude Code leads with 64.8% ± 3.1%, then Sonnet 5.5 (max) in Claude Code with 61.8% ± 2.9%, then GPT-6 Astra (max) and GPT-6.1 Sol (max) in Codex, both with 58.2%. Lecture 12 also compares Terminal-Bench with [other agent benchmarks](agent-benchmarks.md#terminal-bench-beyond-github).
+
 ![Slide 62 — Results](../raw/images/90-guest-terminal-bench/slide-62.jpg)
 
 *Guest lecture (Terminal-Bench), slide 62: From a row of the leaderboard (left) you can open every single trial (right). This one ran for 1 hour 21 minutes, took 112 steps and got a reward of 0. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf)*
