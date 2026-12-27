@@ -44,7 +44,7 @@ The proposal was due October 9, the midpoint demo and midway report November 6 (
 
 ## Schedule
 
-Lectures 1–12 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
+Lectures 1–13 and the Terminal-Bench guest lecture are covered in this knowledge base. The others are listed so that you can find their official materials. Two numbering systems are in use: the site's slide files count guest sessions, and the video titles do not, so from the first guest lecture on they differ: `lecture10.pdf` is the guest lecture, and the video called "Lecture 10" goes with `lecture11.pdf`.
 
 | Date | Topic | Slides | Video |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Lectures 1–12 and the Terminal-Bench guest lecture are covered in this knowled
 | Nov 2 | [Data selection and quality](11-data-selection-and-quality.md) | [12](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [video](https://youtu.be/y2cwbmOy12U) |
 | Nov 4 | [Evaluation fundamentals and benchmark design](12-evaluation-and-benchmark-design.md) | [13](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [video](https://youtu.be/_iVIugwpiUI) |
 | Nov 9 | Fireside chat with Andrew Ng | – | [video](https://youtu.be/aDHf1r6ZZRA) |
-| Nov 11 | LLM-as-judge and evaluation infrastructure | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
+| Nov 11 | [LLM-as-judge and evaluation infrastructure](13-llm-as-judge.md) | [15](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [video](https://youtu.be/J61-q-mk9y0) |
 | Nov 16 | Guest: Carlos Jimenez and Alexander Wettig on SWE-bench | – | [video](https://youtu.be/heiGKFgvJvk) |
 | Nov 18 | Agent safety and guardrails | [17](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [video](https://youtu.be/svGRZtwuUs4) |
 | Nov 30 | Coding and software agents | [18](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | [video](https://youtu.be/kx6314HoVPI) |
@@ -82,4 +82,5 @@ Lectures 1–12 and the Terminal-Bench guest lecture are covered in this knowled
 - **Lecture 10:** Shankar, [Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/). Additional: Tan et al., [Large Language Models for Data Annotation and Synthesis: A Survey](https://aclanthology.org/2024.emnlp-main.54/).
 - **Lecture 11:** Yang et al., [SWE-smith](https://arxiv.org/abs/2504.21798); Shankar et al., [Who Validates the Validators?](https://arxiv.org/abs/2404.12272) Additional: Zhou et al., [LIMA](https://arxiv.org/abs/2305.11206).
 - **Lecture 12:** Zhu et al., [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825). Additional: Press, [How to Build Good Language Modeling Benchmarks](https://ofir.io/How-to-Build-Good-Language-Modeling-Benchmarks/); Polo et al., [tinyBenchmarks](https://arxiv.org/abs/2402.14992).
+- **Lecture 13:** Grace et al., [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents); Zheng et al., [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685); Ryan et al., [AutoMetrics](https://arxiv.org/abs/2512.17267). Additional: Zhu et al., [AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn).
 - **Terminal-Bench guest lecture:** the [Terminal-Bench project site](https://www.tbench.ai/); Merrill et al., [Terminal-Bench](https://arxiv.org/abs/2601.11868).

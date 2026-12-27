@@ -25,6 +25,7 @@ every build follows, and each lesson in general form, are in
 | 10 | [Run 8](#run-8--lecture-10-what-data-do-agents-need-started-2026-12-27) |
 | 11 | [Run 9](#run-9--lecture-11-data-selection-and-quality-started-2026-12-27) |
 | 12 | [Run 10](#run-10--lecture-12-evaluation-and-benchmark-design-started-2026-12-27) |
+| 13 | [Run 11](#run-11--lecture-13-language-models-as-judges-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -289,4 +290,37 @@ the wiki because earlier pages call Diyi Yang "Yang".
       top of the slide file
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. The GitHub math check now runs as
       parallel shards of `check_math.mjs --github <files>`, which is much faster than letting verify_kb.py do all files in one pass
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 11 — lecture 13, language models as judges (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–10: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `J61-q-mk9y0`, deck `lecture15.pdf` (88 pages; the site counts the guest session and the fireside chat). Lecturer John Yang,
+always written in full in the wiki because earlier pages call Diyi Yang "Yang". The fireside chat with Andrew Ng (November 9) comes before
+this lecture by date but has no lecture number, and is not done yet.
+
+- [x] raw/slides/13-llm-as-judge.md — 88 pages transcribed from page images by four Sonnet readers in parallel. No printed numbers, slide =
+      page. No licence stated. Each section compared with its own page and its neighbours by script
+- [x] Figure audit by four independent Sonnet readers, 61 slides, close-ups of nearly all of them: no difference. Slides 63, 64 and 73 also
+      compared by the main session. Slide 62 (two long prompts) was looked at but not checked word for word, so it is not counted
+- [x] raw/transcripts/13-llm-as-judge.md — 20 changes, two of them adding speaker labels; checked against `original/`: 103 marks identical, same numbers,
+      paragraph word ratios within 3% of 1 except 33:29 and 45:53, which gained an editor's note each. Restored: LMArena ("Llamrine", "LLM Arena"),
+      "grade a model" ("create"), HumanEval, Terminal-Bench, BrowseComp, GPT-6.1 Sol ("sole"), "the variance in how", OpenAI, "an evaluation
+      paradigm" ("in"), Punnett, AutoMetrics. Notes: "no semantic similarity" (33:29, the surface is meant) and "TRPO" (45:53, not in earlier
+      lectures)
+- [x] raw/images/13-llm-as-judge/ — 38 slides rendered, 5.3 MB. Left out: titles, dividers and text slides (1–3, 6, 9–12, 16, 18, 19, 22, 24–26, 36, 37,
+      53–55, 67–70, 82–84, 88), the diagram repeated on slide 5 (4), and tables, code, prompts, formulas and quoted passages transcribed
+      exactly (13, 14, 20, 31, 34, 35, 39, 42, 45, 47, 48, 58, 59, 62, 65, 66, 72, 76–78, 81)
+- [x] wiki/13-llm-as-judge.md
+- [x] Topic pages: six new (choosing a grader, language models as judges, judging agents, validating a judge, learning from human preferences,
+      reporting repeated runs); eight older pages got links
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Flagged on the pages because slide and speech differ, or the slide does not bear them out: WebVoyager (speech: grading a copy of a website;
+      slides: judging an agent's screenshots); slide 48 (speech: agreement by category; the table is win rates); models judging trajectories
+      (speech: not good out of the box; slide 63: 74–93%); the length penalty in training (not on the slides); BrowseComp (code on slide 6, a
+      model on 21 and 23); leniency on unnatural text (not in slide 35's table); who introduced pass@k; AutoMetrics losing one of ten
+      comparisons. Slides 72–74 carry the method and findings of Agent-as-a-Judge; the pages use their figures. Other printed slips are at the
+      top of the slide file. The site's description lists harness design and an 8-step roadmap, which neither deck nor recording has
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. Lesson: give each parallel shard of
+      `check_math.mjs --github` a list of files only. With `.` added, every shard checks the whole repository and GitHub's rate limit cuts in
 - [x] Commit and push; section written to BUILD_LOG.md

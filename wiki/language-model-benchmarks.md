@@ -72,7 +72,7 @@ A judge has biases, and one of them is a taste for long answers. AlpacaEval ther
 
 *Lecture 12, slide 19: Bottom left: how well other scores agree with human votes in the Arena, from 0.35 for output length to 0.98 for length-controlled AlpacaEval 2.0. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)*
 
-The heat map on that slide is the argument for trusting the judge: the length-controlled score has a rank correlation of 0.98 with the human Arena, against 0.87 for MMLU. How to show that a judge is reliable is the subject of the next lecture (≈22:02), which this knowledge base does not cover yet.
+The heat map on that slide is the argument for trusting the judge: the length-controlled score has a rank correlation of 0.98 with the human Arena, against 0.87 for MMLU. How to show that a judge is reliable is the subject of the next lecture (≈22:02): see [language models as judges](llm-as-a-judge.md), and [validating a judge](validating-llm-judges.md#length-the-longer-answer-wins) for how the length correction works.
 
 ## Safety benchmarks
 

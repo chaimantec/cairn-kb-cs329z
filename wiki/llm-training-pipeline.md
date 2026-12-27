@@ -70,7 +70,7 @@ The evidence shown is a comparison between a model with domain data mixed into p
 
 *Lecture 2, slide 113: Instruction and answer pairs used for fine-tuning (above the line), and an unseen task at inference (below). [Deck](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)*
 
-**Learning from human preferences**, as in InstructGPT, has three steps (slide 114, ≈44:23–45:08). Fine-tune on demonstrations; have people rank several outputs and train a reward model on the rankings; then use reinforcement learning to produce outputs the reward model likes. Slide 115 lists the problems (≈45:08–46:39). People are inconsistent: asked again weeks later, they may prefer the other answer. They disagree with each other. Optimizing for approval encourages sycophancy. And the labor has sometimes been ethically troubling, with low-paid workers reading disturbing content.
+**Learning from human preferences**, as in InstructGPT, has three steps (slide 114, ≈44:23–45:08). Fine-tune on demonstrations; have people rank several outputs and train a reward model on the rankings; then use reinforcement learning to produce outputs the reward model likes. Slide 115 lists the problems (≈45:08–46:39). People are inconsistent: asked again weeks later, they may prefer the other answer. They disagree with each other. Optimizing for approval encourages sycophancy. And the labor has sometimes been ethically troubling, with low-paid workers reading disturbing content. Lecture 13 tells how this method developed and what it achieved: see [learning from human preferences](learning-from-human-preferences.md).
 
 ![Slide 114 — Learning from Human Preferences](../raw/images/02-llms-for-builders/slide-114.jpg)
 

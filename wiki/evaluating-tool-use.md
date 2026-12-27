@@ -54,7 +54,7 @@ $$\mathrm{pass}^{\wedge}k = \mathbb{E}_{\text{task}}\left[\binom{c}{k} \Big/ \bi
 
 The first suits a setting where you can try several times and keep the best. The second suits a customer: "The user is not going to try your systems eight times", and one failure makes them angry (≈1:17:32).
 
-The two move in opposite directions as $k$ grows. For GPT-4o on retail tasks, both start at about 61% for one try. At eight tries $\mathrm{pass@}k$ is about 89% and $\mathrm{pass}^{\wedge}k$ about 25% (slide 68, values read off a chart). A system that looks good by the first measure can be unreliable by the second, so choose the metric that matches how the system will be used (≈1:18:20). Lecture 1 draws the same line between [accuracy and reliability](reliability-and-safety.md).
+The two move in opposite directions as $k$ grows. For GPT-4o on retail tasks, both start at about 61% for one try. At eight tries $\mathrm{pass@}k$ is about 89% and $\mathrm{pass}^{\wedge}k$ about 25% (slide 68, values read off a chart). A system that looks good by the first measure can be unreliable by the second, so choose the metric that matches how the system will be used (≈1:18:20). Lecture 1 draws the same line between [accuracy and reliability](reliability-and-safety.md). Lecture 13 returns to both metrics with worked examples: see [reporting repeated runs](reporting-repeated-runs.md).
 
 ![Slide 68 — τ-bench results: models, methods and pass^k](../raw/images/04-tool-use/slide-68.jpg)
 

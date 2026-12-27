@@ -58,6 +58,8 @@ Guard against both by mapping requirements one to one: everything the verifier c
 
 This is also where people matter most. If thousands of trials run against one verifier, a little human work on it has a large effect. Marten's advice is to spend your effort on where it draws the line between right and wrong (≈1:10:18–1:11:05).
 
+Lecture 13 adds a tip for tests that are too rigid, and a comparison of code, human and model graders: see [choosing a grader](grader-types.md).
+
 ## Reward hacking
 
 Reward hacking is when an agent is rewarded for an outcome that is not the one the task meant (≈39:05). Preventing it is, in Marten's words, a game that is "probably never ending", because agents keep getting more capable. At some point you can expect them to find unknown exploits in the infrastructure itself, and there is only so much a task writer can do (≈39:52).

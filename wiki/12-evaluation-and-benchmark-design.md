@@ -84,4 +84,4 @@ The lecture ran out of time here, and slides 63–71 were not presented. Accordi
 
 The summary slide was not discussed. It says that benchmarks are the main way to measure agent systems; that a benchmark breaks down into a problem statement, an environment and a metric; that a protocol sets the "hyperparameters" of a run so that systems compare fairly; and that no single evaluation rules them all, so saying how capable a model is means following many benchmarks (slide 71).
 
-The next lecture is on language models as judges, which this one mentions several times. It is not in this knowledge base yet.
+[The next lecture](13-llm-as-judge.md) is on graders, and above all on language models as judges, which this one mentions several times.

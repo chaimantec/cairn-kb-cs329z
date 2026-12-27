@@ -1,6 +1,6 @@
 # Agent reliability and safety
 
-**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md), [8](08-multi-agent-systems.md), [10](10-data-for-agents.md) and the [Terminal-Bench guest lecture](90-guest-terminal-bench.md). Slide numbers are lecture 1's unless marked. The course's own lectures on evaluation and safety come later and are not covered here yet.
+**Covered so far in:** [lecture 1](01-intro-to-agentic-systems.md), 1:00:50–1:08:42, with related points in lectures [3](03-retrieval-augmented-generation.md), [4](04-tool-use.md), [5](05-frameworks-and-orchestration.md), [6](06-agent-design-patterns.md), [7](07-agent-memory-architectures.md), [8](08-multi-agent-systems.md), [10](10-data-for-agents.md) and the [Terminal-Bench guest lecture](90-guest-terminal-bench.md). Slide numbers are lecture 1's unless marked. The course's lecture on safety is not covered here yet; its lectures on [evaluation](12-evaluation-and-benchmark-design.md) and [judges](13-llm-as-judge.md) have their own pages.
 
 Slide 61 lists five open challenges for agents:
 
@@ -26,7 +26,7 @@ Yang says the reliability scores "do not have a trend" when set against accuracy
 
 *Lecture 1, slide 63: HAL's reliability dashboard. Compare the grey accuracy column with the blue reliability column. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*
 
-Lecture 4 gives a metric for this. $\text{pass@}k$ asks whether at least one of $k$ tries succeeds, and $\mathrm{pass}^{\wedge}k$ whether *all* of them do. On τ-bench's retail tasks GPT-4o goes from about 61% on one try to about 25% on eight in a row (lecture 4, slide 68). See [evaluating tool use](evaluating-tool-use.md#passk-and-passk).
+Lecture 4 gives a metric for this. $\text{pass@}k$ asks whether at least one of $k$ tries succeeds, and $\mathrm{pass}^{\wedge}k$ whether *all* of them do. On τ-bench's retail tasks GPT-4o goes from about 61% on one try to about 25% on eight in a row (lecture 4, slide 68). See [reporting repeated runs](reporting-repeated-runs.md).
 
 Reliability also has an engineering side: retries, timeouts, and state that survives a crash. That is on [durable execution and observability](durable-execution-and-observability.md).
 

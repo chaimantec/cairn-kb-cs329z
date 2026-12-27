@@ -9,8 +9,8 @@ This repository is a study aid compiled from **CS329Z — Engineering AI Agents*
 ## Course material
 
 - `raw/transcripts/`: the published captions of the lecture videos on YouTube, regrouped into timestamped paragraphs. The files directly in the folder are lightly edited; `original/` is unedited.
-- `raw/slides/`: a slide-by-slide transcription of thirteen lecture decks, with figures described in prose.
-- `raw/images/`: renders of 510 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
+- `raw/slides/`: a slide-by-slide transcription of fourteen lecture decks, with figures described in prose.
+- `raw/images/`: renders of 548 slides that carry a figure, unmodified apart from scaling. The file `slide-N` in a lecture's folder is the slide numbered N of that lecture's deck:
   - `01-intro-to-agentic-systems/`: 35 slides of [lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)
   - `02-llms-for-builders/`: 63 slides of [lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf)
   - `03-retrieval-augmented-generation/`: 26 slides of [lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf)
@@ -23,6 +23,7 @@ This repository is a study aid compiled from **CS329Z — Engineering AI Agents*
   - `10-data-for-agents/`: 45 slides of [lecture11.pdf](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf); many reproduce figures from the papers named on them
   - `11-data-selection-and-quality/`: 44 slides of [lecture12.pdf](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf); many reproduce figures from the papers named on them
   - `12-evaluation-and-benchmark-design/`: 35 slides of [lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf); many reproduce figures from the papers named on them
+  - `13-llm-as-judge/`: 38 slides of [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf); many reproduce figures from the papers named on them
   - `90-guest-terminal-bench/`: 18 slides of [lecture10.pdf](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf), by Alex Shaw and Ryan Marten; slides 41 and 55 reproduce figures from Anthropic's post "Demystifying evals for AI agents"
 
 The decks are publicly available on the course site and **state no licence**. They are the work of the course's instructors and guests, and nothing here grants rights to them. The PDFs themselves are linked, not copied.
