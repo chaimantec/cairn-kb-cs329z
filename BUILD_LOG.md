@@ -27,6 +27,7 @@ every build follows, and each lesson in general form, are in
 | 12 | [Run 10](#run-10--lecture-12-evaluation-and-benchmark-design-started-2026-12-27) |
 | 13 | [Run 11](#run-11--lecture-13-language-models-as-judges-started-2026-12-27) |
 | 14 | [Run 12](#run-12--lecture-14-agent-safety-started-2026-12-27) |
+| 15 | [Run 13](#run-13--lecture-15-coding-agents-started-2026-12-27) |
 | Guest: Terminal-Bench (90) | [Run 7](#run-7--guest-lecture-terminal-bench-started-2026-12-27) |
 
 ## Runs
@@ -359,4 +360,36 @@ the pages.
       file. The site's description lists permission models, liability and human-in-the-loop patterns, which neither deck nor recording treats
 - [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. GitHub math check in six parallel shards; it
       found dollar signs (prices, variable names) on slides 35 and 55 pairing up as formulas, now in code spans
+- [x] Commit and push; section written to BUILD_LOG.md
+
+## Run 13 — lecture 15, coding agents (started 2026-12-27)
+
+Settings as in runs 1, 2 and 4–12: same repo and author, PDFs linked not committed, figure slides rendered.
+Video `kx6314HoVPI`, deck `lecture18.pdf` (84 pages; the site counts guest sessions and the fireside chat). Lecturer John Yang, always
+written in full in the wiki.
+
+- [x] raw/slides/15-coding-agents.md — 84 pages transcribed from page images by four Sonnet readers in parallel. No printed numbers, slide =
+      page. No licence stated. Each section compared with its own page and its neighbours by script
+- [x] Figure audit by four independent Sonnet readers, 64 slides, close-ups of nearly all the charts, diagrams and tables. One corrected (17, which
+      part of a paper is shown); wording made more exact on 63 and 78. Slides 41, 64, 69 and 76 also looked at by the main session, which found
+      that slide 69's "% Δ" is printed relative to the new score
+- [x] raw/transcripts/15-coding-agents.md — 54 changes, 6 of them adding speaker labels; checked against `original/`: 106 marks identical, same
+      numbers (three 2s added by "seq2seq"), paragraph word ratios within 3% of 1. Restored, among others: Terminal-Bench ("Termnal"), seq2seq ("seek
+      to seek"), try-except ("tricep"), pass@k ("parsec"), agent ("ancient", three times), merge sort ("merch store", twice), SWE-bench ("sweet benches"), DeepSWE
+      ("DeepSuite"), Qwen CLI ("Quan"), Victoria Lin, Kilian, PostTrainBench, "ablation" ("evolution", in a student's question). No editor's notes.
+      Left as captioned: "paint the models" (46:51) and "the Dionysian swing" (1:10:14)
+- [x] raw/images/15-coding-agents/ — 43 slides rendered, 4.9 MB. Left out: titles, dividers and text slides (1–3, 12, 26–28, 31, 34, 37, 42, 50–52, 65,
+      73–75, 83, 84), paper title pages (17, 19–21, 30, 36), tables, code, a formula and terminal output transcribed exactly (5, 10, 11, 14, 23, 32, 33, 40, 43,
+      61, 62), a collage of advertisements (4), and drawings that return elsewhere (7 and 57 on 56, 8 on 46)
+- [x] wiki/15-coding-agents.md
+- [x] Topic pages: four new (SWE-agent and the agent-computer interface, scaffolds for coding agents, benchmarks for coding, a history of machines
+      that code); seven older pages got links
+- [x] course-logistics.md, sources.md, INDEX.md, AGENTS.md image table, LICENSE.md, kb.json
+- [x] Flagged on the pages because slide and speech differ, or the slide does not bear them out: when SWE-bench Verified went out of use (2025 or
+      2026 aloud; reported until mid 2026 on slide 76); HumanEval's 100 samples (200 on slide 33); "all tasks" on slide 40 (two cells do not
+      change); Agentless and code graphs (not in slide 68's figure); slide 69's percentages. Other printed slips are at the top of the slide
+      file. The site's description and the video title promise the architecture of Claude Code, which the lecture only mentions
+- [x] verify_kb.py clean, review section read; links, quotations and timestamps checked by script. GitHub math check in six parallel shards; it
+      found nine formulas in the slide file (`$` straight after `@`, `[MASK]_w`, an operator with a subscript), and does not accept a formula
+      directly after `[` in a link
 - [x] Commit and push; section written to BUILD_LOG.md

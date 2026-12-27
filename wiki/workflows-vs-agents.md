@@ -7,6 +7,8 @@ A **compound AI system** is an LLM plus other components. Workflows and agents a
 - In a **workflow**, code fixes the steps. The LLM fills them in. Examples are Agentless and AlphaCode 2.
 - In an **agent**, the LLM decides the steps while it runs. The example is SWE-agent.
 
+Lecture 15 compares [eight coding systems](coding-agent-scaffolds.md) of both kinds, and says why agents won there.
+
 ![Slide 56 — Workflows vs. Agents: Who Decides the Steps?](../raw/images/01-intro-to-agentic-systems/slide-56.jpg)
 
 *Lecture 1, slide 56: The black curve is human contestants; the marked points are AlphaCode and AlphaCode 2. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)*

@@ -1,6 +1,6 @@
 # Agent harnesses
 
-**Covered in:** [lecture 5](05-frameworks-and-orchestration.md), 54:19–1:01:19, and [lecture 6](06-agent-design-patterns.md), 1:11:29–1:15:17, on Pi. [Lecture 2](02-llms-for-builders.md) shows the same Terminal-Bench comparison. Slide numbers are lecture 5's unless marked.
+**Covered in:** [lecture 5](05-frameworks-and-orchestration.md), 54:19–1:01:19, and [lecture 6](06-agent-design-patterns.md), 1:11:29–1:15:17, on Pi. [Lecture 2](02-llms-for-builders.md) shows the same Terminal-Bench comparison, and [lecture 15](15-coding-agents.md) tells how harnesses for coding developed: see [SWE-agent](swe-agent.md) and [scaffolds for coding agents](coding-agent-scaffolds.md). Slide numbers are lecture 5's unless marked.
 
 A harness is what is built around a language model to make an agent work: planning, memory, tools and the way actions are executed. Only the outside environment is not part of it (slide 80, ≈55:51). The components themselves are on [agent architecture](agent-architecture.md). A model trained in one harness may not work in another: see [overfitting to the harness](what-agent-data-teaches.md#overfitting-to-the-harness).
 
@@ -19,7 +19,7 @@ Harnesses differ in which tools the model gets, how memory and context are manag
 | Execution | each command in a fresh `subprocess.run` | a persistent terminal (tmux) | with the permissions you launched it with | one long-lived process that owns all chat channels |
 | Notable | minimal; no shell state to manage | stops itself after 4 repeats of the same action and result | system prompt under 1,000 tokens; no plan mode, no sub-agents | wakes every 30 minutes; identity and memory in Markdown files; sorts memories every night at 3 AM |
 
-Mini SWE-Agent's fresh terminal for each command means that `cd` or an environment variable does not carry over. In exchange there is no shell state to keep consistent, which simplifies running evaluations in containers (≈57:25). OpenHands makes the opposite choice (≈58:13).
+Mini SWE-Agent's fresh terminal for each command means that `cd` or an environment variable does not carry over. In exchange there is no shell state to keep consistent, which simplifies running evaluations in containers (≈57:25). OpenHands makes the opposite choice (≈58:13). Lecture 15 explains why Mini SWE-Agent could be so small: [the return to simplicity](coding-agent-scaffolds.md#the-return-to-simplicity).
 
 ## Pi in detail
 

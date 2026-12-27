@@ -1,6 +1,6 @@
 # Terminal-Bench and Harbor
 
-**Covered in:** the [Terminal-Bench guest lecture](90-guest-terminal-bench.md), 17:14–25:05, 28:09, 46:04–46:50 and 54:33–56:10. Slide numbers are that lecture's. Lectures [2](context-engineering.md#avoid-bloat) and [5](agent-harnesses.md#how-much-the-harness-matters) use results from Terminal-Bench 2 to compare harnesses.
+**Covered in:** the [Terminal-Bench guest lecture](90-guest-terminal-bench.md), 17:14–25:05, 28:09, 46:04–46:50 and 54:33–56:10. Slide numbers are that lecture's. Lectures [2](context-engineering.md#avoid-bloat) and [5](agent-harnesses.md#how-much-the-harness-matters) use results from Terminal-Bench 2 to compare harnesses, and [lecture 15](coding-benchmarks.md#what-comes-after-swe-bench) describes how its tasks changed from version 1 to 4.
 
 **Terminal-Bench** is a benchmark of tasks that an agent carries out on a computer through the terminal. **Harbor** is a framework for writing and running such benchmarks, made by the same people. In short, Terminal-Bench is about one benchmark that they make, and Harbor should enable millions that others make (slide 39, ≈24:18).
 

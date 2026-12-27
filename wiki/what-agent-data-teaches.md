@@ -76,7 +76,7 @@ A model that imitates trajectories learns the skill and the format together, and
 
 Slide 71 shows a model trained on mini-swe-agent and then placed in a harness that expects function calls. It writes its fenced block, is told "No tool call found. Please call a tool.", and writes the same block again until it runs out of steps. Telling the model in the instructions to use another format may not help after enough training (≈1:22:14). The slide gives three remedies:
 
-- **Train across harnesses**, mixing trajectories from several. This is the one that John Yang recommends aloud.
+- **Train across harnesses**, mixing trajectories from several. This is the one that John Yang recommends aloud. In lecture 15 he says that the labs now [do this](coding-agent-scaffolds.md#the-return-to-simplicity).
 - **Convert** all trajectories to a common format before training.
 - **Match** training and deployment: ship the model in the harness it was trained in.
 

@@ -16,7 +16,7 @@ The average works quite well when a task is simply passed or failed. When the re
 
 ## pass@k: at least one success
 
-$\mathrm{pass@}k$ is the "probability that at least one of k independent solution attempts will succeed" (slide 85). The slide credits HumanEval with introducing it. John Yang says that some coding work had looked at it before, and that HumanEval made it explicit (≈1:15:25).
+$\mathrm{pass@}k$ is the "probability that at least one of k independent solution attempts will succeed" (slide 85). The slide credits HumanEval with introducing it. John Yang says that some coding work had looked at it before, and that HumanEval made it explicit (≈1:15:25). Lecture 15 shows [HumanEval's own results](coding-benchmarks.md#humaneval-run-the-code) with it.
 
 Run a task $n$ times and count the successes, $c$. Then ask: of all the ways to pick $k$ of the $n$ runs, how many contain at least one success?
 

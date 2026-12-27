@@ -1,6 +1,6 @@
 # Agent benchmarks: from text games to desktops
 
-**Covered in:** [lecture 12](12-evaluation-and-benchmark-design.md), 39:06–45:23 and 51:35–1:10:13. Slide numbers are that lecture's. How to design a benchmark is on [benchmark design](benchmark-design.md); benchmarks without actions are on [benchmarks for language models](language-model-benchmarks.md).
+**Covered in:** [lecture 12](12-evaluation-and-benchmark-design.md), 39:06–45:23 and 51:35–1:10:13. Slide numbers are that lecture's. How to design a benchmark is on [benchmark design](benchmark-design.md); benchmarks without actions are on [benchmarks for language models](language-model-benchmarks.md); and [benchmarks for coding](coding-benchmarks.md) (lecture 15) follows that field from HumanEval to the newest.
 
 The lecture tours twelve benchmarks, each described by its problem statement, its environment and its verification. The papers' introductions all promise something more comprehensive, more realistic and more challenging. John Yang's advice is to check how each one justifies those words (≈57:01–57:46).
 
@@ -61,7 +61,7 @@ SWE-bench (Jimenez et al., 2023) gives the model a real GitHub issue and the cod
 
 *Lecture 12, slide 42: The issue and the code go in, a patch comes out. Tests that failed before must now pass, and tests that passed must still pass. [Deck](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)*
 
-**It did not start as an agent benchmark.** In the original paper, a retriever (BM25) picked files that matched the issue, and the model edited them: a fixed [workflow](workflows-vs-agents.md). Soon after, SWE-agent, Devin and OpenHands put the model in a terminal and let it decide what to do, and the same tasks became an agent benchmark (≈36:48–38:20).
+**It did not start as an agent benchmark.** In the original paper, a retriever (BM25) picked files that matched the issue, and the model edited them: a fixed [workflow](workflows-vs-agents.md). Soon after, SWE-agent, Devin and OpenHands put the model in a terminal and let it decide what to do, and the same tasks became an agent benchmark (≈36:48–38:20). [SWE-agent](swe-agent.md) has its own page.
 
 **It was slow to catch on.** For the first four or five months few people used it, because running the tests of 500 instances was so inconvenient (≈1:16:27). That is the lecture's main example of why a benchmark must be [easy to run](benchmark-design.md#easy-to-run).
 
@@ -131,7 +131,7 @@ These two were only mentioned for lack of time (≈1:09:24–1:10:13), so the de
 
 **Vending-Bench** (Backlund et al., 2025) has the agent run a simulated vending-machine business: stock, prices and suppliers, over many days. The score is the final net worth. Claude 3.5 Sonnet has the best average, \$2,217.93 against \$844.05 for the human, but its worst run ended with \$476.00 (slide 49).
 
-**AIRS-bench** (Lupidi et al., 2026) gives the agent 20 machine learning research tasks taken from recent papers. Each names a problem, a dataset and a metric. The agent gets no starting code, and its score is compared with the best human result. The best average normalized score on slide 50 is 0.40. John Yang's comment on "AI that can do AI" is that in practice it asks whether AI can do what AI researchers do. Related benchmarks named aloud are PaperBench and MLE-bench (≈1:10:13).
+**AIRS-bench** (Lupidi et al., 2026) gives the agent 20 machine learning research tasks taken from recent papers. Each names a problem, a dataset and a metric. The agent gets no starting code, and its score is compared with the best human result. The best average normalized score on slide 50 is 0.40. John Yang's comment on "AI that can do AI" is that in practice it asks whether AI can do what AI researchers do. Related benchmarks named aloud are PaperBench and MLE-bench (≈1:10:13); lecture 15 [describes them](coding-benchmarks.md#what-comes-after-swe-bench).
 
 ## Four ways to score
 

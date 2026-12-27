@@ -1,6 +1,6 @@
 # Agents as optimizers
 
-**Covered in:** [lecture 9](09-optimization.md), 1:15:24–1:18:27. Slide numbers are lecture 9's. Meta-Harness also appears in lecture 5: see [agent harnesses](agent-harnesses.md).
+**Covered in:** [lecture 9](09-optimization.md), 1:15:24–1:18:27. Slide numbers are lecture 9's. Meta-Harness also appears in lecture 5: see [agent harnesses](agent-harnesses.md). Lecture 15 has a coding agent that [writes its own tools](coding-agent-scaffolds.md#the-return-to-simplicity) while it works, and places all of this in [the story of recursive self-improvement](coding-agent-scaffolds.md#from-harnesses-to-recursive-self-improvement).
 
 [Prompt](prompt-optimization.md) and [weight](weight-optimization.md) optimization are fixed algorithms. The third option in lecture 9 is to give the job to an agent: let it read what has been tried, change the code, run the experiment and look at the score. Michael Ryan went through this part quickly.
 
